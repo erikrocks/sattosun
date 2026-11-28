@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-28T23:37:35Z",
+ "updated": "2026-11-28T23:47:54Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13064,7 +13064,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-11-28T23:37:35Z",
+  "updated": "2026-11-28T23:47:54Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13107,7 +13107,7 @@
       "id": "401856876",
       "kickoff": "2026-11-28T20:30Z",
       "state": "in",
-      "detail": "7:40 - 4th",
+      "detail": "3:56 - 4th",
       "network": "",
       "away": {
        "id": "2132",
@@ -13136,7 +13136,7 @@
       "id": "401858312",
       "kickoff": "2026-11-28T20:30Z",
       "state": "in",
-      "detail": "7:04 - 4th",
+      "detail": "2:00 - 4th",
       "network": "",
       "away": {
        "id": "150",
@@ -13165,7 +13165,7 @@
       "id": "401856760",
       "kickoff": "2026-11-28T20:30Z",
       "state": "in",
-      "detail": "8:18 - 4th",
+      "detail": "1:09 - 4th",
       "network": "",
       "away": {
        "id": "59",
@@ -13194,7 +13194,7 @@
       "id": "401858543",
       "kickoff": "2026-11-28T20:30Z",
       "state": "in",
-      "detail": "5:59 - 4th",
+      "detail": "2:48 - 4th",
       "network": "",
       "away": {
        "id": "30",
@@ -13208,7 +13208,7 @@
        "abbr": "UCLA",
        "name": "UCLA",
        "rank": 9,
-       "score": 3
+       "score": 10
       },
       "winner": null,
       "pick": "30",
@@ -13307,6 +13307,35 @@
       }
      },
      {
+      "id": "401858542",
+      "kickoff": "2026-11-28T21:15Z",
+      "state": "in",
+      "detail": "1:21 - 3rd",
+      "network": "",
+      "away": {
+       "id": "127",
+       "abbr": "MSU",
+       "name": "Michigan State",
+       "rank": null,
+       "score": 11
+      },
+      "home": {
+       "id": "164",
+       "abbr": "RUTG",
+       "name": "Rutgers",
+       "rank": null,
+       "score": 14
+      },
+      "winner": null,
+      "pick": "127",
+      "why": "",
+      "level": "minor",
+      "chance": {
+       "127": 0.455,
+       "164": 0.4402
+      }
+     },
+     {
       "id": "401856873",
       "kickoff": "2026-11-29T02:00Z",
       "state": "pre",
@@ -13379,7 +13408,7 @@
       "id": "401858543",
       "kickoff": "2026-11-28T20:30Z",
       "state": "in",
-      "detail": "5:59 - 4th",
+      "detail": "3:36 - 4th",
       "network": "CBS",
       "away": {
        "id": "30",
