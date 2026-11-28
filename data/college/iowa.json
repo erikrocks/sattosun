@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-28T20:03:24Z",
+ "updated": "2026-11-28T20:13:32Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13064,7 +13064,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-11-28T20:03:24Z",
+  "updated": "2026-11-28T20:13:32Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13078,7 +13078,7 @@
       "id": "401858311",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "5:40 - 4th",
+      "detail": "1:55 - 4th",
       "network": "",
       "away": {
        "id": "103",
@@ -13092,7 +13092,7 @@
        "abbr": "MIA",
        "name": "Miami",
        "rank": 7,
-       "score": 38
+       "score": 45
       },
       "winner": null,
       "pick": "103",
@@ -13100,7 +13100,7 @@
       "level": "big",
       "chance": {
        "103": 0.7143,
-       "2390": 0.4479
+       "2390": 0.447
       }
      },
      {
@@ -13128,8 +13128,8 @@
       "why": "No. 12 Oregon is 1 spot ahead of Iowa in the at-large line. A loss could drop it behind.",
       "level": "big",
       "chance": {
-       "264": 0.639,
-       "2483": 0.4065
+       "264": 0.6384,
+       "2483": 0.4055
       }
      },
      {
@@ -13158,7 +13158,7 @@
       "level": "big",
       "chance": {
        "2132": 0.6421,
-       "252": 0.416
+       "252": 0.4149
       }
      },
      {
@@ -13186,8 +13186,8 @@
       "why": "No. 8 Wake Forest is 5 spots ahead of Iowa in the at-large line. A loss could drop it behind.",
       "level": "big",
       "chance": {
-       "150": 0.6001,
-       "154": 0.4172
+       "150": 0.5995,
+       "154": 0.4162
       }
      },
      {
@@ -13216,7 +13216,7 @@
       "level": "big",
       "chance": {
        "2509": 0.5851,
-       "84": 0.4374
+       "84": 0.4364
       }
      },
      {
@@ -13244,8 +13244,8 @@
       "why": "",
       "level": "big",
       "chance": {
-       "30": 0.4923,
-       "26": 0.3707
+       "30": 0.4919,
+       "26": 0.3687
       }
      },
      {
@@ -13273,15 +13273,15 @@
       "why": "No. 6 Alabama is 7 spots ahead of Iowa in the at-large line. A loss might not drop it far enough, but it would help.",
       "level": "big",
       "chance": {
-       "2": 0.5373,
-       "333": 0.4296
+       "2": 0.539,
+       "333": 0.4293
       }
      },
      {
       "id": "401858540",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "9:00 - 4th",
+      "detail": "6:40 - 4th",
       "network": "",
       "away": {
        "id": "130",
@@ -13303,14 +13303,14 @@
       "level": "big",
       "chance": {
        "130": 0.3548,
-       "194": 0.4483
+       "194": 0.4474
       }
      },
      {
       "id": "401858314",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "4:37 - 4th",
+      "detail": "1:17 - 4th",
       "network": "",
       "away": {
        "id": "87",
@@ -13331,7 +13331,7 @@
       "why": "",
       "level": "helps",
       "chance": {
-       "87": 0.4482,
+       "87": 0.4473,
        "183": 0.4118
       }
      },
@@ -13360,13 +13360,13 @@
       "why": "No. 5 Tennessee is 8 spots ahead of Iowa in the at-large line. A loss might not drop it far enough, but it would help.",
       "level": "helps",
       "chance": {
-       "2633": 0.4419,
-       "238": 0.4761
+       "2633": 0.4409,
+       "238": 0.4753
       }
      }
     ],
     "note": "Chances come from playing out the rest of the season 20,000 times. This week's games use the betting line ESPN shows (its matchup predictor where there's none, its live win probability once a game starts). The Big Ten title game comes from the conference tiebreaker and is played out with ESPN's FPI ratings; other conference champions come from FPI's title odds. The committee is modeled loosely from its latest ranking: a loss costs a team about 6 spots (3 or 4 against a ranked team), a title-game loss 1 or 2, plus some random reshuffling. Treat it as an estimate, not a prediction of the committee. The field is 12: the ACC, Big Ten, Big 12 and SEC champions, the highest-ranked team from the other conferences, and the next seven in the ranking.",
-    "pct": 0.4482
+    "pct": 0.4472
    },
    "title": {
     "label": "Big Ten title",
@@ -13466,7 +13466,7 @@
       "id": "401858540",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "9:00 - 4th",
+      "detail": "6:40 - 4th",
       "network": "Fox",
       "away": {
        "id": "130",
@@ -13487,7 +13487,7 @@
       "level": "helps",
       "why": "",
       "chance": {
-       "130": 0.6993,
+       "130": 0.7008,
        "194": 0.5967
       }
      }
