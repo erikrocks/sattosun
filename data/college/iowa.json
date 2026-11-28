@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-28T19:53:16Z",
+ "updated": "2026-11-28T20:03:24Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13064,7 +13064,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-11-28T19:53:16Z",
+  "updated": "2026-11-28T20:03:24Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13078,7 +13078,7 @@
       "id": "401858311",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "10:23 - 4th",
+      "detail": "5:40 - 4th",
       "network": "",
       "away": {
        "id": "103",
@@ -13281,7 +13281,7 @@
       "id": "401858540",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "14:54 - 4th",
+      "detail": "9:00 - 4th",
       "network": "",
       "away": {
        "id": "130",
@@ -13295,7 +13295,7 @@
        "abbr": "OSU",
        "name": "Ohio State",
        "rank": 21,
-       "score": 31
+       "score": 38
       },
       "winner": null,
       "pick": "194",
@@ -13310,14 +13310,14 @@
       "id": "401858314",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "8:31 - 4th",
+      "detail": "4:37 - 4th",
       "network": "",
       "away": {
        "id": "87",
        "abbr": "ND",
        "name": "Notre Dame",
        "rank": 4,
-       "score": 49
+       "score": 52
       },
       "home": {
        "id": "183",
@@ -13466,7 +13466,7 @@
       "id": "401858540",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "14:54 - 4th",
+      "detail": "9:00 - 4th",
       "network": "Fox",
       "away": {
        "id": "130",
@@ -13487,7 +13487,7 @@
       "level": "helps",
       "why": "",
       "chance": {
-       "130": 0.7007,
+       "130": 0.6993,
        "194": 0.5967
       }
      }
