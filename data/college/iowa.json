@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-28T19:32:59Z",
+ "updated": "2026-11-28T19:43:07Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13064,7 +13064,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-11-28T19:32:59Z",
+  "updated": "2026-11-28T19:43:07Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13078,7 +13078,7 @@
       "id": "401858311",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "2:02 - 3rd",
+      "detail": "13:56 - 4th",
       "network": "",
       "away": {
        "id": "103",
@@ -13281,7 +13281,7 @@
       "id": "401858540",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "4:14 - 3rd",
+      "detail": "15:00 - 4th",
       "network": "",
       "away": {
        "id": "130",
@@ -13295,22 +13295,22 @@
        "abbr": "OSU",
        "name": "Ohio State",
        "rank": 21,
-       "score": 24
+       "score": 31
       },
       "winner": null,
       "pick": "194",
       "why": "",
       "level": "big",
       "chance": {
-       "130": 0.35,
-       "194": 0.4484
+       "130": 0.3548,
+       "194": 0.4483
       }
      },
      {
       "id": "401858314",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "2:40 - 3rd",
+      "detail": "13:09 - 4th",
       "network": "",
       "away": {
        "id": "87",
@@ -13324,7 +13324,7 @@
        "abbr": "SYR",
        "name": "Syracuse",
        "rank": null,
-       "score": 10
+       "score": 16
       },
       "winner": null,
       "pick": "87",
@@ -13400,7 +13400,7 @@
       "level": "split",
       "why": "It depends on Washington at Oregon. If Washington wins, Iowa wants UCLA here (100% against 8%). If Oregon wins, it wants USC. That game kicks off later, so you won't know yet. Until then, USC winning is the better bet.",
       "chance": {
-       "30": 0.8358,
+       "30": 0.8357,
        "26": 0.1777
       }
      },
@@ -13429,7 +13429,7 @@
       "level": "split",
       "why": "It depends on USC at UCLA. If UCLA wins, Iowa wants Washington here (100% against 0%). If USC wins, it wants Oregon. That game kicks off first, so you'll know which way to lean.",
       "chance": {
-       "264": 0.4113,
+       "264": 0.4109,
        "2483": 0.6369
       }
      },
@@ -13466,7 +13466,7 @@
       "id": "401858540",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "4:14 - 3rd",
+      "detail": "1:13 - 3rd",
       "network": "Fox",
       "away": {
        "id": "130",
@@ -13487,7 +13487,7 @@
       "level": "helps",
       "why": "",
       "chance": {
-       "130": 0.6995,
+       "130": 0.7009,
        "194": 0.5967
       }
      }
