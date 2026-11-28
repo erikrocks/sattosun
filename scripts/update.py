@@ -1014,7 +1014,12 @@ def ordinal(n):
 
 
 ROW_KEYS = ("id", "kickoff", "state", "detail", "network", "away", "home", "winner")
-LEVELS = {"must": 0, "big": 1, "split": 2, "helps": 3, "longshot": 4}
+LEVELS = {"must": 0, "big": 1, "split": 2, "helps": 3, "minor": 4, "longshot": 4}
+BIG, HELPS = 0.10, 0.04            # how far a result moves the chance (either view) to count as "big" / "helps"; less is "minor"
+
+
+def level_for(swing):
+    return "big" if swing >= BIG else "helps" if swing >= HELPS else "minor"
 
 
 def finish_rows(rows, limit=None):
@@ -1190,23 +1195,23 @@ def title_view(me, nickname, conf_name, members, sched, prob):
                     p_ = chance(lambda c: c[i] == pick and c[j] == w)
                     if o_ - p_ > 0 and (not flip or o_ - p_ > flip[0]):
                         flip = (o_ - p_, j, w, o_, p_)
-            why, level = "", "big" if cp - co >= 0.25 else "helps"
+            why, level = "", level_for(cp - co)
             if flip and flip[0] >= 0.1:
                 d, j, w, o_, p_ = flip
                 hg = open_games[j]
-                wn, ln = name(w, hg), name(next(t for t in ids[j] if t != w), hg)
-                first = parse_time(hg["kickoff"]) < parse_time(g["kickoff"])
-                timing = (" That game kicks off first, so you'll know which way to lean." if first
-                          else " That game kicks off later, so you won't know yet.")
-                if d >= 0.25:
-                    level = "split"
-                    why = (f"It depends on {hg['away']['name']} at {hg['home']['name']}. If {wn} wins, {nickname} wants {name(other, g)} here "
-                           f"({pct(o_)} against {pct(p_)}). If {ln} wins, it wants {name(pick, g)}.{timing}"
-                           + ("" if first else f" Until then, {name(pick, g)} winning is the better bet."))
-                    if first:
-                        pick = None
-                else:
-                    why = f"The exception: if {wn} beats {ln}, {nickname} is better off with {name(other, g)} winning ({pct(o_)} against {pct(p_)}).{timing}"
+                pw = ph[j] if w == ids[j][1] else 1 - ph[j]           # how likely that result is right now
+                if 0.15 < pw < 0.85:                                   # otherwise it's as good as settled: no caveat
+                    wn, ln = name(w, hg), name(next(t for t in ids[j] if t != w), hg)
+                    known_first = g["state"] == "pre" and (hg["state"] == "in" or parse_time(hg["kickoff"]) < parse_time(g["kickoff"]))
+                    timing = (" That game is under way." if hg["state"] == "in"
+                              else " That game kicks off first." if known_first else " That game kicks off later, so you won't know yet.")
+                    if d >= 0.25 and known_first:                     # you'll know before this one starts: no pick yet
+                        level, pick = "split", None
+                        why = (f"It depends on {hg['away']['name']} at {hg['home']['name']}. If {wn} wins, {nickname} wants {name(other, g)} here "
+                               f"({pct(o_)} against {pct(p_)}). If {ln} wins, it wants the other result.{timing}")
+                    else:
+                        why = (f"The exception: if {wn} beats {ln}, {nickname} is better off with {name(other, g)} winning "
+                               f"({pct(o_)} against {pct(p_)}).{timing}")
             row(g, pick, level, why, (cp - co) + (2 if level == "split" else 0), {a: ca, b: cb})
 
     note = ("Each remaining game is weighted by its odds: the betting line ESPN shows before kickoff (ESPN's matchup predictor "
@@ -1423,7 +1428,7 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
         gap = my_rank - rank_of[t]
         why = (f"No. {rank_of[t]} {label[t]} is {gap} spot{'s' if gap > 1 else ''} ahead of {nickname} in the at-large line. "
                + ("A loss could drop it behind." if gap <= 6 else "A loss might not drop it far enough, but it would help."))
-        row(g, foe["id"], "big" if gap <= 3 else "helps" if gap <= 6 else "longshot", why, 1 / gap)
+        row(g, foe["id"], "big" if gap <= 3 else "helps" if gap <= 6 else "minor", why, 1 / gap)
     # Teams behind us that could still take an automatic bid away from a team ahead of us.
     for g in list(sched.values()):
         if not g["titleGame"] or g["winner"] or parse_time(g["kickoff"]) - now > timedelta(days=8):
@@ -1478,7 +1483,7 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
             old = rows.pop(gid, None)
             why = old["why"] if old and old["pick"] == pick else ""
             moved[gid] = {**{k: g[k] for k in ROW_KEYS}, "pick": pick, "why": why, "weight": swing,
-                          "level": "big" if swing >= 0.08 else "helps" if swing >= 0.03 else "longshot",
+                          "level": level_for(swing),
                           "chance": {a: round(sides[a], 4), h: round(sides[h], 4)}}
         rows = {gid: r for gid, r in rows.items() if r["level"] == "must" or gid not in cond} | moved
     note = ("Chances come from playing out the rest of the season 20,000 times. This week's games use the betting line ESPN shows "
