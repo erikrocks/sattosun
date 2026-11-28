@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-28T20:13:32Z",
+ "updated": "2026-11-28T20:23:41Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13064,7 +13064,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-11-28T20:13:32Z",
+  "updated": "2026-11-28T20:23:41Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13074,35 +13074,6 @@
      "Otherwise it needs one of 7 at-large spots. At No. 13 in the committee's ranking it is 9th in line, so 2 of the 8 teams ahead of it need to fall behind it."
     ],
     "games": [
-     {
-      "id": "401858311",
-      "kickoff": "2026-11-28T17:00Z",
-      "state": "in",
-      "detail": "1:55 - 4th",
-      "network": "",
-      "away": {
-       "id": "103",
-       "abbr": "BC",
-       "name": "Boston College",
-       "rank": null,
-       "score": 11
-      },
-      "home": {
-       "id": "2390",
-       "abbr": "MIA",
-       "name": "Miami",
-       "rank": 7,
-       "score": 45
-      },
-      "winner": null,
-      "pick": "103",
-      "why": "",
-      "level": "big",
-      "chance": {
-       "103": 0.7143,
-       "2390": 0.447
-      }
-     },
      {
       "id": "401858541",
       "kickoff": "2026-11-29T00:30Z",
@@ -13128,8 +13099,8 @@
       "why": "No. 12 Oregon is 1 spot ahead of Iowa in the at-large line. A loss could drop it behind.",
       "level": "big",
       "chance": {
-       "264": 0.6384,
-       "2483": 0.4055
+       "264": 0.639,
+       "2483": 0.4052
       }
      },
      {
@@ -13157,8 +13128,8 @@
       "why": "No. 10 BYU is 3 spots ahead of Iowa in the at-large line. A loss could drop it behind.",
       "level": "big",
       "chance": {
-       "2132": 0.6421,
-       "252": 0.4149
+       "2132": 0.6418,
+       "252": 0.4148
       }
      },
      {
@@ -13186,8 +13157,8 @@
       "why": "No. 8 Wake Forest is 5 spots ahead of Iowa in the at-large line. A loss could drop it behind.",
       "level": "big",
       "chance": {
-       "150": 0.5995,
-       "154": 0.4162
+       "150": 0.5998,
+       "154": 0.416
       }
      },
      {
@@ -13216,7 +13187,7 @@
       "level": "big",
       "chance": {
        "2509": 0.5851,
-       "84": 0.4364
+       "84": 0.4363
       }
      },
      {
@@ -13244,8 +13215,8 @@
       "why": "",
       "level": "big",
       "chance": {
-       "30": 0.4919,
-       "26": 0.3687
+       "30": 0.492,
+       "26": 0.3683
       }
      },
      {
@@ -13273,66 +13244,37 @@
       "why": "No. 6 Alabama is 7 spots ahead of Iowa in the at-large line. A loss might not drop it far enough, but it would help.",
       "level": "big",
       "chance": {
-       "2": 0.539,
-       "333": 0.4293
+       "2": 0.5396,
+       "333": 0.4291
       }
      },
      {
-      "id": "401858540",
-      "kickoff": "2026-11-28T17:00Z",
+      "id": "401858537",
+      "kickoff": "2026-11-28T17:30Z",
       "state": "in",
-      "detail": "6:40 - 4th",
+      "detail": "1:58 - 4th",
       "network": "",
       "away": {
-       "id": "130",
-       "abbr": "MICH",
-       "name": "Michigan",
-       "rank": null,
-       "score": 0
-      },
-      "home": {
-       "id": "194",
-       "abbr": "OSU",
-       "name": "Ohio State",
-       "rank": 21,
-       "score": 38
-      },
-      "winner": null,
-      "pick": "194",
-      "why": "",
-      "level": "big",
-      "chance": {
-       "130": 0.3548,
-       "194": 0.4474
-      }
-     },
-     {
-      "id": "401858314",
-      "kickoff": "2026-11-28T17:00Z",
-      "state": "in",
-      "detail": "1:17 - 4th",
-      "network": "",
-      "away": {
-       "id": "87",
-       "abbr": "ND",
-       "name": "Notre Dame",
-       "rank": 4,
-       "score": 52
-      },
-      "home": {
-       "id": "183",
-       "abbr": "SYR",
-       "name": "Syracuse",
+       "id": "356",
+       "abbr": "ILL",
+       "name": "Illinois",
        "rank": null,
        "score": 17
       },
+      "home": {
+       "id": "77",
+       "abbr": "NU",
+       "name": "Northwestern",
+       "rank": null,
+       "score": 31
+      },
       "winner": null,
-      "pick": "87",
+      "pick": "77",
       "why": "",
       "level": "helps",
       "chance": {
-       "87": 0.4473,
-       "183": 0.4118
+       "356": 0.3958,
+       "77": 0.4473
       }
      },
      {
@@ -13360,13 +13302,71 @@
       "why": "No. 5 Tennessee is 8 spots ahead of Iowa in the at-large line. A loss might not drop it far enough, but it would help.",
       "level": "helps",
       "chance": {
-       "2633": 0.4409,
-       "238": 0.4753
+       "2633": 0.4408,
+       "238": 0.475
+      }
+     },
+     {
+      "id": "401858540",
+      "kickoff": "2026-11-28T17:00Z",
+      "state": "in",
+      "detail": "1:53 - 4th",
+      "network": "",
+      "away": {
+       "id": "130",
+       "abbr": "MICH",
+       "name": "Michigan",
+       "rank": null,
+       "score": 0
+      },
+      "home": {
+       "id": "194",
+       "abbr": "OSU",
+       "name": "Ohio State",
+       "rank": 21,
+       "score": 38
+      },
+      "winner": null,
+      "pick": "130",
+      "why": "",
+      "level": "longshot",
+      "chance": {
+       "130": 0.4762,
+       "194": 0.4471
+      }
+     },
+     {
+      "id": "401856873",
+      "kickoff": "2026-11-29T02:00Z",
+      "state": "pre",
+      "detail": "",
+      "network": "",
+      "away": {
+       "id": "9",
+       "abbr": "ASU",
+       "name": "Arizona State",
+       "rank": null,
+       "score": null
+      },
+      "home": {
+       "id": "12",
+       "abbr": "ARIZ",
+       "name": "Arizona",
+       "rank": 16,
+       "score": null
+      },
+      "winner": null,
+      "pick": "9",
+      "why": "",
+      "level": "longshot",
+      "chance": {
+       "9": 0.4607,
+       "12": 0.442
       }
      }
     ],
     "note": "Chances come from playing out the rest of the season 20,000 times. This week's games use the betting line ESPN shows (its matchup predictor where there's none, its live win probability once a game starts). The Big Ten title game comes from the conference tiebreaker and is played out with ESPN's FPI ratings; other conference champions come from FPI's title odds. The committee is modeled loosely from its latest ranking: a loss costs a team about 6 spots (3 or 4 against a ranked team), a title-game loss 1 or 2, plus some random reshuffling. Treat it as an estimate, not a prediction of the committee. The field is 12: the ACC, Big Ten, Big 12 and SEC champions, the highest-ranked team from the other conferences, and the next seven in the ranking.",
-    "pct": 0.4472
+    "pct": 0.4471
    },
    "title": {
     "label": "Big Ten title",
@@ -13466,7 +13466,7 @@
       "id": "401858540",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "6:40 - 4th",
+      "detail": "1:53 - 4th",
       "network": "Fox",
       "away": {
        "id": "130",
@@ -13487,7 +13487,7 @@
       "level": "helps",
       "why": "",
       "chance": {
-       "130": 0.7008,
+       "130": 0.7014,
        "194": 0.5967
       }
      }
@@ -13503,20 +13503,23 @@
     "label": "Starting point",
     "playoff": 0.433,
     "title": 0.6245
+   },
+   {
+    "at": "2026-11-28T20:23:41Z",
+    "label": "Miami 45, Boston College 11; Notre Dame 52, Syracuse 17; Kentucky 24, Louisville 21",
+    "playoff": 0.4471,
+    "title": 0.5968
    }
   ],
   "open": [
    "401856757",
    "401856760",
-   "401856761",
    "401856763",
    "401856765",
    "401856873",
    "401856874",
    "401856876",
-   "401858311",
    "401858312",
-   "401858314",
    "401858537",
    "401858538",
    "401858539",
