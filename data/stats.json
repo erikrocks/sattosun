@@ -1,49 +1,9 @@
 {
  "season": 2026,
  "week": 12,
- "updated": "2026-11-27T23:01:34Z",
+ "updated": "2026-11-28T18:56:03Z",
  "source": "ESPN game summaries",
  "games": {
-  "401873083": {
-   "final": true,
-   "players": {
-    "riley moss": {
-     "team": "DEN",
-     "id": "4382401",
-     "cats": {
-      "fumbles": {
-       "FUM": "0",
-       "LOST": "0",
-       "REC": "1"
-      },
-      "defensive": {
-       "TOT": "4",
-       "SOLO": "2",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "1",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    },
-    "yahya black": {
-     "team": "PIT",
-     "id": "4430947",
-     "cats": {
-      "defensive": {
-       "TOT": "4",
-       "SOLO": "1",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "1",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
   "401873079": {
    "final": true,
    "players": {
@@ -182,6 +142,46 @@
        "TFL": "0",
        "PD": "1",
        "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873083": {
+   "final": true,
+   "players": {
+    "riley moss": {
+     "team": "DEN",
+     "id": "4382401",
+     "cats": {
+      "fumbles": {
+       "FUM": "0",
+       "LOST": "0",
+       "REC": "1"
+      },
+      "defensive": {
+       "TOT": "4",
+       "SOLO": "2",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "1",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    },
+    "yahya black": {
+     "team": "PIT",
+     "id": "4430947",
+     "cats": {
+      "defensive": {
+       "TOT": "4",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "1",
        "TD": "0"
       }
      }

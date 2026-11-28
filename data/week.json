@@ -2,26 +2,9 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-27T23:01:34Z",
+ "updated": "2026-11-28T18:55:59Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873083",
-   "kickoff": "2026-11-27T20:00Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Prime Video",
-   "watch": [],
-   "venue": "Acrisure Stadium, Pittsburgh, PA",
-   "away": {
-    "abbr": "DEN",
-    "score": 5
-   },
-   "home": {
-    "abbr": "PIT",
-    "score": 27
-   }
-  },
   {
    "id": "401873079",
    "kickoff": "2026-11-26T01:00Z",
@@ -88,6 +71,23 @@
    "home": {
     "abbr": "BUF",
     "score": 13
+   }
+  },
+  {
+   "id": "401873083",
+   "kickoff": "2026-11-27T20:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Prime Video",
+   "watch": [],
+   "venue": "Acrisure Stadium, Pittsburgh, PA",
+   "away": {
+    "abbr": "DEN",
+    "score": 5
+   },
+   "home": {
+    "abbr": "PIT",
+    "score": 27
    }
   },
   {
