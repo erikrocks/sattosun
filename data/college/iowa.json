@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-28T18:56:12Z",
+ "updated": "2026-11-28T19:02:33Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13064,7 +13064,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-11-28T18:56:12Z",
+  "updated": "2026-11-28T19:02:33Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13078,7 +13078,7 @@
       "id": "401858311",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "Halftime",
+      "detail": "12:29 - 3rd",
       "network": "",
       "away": {
        "id": "103",
@@ -13278,35 +13278,6 @@
       }
      },
      {
-      "id": "401858314",
-      "kickoff": "2026-11-28T17:00Z",
-      "state": "in",
-      "detail": "Halftime",
-      "network": "",
-      "away": {
-       "id": "87",
-       "abbr": "ND",
-       "name": "Notre Dame",
-       "rank": 4,
-       "score": 35
-      },
-      "home": {
-       "id": "183",
-       "abbr": "SYR",
-       "name": "Syracuse",
-       "rank": null,
-       "score": 10
-      },
-      "winner": null,
-      "pick": "87",
-      "why": "",
-      "level": "helps",
-      "chance": {
-       "87": 0.4472,
-       "183": 0.4
-      }
-     },
-     {
       "id": "401858540",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
@@ -13333,6 +13304,35 @@
       "chance": {
        "130": 0.4074,
        "194": 0.4474
+      }
+     },
+     {
+      "id": "401858314",
+      "kickoff": "2026-11-28T17:00Z",
+      "state": "in",
+      "detail": "13:21 - 3rd",
+      "network": "",
+      "away": {
+       "id": "87",
+       "abbr": "ND",
+       "name": "Notre Dame",
+       "rank": 4,
+       "score": 42
+      },
+      "home": {
+       "id": "183",
+       "abbr": "SYR",
+       "name": "Syracuse",
+       "rank": null,
+       "score": 10
+      },
+      "winner": null,
+      "pick": "87",
+      "why": "",
+      "level": "helps",
+      "chance": {
+       "87": 0.4472,
+       "183": 0.4118
       }
      },
      {
