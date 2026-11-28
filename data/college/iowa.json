@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-28T23:27:16Z",
+ "updated": "2026-11-28T23:37:35Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13064,7 +13064,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-11-28T23:27:16Z",
+  "updated": "2026-11-28T23:37:35Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13100,14 +13100,14 @@
       "level": "big",
       "chance": {
        "2509": 0.6562,
-       "84": 0.4299
+       "84": 0.4306
       }
      },
      {
       "id": "401856876",
       "kickoff": "2026-11-28T20:30Z",
       "state": "in",
-      "detail": "10:17 - 4th",
+      "detail": "7:40 - 4th",
       "network": "",
       "away": {
        "id": "2132",
@@ -13121,7 +13121,7 @@
        "abbr": "BYU",
        "name": "BYU",
        "rank": 10,
-       "score": 35
+       "score": 42
       },
       "winner": null,
       "pick": "2132",
@@ -13129,14 +13129,14 @@
       "level": "big",
       "chance": {
        "2132": 0.6129,
-       "252": 0.4462
+       "252": 0.4468
       }
      },
      {
       "id": "401858312",
       "kickoff": "2026-11-28T20:30Z",
       "state": "in",
-      "detail": "8:18 - 4th",
+      "detail": "7:04 - 4th",
       "network": "",
       "away": {
        "id": "150",
@@ -13150,7 +13150,7 @@
        "abbr": "WAKE",
        "name": "Wake Forest",
        "rank": 8,
-       "score": 24
+       "score": 31
       },
       "winner": null,
       "pick": "150",
@@ -13158,14 +13158,14 @@
       "level": "big",
       "chance": {
        "150": 0.5714,
-       "154": 0.4463
+       "154": 0.447
       }
      },
      {
       "id": "401856760",
       "kickoff": "2026-11-28T20:30Z",
       "state": "in",
-      "detail": "11:36 - 4th",
+      "detail": "8:18 - 4th",
       "network": "",
       "away": {
        "id": "59",
@@ -13187,21 +13187,21 @@
       "level": "helps",
       "chance": {
        "59": 0.35,
-       "61": 0.4465
+       "61": 0.4472
       }
      },
      {
       "id": "401858543",
       "kickoff": "2026-11-28T20:30Z",
       "state": "in",
-      "detail": "10:19 - 4th",
+      "detail": "5:59 - 4th",
       "network": "",
       "away": {
        "id": "30",
        "abbr": "USC",
        "name": "USC",
        "rank": 15,
-       "score": 42
+       "score": 45
       },
       "home": {
        "id": "26",
@@ -13215,7 +13215,7 @@
       "why": "",
       "level": "helps",
       "chance": {
-       "30": 0.4465,
+       "30": 0.4472,
        "26": 0.3529
       }
      },
@@ -13244,37 +13244,8 @@
       "why": "No. 6 Alabama is 7 spots ahead of Iowa in the at-large line. A loss might not drop it far enough, but it would help.",
       "level": "helps",
       "chance": {
-       "2": 0.5097,
-       "333": 0.4328
-      }
-     },
-     {
-      "id": "401856765",
-      "kickoff": "2026-11-29T00:00Z",
-      "state": "pre",
-      "detail": "",
-      "network": "",
-      "away": {
-       "id": "2633",
-       "abbr": "TENN",
-       "name": "Tennessee",
-       "rank": 5,
-       "score": null
-      },
-      "home": {
-       "id": "238",
-       "abbr": "VAN",
-       "name": "Vanderbilt",
-       "rank": null,
-       "score": null
-      },
-      "winner": null,
-      "pick": "238",
-      "why": "No. 5 Tennessee is 8 spots ahead of Iowa in the at-large line. A loss might not drop it far enough, but it would help.",
-      "level": "minor",
-      "chance": {
-       "2633": 0.4427,
-       "238": 0.4631
+       "2": 0.5104,
+       "333": 0.4321
       }
      },
      {
@@ -13302,8 +13273,37 @@
       "why": "No. 12 Oregon is 1 spot ahead of Iowa in the at-large line. A loss could drop it behind.",
       "level": "minor",
       "chance": {
-       "264": 0.4613,
-       "2483": 0.4431
+       "264": 0.4643,
+       "2483": 0.4432
+      }
+     },
+     {
+      "id": "401856765",
+      "kickoff": "2026-11-29T00:00Z",
+      "state": "pre",
+      "detail": "",
+      "network": "",
+      "away": {
+       "id": "2633",
+       "abbr": "TENN",
+       "name": "Tennessee",
+       "rank": 5,
+       "score": null
+      },
+      "home": {
+       "id": "238",
+       "abbr": "VAN",
+       "name": "Vanderbilt",
+       "rank": null,
+       "score": null
+      },
+      "winner": null,
+      "pick": "238",
+      "why": "No. 5 Tennessee is 8 spots ahead of Iowa in the at-large line. A loss might not drop it far enough, but it would help.",
+      "level": "minor",
+      "chance": {
+       "2633": 0.4433,
+       "238": 0.4637
       }
      },
      {
@@ -13331,13 +13331,13 @@
       "why": "",
       "level": "minor",
       "chance": {
-       "9": 0.4567,
-       "12": 0.4427
+       "9": 0.4573,
+       "12": 0.4434
       }
      }
     ],
     "note": "Chances come from playing out the rest of the season 20,000 times. This week's games use the betting line ESPN shows (its matchup predictor where there's none, its live win probability once a game starts). The Big Ten title game comes from the conference tiebreaker and is played out with ESPN's FPI ratings; other conference champions come from FPI's title odds. The committee is modeled loosely from its latest ranking: a loss costs a team about 6 spots (3 or 4 against a ranked team), a title-game loss 1 or 2, plus some random reshuffling. Treat it as an estimate, not a prediction of the committee. The field is 12: the ACC, Big Ten, Big 12 and SEC champions, the highest-ranked team from the other conferences, and the next seven in the ranking.",
-    "pct": 0.4465
+    "pct": 0.4471
    },
    "title": {
     "label": "Big Ten title",
@@ -13379,7 +13379,7 @@
       "id": "401858543",
       "kickoff": "2026-11-28T20:30Z",
       "state": "in",
-      "detail": "10:19 - 4th",
+      "detail": "5:59 - 4th",
       "network": "CBS",
       "away": {
        "id": "30",
