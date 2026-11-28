@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-28T19:43:07Z",
+ "updated": "2026-11-28T19:53:16Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13064,7 +13064,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-11-28T19:43:07Z",
+  "updated": "2026-11-28T19:53:16Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13078,7 +13078,7 @@
       "id": "401858311",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "13:56 - 4th",
+      "detail": "10:23 - 4th",
       "network": "",
       "away": {
        "id": "103",
@@ -13281,7 +13281,7 @@
       "id": "401858540",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "15:00 - 4th",
+      "detail": "14:54 - 4th",
       "network": "",
       "away": {
        "id": "130",
@@ -13310,7 +13310,7 @@
       "id": "401858314",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "13:09 - 4th",
+      "detail": "8:31 - 4th",
       "network": "",
       "away": {
        "id": "87",
@@ -13324,7 +13324,7 @@
        "abbr": "SYR",
        "name": "Syracuse",
        "rank": null,
-       "score": 16
+       "score": 17
       },
       "winner": null,
       "pick": "87",
@@ -13466,7 +13466,7 @@
       "id": "401858540",
       "kickoff": "2026-11-28T17:00Z",
       "state": "in",
-      "detail": "1:13 - 3rd",
+      "detail": "14:54 - 4th",
       "network": "Fox",
       "away": {
        "id": "130",
@@ -13487,7 +13487,7 @@
       "level": "helps",
       "why": "",
       "chance": {
-       "130": 0.7009,
+       "130": 0.7007,
        "194": 0.5967
       }
      }
