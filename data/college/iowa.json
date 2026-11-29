@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T01:00:01Z",
+ "updated": "2026-11-29T01:10:23Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13064,7 +13064,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-11-29T01:00:01Z",
+  "updated": "2026-11-29T01:10:23Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13078,7 +13078,7 @@
       "id": "401858538",
       "kickoff": "2026-11-29T00:00Z",
       "state": "in",
-      "detail": "11:36 - 2nd",
+      "detail": "6:25 - 2nd",
       "network": "",
       "away": {
        "id": "2509",
@@ -13099,15 +13099,15 @@
       "why": "Indiana is ranked behind Iowa, but a win over Purdue could put it in the Big Ten title game. Winning that would give it the automatic bid and put UCLA in the at-large line ahead of Iowa.",
       "level": "big",
       "chance": {
-       "2509": 0.6608,
-       "84": 0.4313
+       "2509": 0.6582,
+       "84": 0.4281
       }
      },
      {
       "id": "401856757",
       "kickoff": "2026-11-29T00:30Z",
       "state": "in",
-      "detail": "9:40 - 1st",
+      "detail": "7:28 - 1st",
       "network": "",
       "away": {
        "id": "2",
@@ -13128,22 +13128,22 @@
       "why": "No. 6 Alabama is 7 spots ahead of Iowa in the at-large line. A loss might not drop it far enough, but it would help.",
       "level": "helps",
       "chance": {
-       "2": 0.4919,
-       "333": 0.4242
+       "2": 0.4927,
+       "333": 0.4221
       }
      },
      {
       "id": "401856765",
       "kickoff": "2026-11-29T00:00Z",
       "state": "in",
-      "detail": "9:37 - 2nd",
+      "detail": "6:15 - 2nd",
       "network": "",
       "away": {
        "id": "2633",
        "abbr": "TENN",
        "name": "Tennessee",
        "rank": 5,
-       "score": 3
+       "score": 10
       },
       "home": {
        "id": "238",
@@ -13157,15 +13157,15 @@
       "why": "No. 5 Tennessee is 8 spots ahead of Iowa in the at-large line. A loss might not drop it far enough, but it would help.",
       "level": "helps",
       "chance": {
-       "2633": 0.4364,
-       "238": 0.4781
+       "2633": 0.434,
+       "238": 0.4799
       }
      },
      {
       "id": "401858541",
       "kickoff": "2026-11-29T00:30Z",
       "state": "in",
-      "detail": "8:05 - 1st",
+      "detail": "4:50 - 1st",
       "network": "",
       "away": {
        "id": "264",
@@ -13186,19 +13186,19 @@
       "why": "No. 12 Oregon is 1 spot ahead of Iowa in the at-large line. A loss could drop it behind.",
       "level": "minor",
       "chance": {
-       "264": 0.4592,
-       "2483": 0.4373
+       "264": 0.4472,
+       "2483": 0.4351
       }
      }
     ],
     "note": "Chances come from playing out the rest of the season 20,000 times. This week's games use the betting line ESPN shows (its matchup predictor where there's none, its live win probability once a game starts). The Big Ten title game comes from the conference tiebreaker and is played out with ESPN's FPI ratings; other conference champions come from FPI's title odds. The committee is modeled loosely from its latest ranking: a loss costs a team about 6 spots (3 or 4 against a ranked team), a title-game loss 1 or 2, plus some random reshuffling. Treat it as an estimate, not a prediction of the committee. The field is 12: the ACC, Big Ten, Big 12 and SEC champions, the highest-ranked team from the other conferences, and the next seven in the ranking.",
-    "pct": 0.4411
+    "pct": 0.4371
    },
    "title": {
     "label": "Big Ten title",
-    "pct": 0.8359,
+    "pct": 0.8459,
     "summary": [
-     "Iowa gets there in 3 of the 4 ways the remaining Big Ten games can finish, or 84% once each way is weighted by the odds of its games.",
+     "Iowa gets there in 3 of the 4 ways the remaining Big Ten games can finish, or 85% once each way is weighted by the odds of its games.",
      "A win by Purdue or Oregon clinches it."
     ],
     "games": [
@@ -13206,7 +13206,7 @@
       "id": "401858541",
       "kickoff": "2026-11-29T00:30Z",
       "state": "in",
-      "detail": "8:05 - 1st",
+      "detail": "4:50 - 1st",
       "network": "NBC",
       "away": {
        "id": "264",
@@ -13227,7 +13227,7 @@
       "level": "big",
       "why": "If Oregon wins, Iowa finishes in the top two whatever else happens. It would play UCLA if Purdue wins or Oregon if Indiana wins.",
       "chance": {
-       "264": 0.0416,
+       "264": 0.0382,
        "2483": 1.0
       }
      },
@@ -13235,7 +13235,7 @@
       "id": "401858538",
       "kickoff": "2026-11-29T00:00Z",
       "state": "in",
-      "detail": "11:36 - 2nd",
+      "detail": "7:00 - 2nd",
       "network": "FS1",
       "away": {
        "id": "2509",
@@ -13257,7 +13257,7 @@
       "why": "If Purdue wins, Iowa finishes in the top two whatever else happens, and plays UCLA.",
       "chance": {
        "2509": 1.0,
-       "84": 0.8288
+       "84": 0.8398
       }
      }
     ],
