@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-29T20:40:43Z",
+ "updated": "2026-11-29T20:50:50Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873087",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "4:24 - 4th",
+   "detail": "2:00 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873088",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "10:02 - 4th",
+   "detail": "4:52 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -42,7 +42,7 @@
    "venue": "Lucas Oil Stadium, Indianapolis, IN",
    "away": {
     "abbr": "NYG",
-    "score": 27
+    "score": 34
    },
    "home": {
     "abbr": "IND",
@@ -53,7 +53,7 @@
    "id": "401873089",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "End of 3rd",
+   "detail": "12:32 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -64,7 +64,7 @@
    "venue": "Hard Rock Stadium, Miami Gardens, FL",
    "away": {
     "abbr": "NYJ",
-    "score": 17
+    "score": 20
    },
    "home": {
     "abbr": "MIA",
@@ -75,7 +75,7 @@
    "id": "401873084",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "8:05 - 4th",
+   "detail": "3:39 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -97,7 +97,7 @@
    "id": "401873090",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "7:31 - 4th",
+   "detail": "4:02 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -112,14 +112,14 @@
    },
    "home": {
     "abbr": "JAX",
-    "score": 31
+    "score": 34
    }
   },
   {
    "id": "401873085",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "7:15 - 4th",
+   "detail": "2:54 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -134,7 +134,7 @@
    },
    "home": {
     "abbr": "HOU",
-    "score": 16
+    "score": 23
    }
   },
   {
