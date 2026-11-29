@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-29T19:20:21Z",
+ "updated": "2026-11-29T19:30:23Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873087",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "0:01 - 2nd",
+   "detail": "Halftime",
    "network": "CBS",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873088",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "2:17 - 2nd",
+   "detail": "0:11 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -53,7 +53,7 @@
    "id": "401873089",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "6:11 - 2nd",
+   "detail": "1:51 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -68,14 +68,14 @@
    },
    "home": {
     "abbr": "MIA",
-    "score": 0
+    "score": 3
    }
   },
   {
    "id": "401873084",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "1:41 - 2nd",
+   "detail": "Halftime",
    "network": "Fox",
    "watch": [
     {
@@ -97,7 +97,7 @@
    "id": "401873090",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "2:00 - 2nd",
+   "detail": "Halftime",
    "network": "Fox",
    "watch": [
     {
@@ -112,14 +112,14 @@
    },
    "home": {
     "abbr": "JAX",
-    "score": 21
+    "score": 28
    }
   },
   {
    "id": "401873085",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "1:55 - 2nd",
+   "detail": "0:12 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -130,7 +130,7 @@
    "venue": "Reliant Stadium, Houston, TX",
    "away": {
     "abbr": "BAL",
-    "score": 10
+    "score": 13
    },
    "home": {
     "abbr": "HOU",
