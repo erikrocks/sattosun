@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T21:00:54Z",
+ "updated": "2026-11-29T21:10:56Z",
  "through": "Week 12",
  "players": {
   "george kittle": {
@@ -604,8 +604,8 @@
      "team": "NO",
      "opp": "CIN",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "L 9-19",
+     "live": false,
      "cats": {
       "receiving": {
        "REC": "1",
@@ -4983,8 +4983,8 @@
      "team": "JAX",
      "opp": "TEN",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "W 37-20",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "1",

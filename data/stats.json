@@ -1,11 +1,11 @@
 {
  "season": 2026,
  "week": 12,
- "updated": "2026-11-29T21:00:54Z",
+ "updated": "2026-11-29T21:10:56Z",
  "source": "ESPN game summaries",
  "games": {
   "401873087": {
-   "final": false,
+   "final": true,
    "players": {
     "noah fant": {
      "team": "NO",
@@ -24,7 +24,7 @@
    }
   },
   "401873088": {
-   "final": false,
+   "final": true,
    "players": {}
   },
   "401873089": {
@@ -82,7 +82,7 @@
    }
   },
   "401873090": {
-   "final": false,
+   "final": true,
    "players": {
     "kaevon merriweather": {
      "team": "JAX",
