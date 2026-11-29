@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T03:44:57Z",
+ "updated": "2026-11-29T03:55:16Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13064,7 +13064,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-11-29T03:44:57Z",
+  "updated": "2026-11-29T03:55:16Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13078,14 +13078,14 @@
       "id": "401856757",
       "kickoff": "2026-11-29T00:30Z",
       "state": "in",
-      "detail": "11:37 - 4th",
+      "detail": "9:26 - 4th",
       "network": "",
       "away": {
        "id": "2",
        "abbr": "AUB",
        "name": "Auburn",
        "rank": null,
-       "score": 24
+       "score": 30
       },
       "home": {
        "id": "333",
@@ -13099,15 +13099,15 @@
       "why": "No. 6 Alabama is 7 spots ahead of Iowa in the at-large line. A loss might not drop it far enough, but it would help.",
       "level": "big",
       "chance": {
-       "2": 0.5674,
-       "333": 0.3852
+       "2": 0.5656,
+       "333": 0.3963
       }
      },
      {
       "id": "401858541",
       "kickoff": "2026-11-29T00:30Z",
       "state": "in",
-      "detail": "9:21 - 4th",
+      "detail": "4:12 - 4th",
       "network": "",
       "away": {
        "id": "264",
@@ -13126,17 +13126,17 @@
       "winner": null,
       "pick": "264",
       "why": "No. 12 Oregon is 1 spot ahead of Iowa in the at-large line. A loss could drop it behind.",
-      "level": "helps",
+      "level": "big",
       "chance": {
-       "264": 0.4694,
-       "2483": 0.4266
+       "264": 0.5498,
+       "2483": 0.4341
       }
      },
      {
       "id": "401856873",
       "kickoff": "2026-11-29T02:00Z",
       "state": "in",
-      "detail": "1:45 - 2nd",
+      "detail": "0:23 - 2nd",
       "network": "",
       "away": {
        "id": "9",
@@ -13153,23 +13153,52 @@
        "score": 42
       },
       "winner": null,
-      "pick": "12",
+      "pick": "9",
+      "why": "",
+      "level": "helps",
+      "chance": {
+       "9": 0.5976,
+       "12": 0.5147
+      }
+     },
+     {
+      "id": "401856874",
+      "kickoff": "2026-11-29T02:30Z",
+      "state": "in",
+      "detail": "1:14 - 2nd",
+      "network": "",
+      "away": {
+       "id": "239",
+       "abbr": "BAY",
+       "name": "Baylor",
+       "rank": null,
+       "score": 13
+      },
+      "home": {
+       "id": "248",
+       "abbr": "HOU",
+       "name": "Houston",
+       "rank": 18,
+       "score": 14
+      },
+      "winner": null,
+      "pick": "239",
       "why": "",
       "level": "minor",
       "chance": {
-       "9": 0.4333,
-       "12": 0.4539
+       "239": 0.5237,
+       "248": 0.5108
       }
      }
     ],
     "note": "Chances come from playing out the rest of the season 20,000 times. This week's games use the betting line ESPN shows (its matchup predictor where there's none, its live win probability once a game starts). The Big Ten title game comes from the conference tiebreaker and is played out with ESPN's FPI ratings; other conference champions come from FPI's title odds. The committee is modeled loosely from its latest ranking: a loss costs a team about 6 spots (3 or 4 against a ranked team), a title-game loss 1 or 2, plus some random reshuffling. Treat it as an estimate, not a prediction of the committee. The field is 12: the ACC, Big Ten, Big 12 and SEC champions, the highest-ranked team from the other conferences, and the next seven in the ranking.",
-    "pct": 0.4538
+    "pct": 0.5154
    },
    "title": {
     "label": "Big Ten title",
-    "pct": 0.3648,
+    "pct": 0.2962,
     "summary": [
-     "Iowa gets there in 1 of the 2 ways the remaining Big Ten games can finish, or 36% once each way is weighted by the odds of its games.",
+     "Iowa gets there in 1 of the 2 ways the remaining Big Ten games can finish, or 30% once each way is weighted by the odds of its games.",
      "A win by Oregon clinches it.",
      "A win by Washington ends it."
     ],
@@ -13178,7 +13207,7 @@
       "id": "401858541",
       "kickoff": "2026-11-29T00:30Z",
       "state": "in",
-      "detail": "9:21 - 4th",
+      "detail": "4:12 - 4th",
       "network": "NBC",
       "away": {
        "id": "264",
