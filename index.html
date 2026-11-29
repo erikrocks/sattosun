@@ -249,6 +249,10 @@
   .rf.me .bar i{background:var(--accent)}
   .rf .pc{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;color:var(--text)}
   .rfield .fnote{font-size:12px;line-height:1.45;color:var(--dim);margin:6px 0 0}
+  .rfield .sub{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin:12px 0 4px}
+  .rmedia{display:block;font-size:13px;line-height:1.45;color:var(--muted);padding:3px 0;text-decoration:none}
+  .rmedia b{color:var(--text);font-weight:600}
+  a.rmedia:hover b{color:var(--accent)}
   .rhist .h{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin-bottom:4px}
   .rh{display:flex;gap:10px;align-items:baseline;padding:5px 0;font-size:13px;line-height:1.4}
   .rh .t{flex:0 0 auto;min-width:62px;white-space:nowrap;color:var(--dim);font-variant-numeric:tabular-nums}
@@ -1000,6 +1004,17 @@ function rootingHTML(){
       ${mix.map(f => `<div class="rf${f.id === myId ? " me" : ""}"><span class="nm">${f.rank ? `<span class="rk">#${esc(f.rank)}</span>` : ""}${esc(f.name)}</span>
         <span class="bar"><i style="width:${Math.round(f.chance * 100)}%"></i></span><span class="pc">${pctText(f.chance)}</span></div>`).join("")}
       ${r.fieldNote ? `<p class="fnote">${esc(r.fieldNote)}</p>` : ""}</div>` : "";
+  // Bowl outlook (playoff view): where the school lands if it misses, and what outlets project. Gone once the real game is set.
+  const bw = key === "playoff" ? r.bowl : null, media = state.college.bowlMedia;
+  const postGame = (state.college.games || []).some(g => g.post);
+  const bar = (label, p, me) => `<div class="rf${me ? " me" : ""}"><span class="nm">${esc(label)}</span>
+      <span class="bar"><i style="width:${Math.round(p * 100)}%"></i></span><span class="pc">${pctText(p)}</span></div>`;
+  const bowlBlock = bw && !postGame ? `<div class="rfield"><div class="h">Bowl outlook</div>
+      ${bar("Playoff", bw.playoff, true)}${bar(bw.firstBowl, bw.first)}${bar("Another bowl", bw.other)}
+      <p class="fnote">The ${esc(bw.firstBowl)} gets the first pick of ${esc(bw.conf || "conference")} teams that miss the playoff; "another bowl" is the ${esc(bw.otherBowls)}. Bowls pick with more than the ranking in mind (fans, travel, matchups), so this is a guide.</p>
+      ${media && (media.items || []).length ? `<div class="sub">What others project</div>${media.items.map(m =>
+        `<a class="rmedia" href="${esc(m.url)}" target="_blank" rel="noopener"><b>${esc(m.source)}:</b> ${esc(m.pick)}</a>`).join("")}
+        ${media.note ? `<p class="fnote">${esc(media.note)}</p>` : ""}` : ""}</div>` : "";
   const moves = hist.map((h, i) => [h, hist[i - 1]]).slice(1).filter(([h]) => h[key] != null).reverse().slice(0, 8);
   const history = moves.length ? `<div class="rhist"><div class="h">How it's moved</div>${moves.map(([h, prev]) =>
       `<div class="rh"><span class="t">${tm(h)}</span><span class="l">${h.method ? "<i>" + esc(h.label) + "</i>" : esc(h.label)}</span>
@@ -1009,7 +1024,7 @@ function rootingHTML(){
     <div class="p" role="button" tabindex="0" aria-expanded="${open}" data-cg="rootclosed"><span class="pmain">
       ${(open ? r.summary : r.summary.slice(0, 1)).map(l => `<span class="rsum">${esc(l)}</span>`).join("")}
       ${open ? "" : `<span class="psub">${plural((r.games || []).length, "games")}${left && left < r.games.length ? `, ${left} still to play` : ""} · tap to open</span>`}</span>${CHEV}</div>
-    ${open ? [...(r.games || [])].sort((x, y) => (x.state === "post") - (y.state === "post")).map(row).join("") + field + history + (r.note ? `<div class="rnote">${esc(r.note)} Worked out ${esc(fmtTime(when))}.</div>` : "") : ""}</div>`;
+    ${open ? [...(r.games || [])].sort((x, y) => (x.state === "post") - (y.state === "post")).map(row).join("") + field + bowlBlock + history + (r.note ? `<div class="rnote">${esc(r.note)} Worked out ${esc(fmtTime(when))}.</div>` : "") : ""}</div>`;
 }
 // "Brown 173 pass yds · Phillips Jr. 76 rush yds · Vonnahme 61 rec yds": the leader of each, by last name.
 function statPreview(tops){
@@ -1028,7 +1043,7 @@ function collegeCard(g){
   const usRow = row(g.us, g.opp, true), oppRow = row(g.opp, g.us, false);
   const tops = topPerformers(box), abbr = state.college.team.abbr || "";
   const skey = "ps:" + g.id, sopen = state.copen.has(skey);     // player stats start folded; the preview shows the leaders
-  const place = g.where === "home" ? "Home" : g.where === "away" ? "Away" : "Neutral site";
+  const place = g.title && g.post ? g.title : g.where === "home" ? "Home" : g.where === "away" ? "Away" : "Neutral site";
   return `<article class="game ${g.state === "in" ? "live" : ""}">
     <div class="gtop">${collegeStatus(g)}<span class="count">${esc(place)}</span></div>
     <div class="teams">${g.where === "home" ? oppRow + usRow : usRow + oppRow}</div>

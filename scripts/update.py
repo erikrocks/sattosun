@@ -634,7 +634,8 @@ def college_game(ev, team_id):
     side = lambda c: {"id": str(c["team"].get("id")), "abbr": c["team"].get("abbreviation"), "name": c["team"].get("location") or c["team"].get("displayName"),
                       "rank": rank_of(c), "score": score_of(c) if state != "pre" else None}
     watch, venue = watch_info(comp)
-    return {"id": ev["id"], "kickoff": ev["date"], "state": state,
+    title = next((n.get("headline") for n in comp.get("notes") or [] if n.get("headline")), None)   # "Citrus Bowl", "CFP First Round"
+    return {"id": ev["id"], "kickoff": ev["date"], "state": state, "title": title,
             "detail": st.get("shortDetail", "") if state != "pre" else "", "network": network,
             "watch": watch if state != "post" else [], "venue": venue,
             "where": "neutral" if comp.get("neutralSite") else us.get("homeAway", "home"),
@@ -804,13 +805,17 @@ def update_college(key, school, full):
     try:
         team = get_json(f"{COLLEGE}/teams/{team_id}")["team"]
         sched = get_json(f"{COLLEGE}/teams/{team_id}/schedule")
-        events = list(sched.get("events", []))
+        events, post_ids = list(sched.get("events", [])), set()
         try:                                             # bowl / playoff games live under a separate season type
             post = get_json(f"{COLLEGE}/teams/{team_id}/schedule?seasontype=3")
+            post_ids = {e["id"] for e in post.get("events", [])}
             events += [e for e in post.get("events", []) if e["id"] not in {x["id"] for x in events}]
         except Exception:
             pass
         games = sorted((college_game(e, team_id) for e in events), key=lambda g: g["kickoff"])
+        for g in games:
+            if g["id"] in post_ids:
+                g["post"] = True                         # a bowl or playoff game
     except Exception as e:
         problem(f"college schedule for {key} failed: {e}")
         return
@@ -858,6 +863,7 @@ def update_college(key, school, full):
                  "record": record, "standing": standing, "confNote": conf_note,
                  "rank": polls[0]["rank"] if polls else (ranked[0] if ranked else None), "polls": polls},
         "games": games, "box": box, "leaders": season_leaders(box), "news": news, "rooting": rooting,
+        "bowlMedia": read_json(f"data/college/{key}-media.json"),   # hand-kept: what outlets project, with links
     })
     print(f"college {key}: {len(games)} games, {len(box)} box scores, {len(news)} news items")
 
@@ -1354,6 +1360,7 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
     base = {t: float(r) for t, r in rank_of.items()}
     made = in_title = 0
     seats = {}                                                     # every team's share of the simulated fields
+    bowl = {"playoff": 0, "first": 0, "other": 0}                  # where the school lands: field, first conference pick, rest
     open_titles = [g for g in titles.values() if not g["winner"]]
     tally = {g["id"]: {g["away"]["id"]: [0, 0], g["home"]["id"]: [0, 0]} for g in open_regular + open_titles}
     for _ in range(SIMS):
@@ -1410,6 +1417,13 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
             field.add(t)
         hit = me in field
         made += hit
+        if hit:
+            bowl["playoff"] += 1
+        elif conf and me in score:                                 # first pick of the conference's teams left out?
+            left = [t for t in order if conf_of.get(t) == conf and t not in field]
+            bowl["first" if left and left[0] == me else "other"] += 1
+        else:
+            bowl["other"] += 1
         for t in field:
             seats[t] = seats.get(t, 0) + 1
         for g in open_regular + open_titles:
@@ -1419,7 +1433,14 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
     enough = max(100, SIMS // 100)                                 # an outcome seen this rarely is too noisy to quote
     cond = {gid: {t: (h / n if n >= enough else None) for t, (h, n) in sides.items()} for gid, sides in tally.items()}
     playoff_chances.field = {t: n / SIMS for t, n in seats.items()}   # read by playoff_view; the return stays as it was
+    playoff_chances.bowl = {k: n / SIMS for k, n in bowl.items()}
     return made / SIMS, cond, (in_title / SIMS if model else None)
+
+
+# 2026-27 keeps the 2025 bowl tie-ins. The Citrus gets the Big Ten's first pick after the playoff; the order of the
+# rest isn't published, so they're one group here.
+FIRST_BOWL = {"Big Ten": "Citrus Bowl"}
+OTHER_BOWLS = {"Big Ten": "ReliaQuest, Music City, Duke's Mayo or another Big Ten bowl"}
 
 
 def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, reach, sim):
@@ -1589,6 +1610,11 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
     note += (" The field is 12: the ACC, Big Ten, Big 12 and SEC champions, the highest-ranked team from the other conferences, "
              "and the next seven in the ranking.")
     view = {"label": "Playoff", "summary": lines, "games": finish_rows(rows, 10), "note": note}
+    if sim and chance is not None and getattr(playoff_chances, "bowl", None):
+        first = FIRST_BOWL.get(conf_name)
+        if first:                                                  # where the school ends up if it misses the field
+            view["bowl"] = {**{k: round(v, 3) for k, v in playoff_chances.bowl.items()}, "first": round(playoff_chances.bowl["first"], 3),
+                            "firstBowl": first, "otherBowls": OTHER_BOWLS.get(conf_name, ""), "conf": conf_name}
     if sim and chance is not None:
         # The projected field: every team with a real chance, and the bid no ranked team holds yet.
         field = getattr(playoff_chances, "field", {})

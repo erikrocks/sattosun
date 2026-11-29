@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T05:06:50Z",
+ "updated": "2026-11-29T05:31:54Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -33,6 +33,7 @@
    "id": "401858426",
    "kickoff": "2026-09-05T20:15Z",
    "state": "post",
+   "title": null,
    "detail": "Final",
    "network": "BTN",
    "watch": [],
@@ -59,6 +60,7 @@
    "id": "401856788",
    "kickoff": "2026-09-12T23:30Z",
    "state": "post",
+   "title": null,
    "detail": "Final",
    "network": "NBC",
    "watch": [],
@@ -85,6 +87,7 @@
    "id": "401858471",
    "kickoff": "2026-09-19T20:00Z",
    "state": "post",
+   "title": null,
    "detail": "Final",
    "network": "FS1",
    "watch": [],
@@ -111,6 +114,7 @@
    "id": "401858463",
    "kickoff": "2026-09-26T19:30Z",
    "state": "post",
+   "title": null,
    "detail": "Final",
    "network": "CBS",
    "watch": [],
@@ -137,6 +141,7 @@
    "id": "401858473",
    "kickoff": "2026-10-03T19:30Z",
    "state": "post",
+   "title": null,
    "detail": "Final",
    "network": "CBS",
    "watch": [],
@@ -163,6 +168,7 @@
    "id": "401858487",
    "kickoff": "2026-10-10T01:00Z",
    "state": "post",
+   "title": null,
    "detail": "Final",
    "network": "Fox",
    "watch": [],
@@ -189,6 +195,7 @@
    "id": "401858497",
    "kickoff": "2026-10-24T19:30Z",
    "state": "post",
+   "title": null,
    "detail": "Final",
    "network": "FS1",
    "watch": [],
@@ -215,6 +222,7 @@
    "id": "401858502",
    "kickoff": "2026-10-31T16:00Z",
    "state": "post",
+   "title": null,
    "detail": "Final",
    "network": "Fox",
    "watch": [],
@@ -241,6 +249,7 @@
    "id": "401858513",
    "kickoff": "2026-11-08T00:30Z",
    "state": "post",
+   "title": null,
    "detail": "Final",
    "network": "Fox",
    "watch": [],
@@ -267,6 +276,7 @@
    "id": "401858519",
    "kickoff": "2026-11-15T00:30Z",
    "state": "post",
+   "title": null,
    "detail": "Final",
    "network": "NBC",
    "watch": [],
@@ -293,6 +303,7 @@
    "id": "401858527",
    "kickoff": "2026-11-21T19:30Z",
    "state": "post",
+   "title": null,
    "detail": "Final",
    "network": "BTN",
    "watch": [],
@@ -319,6 +330,7 @@
    "id": "401858536",
    "kickoff": "2026-11-27T17:08Z",
    "state": "post",
+   "title": null,
    "detail": "Final",
    "network": "CBS",
    "watch": [],
@@ -12920,16 +12932,40 @@
  ],
  "news": [
   {
-   "headline": "How Iowa Hawkeyes football can reach Big Ten Championship Game",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaUhJNXoxMmM2cFUzTE9HX05FdVdTTk9sQjNHclBaT0lBaDNXSjZRV2FKOHFGQlRYLTVKTjljRHNGS2tDbVAtY2dXY1BTV0RWQlhobF9ncTNubUhYMC02a2l3Zm1PS3o3czBrcjdIbnZScVoyV2FneXhZMTlobmxqRFExaFZiQ2xOQ2dSWm0yc0lQaHlTSEU3dWZRMFVTdHhCSEFueXY1eExMMkF3bE8xd3ZXc2xjc0Zja2dYLXl4WUdOc2tnWktQVC1XT3paOUpWTkJHWVF0bmxGMlVGX0E?oc=5",
-   "published": "2026-11-28T17:01:00Z",
+   "headline": "Explaining the tiebreakers that kept Iowa football out of the Big Ten Championship",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ1NnZ3BSTmpEeElESjZURlFmWHRXdmRBc3lkemFON3V1UTB1TjlkejR6TjZaMnVPRTZuSDNuZnhUQ1hNY2FEYXMtcnpiNmZ5MDR5cGJUSkhZTFpfbDRhcThmdlhXMVdoUzlmcllqWnFjTXd0V2JwSWRlejRra2c1b1E4ek5FbkRkQzZTX3R6YVJwM2RkRDlGZlJIbFFuaU9hclo3MzV3MGRudGdMSkgtdWhtQkpVa2dC?oc=5",
+   "published": "2026-11-29T05:03:46Z",
+   "source": "The Daily Iowan"
+  },
+  {
+   "headline": "Did Iowa football make Big Ten Championship game? Here's the answer.",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLWU2XzNpNU5pWmdFVUlLdjMxd0pGVC14RUVRS3hyZHQ5Ul9ibkNiQlBOZHZBc0g5ZVFaLVA4blBrNVdkeUNXcnMyOXFYVHk2OGEtSkhKT0RlNVFKTUpqSEltUnpOTjNGNVVhaFRNM2RwWDR6VkdHZlhqc2lVN1lVV2ozT1g4TU85S0hGa0xBclFjR19PcW84dkZObXIyMDdpeEdzMDY2eFhLTW1ia1VIaDlYYjhmcnR4ZXkwV1FySms1N2M3OVdHOS1OX3U1V3dQWTNtSy1qcVUxb2V5ZGtIcWR3cG95QnpHYzQ4UUhCVVRVWENKbEhz?oc=5",
+   "published": "2026-11-29T04:42:00Z",
    "source": "Hawk Central"
   },
   {
-   "headline": "Iowa fans chant ‘CFP’ as dominant win over Nebraska keeps Hawkeyes in mix for Playoff",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWUd3YzlXODNDRUZEWVZTMW9velVyd3RNVjZFY01CdXQ0YmtqWEo3ejFmU1hzNkVHQ3ljWUxoZ1ZfbzdHeG8wSWo4WkpuZ2lqcjBGRVVQR1ZiRVdwdDVDcXY0Zzk0allNa0VTLW9HUEszSVFWeWlMdlNRQTVVZTBnOUhDRWtla2Zha2dsNGVHaFhFOVE?oc=5",
-   "published": "2026-11-28T15:11:00Z",
-   "source": "The New York Times"
+   "headline": "Solon's Maddox Kelley commits to Iowa football",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWm5iVjM4ZlNKMFlvXzhCQ3ZyTUhJazJOV2FKODdzaE1MbnpMX1J6RlJLN0RfZXBCQzdPZ0RneTc3RnBNaEtUNlNvZFhZT2FadzRpcDV3blI5cXhySUVZUmRJOFlmdTNSdGt1VWJCMlJBaE5UY0hnVHl3RHhBZm55TS1XZ3BlckYyMTFHREY5U1F0ekhtcnR5RzdTSHVQNmNPOUotUW51Q3cxU2M3OFhLNGxMbk5JNFpFSzEwUC1ubHU0WTViamRlbXZkaWtTaUE?oc=5",
+   "published": "2026-11-29T01:22:00Z",
+   "source": "Hawk Central"
+  },
+  {
+   "headline": "How Iowa Hawkeyes football can reach Big Ten Championship Game",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaUhJNXoxMmM2cFUzTE9HX05FdVdTTk9sQjNHclBaT0lBaDNXSjZRV2FKOHFGQlRYLTVKTjljRHNGS2tDbVAtY2dXY1BTV0RWQlhobF9ncTNubUhYMC02a2l3Zm1PS3o3czBrcjdIbnZScVoyV2FneXhZMTlobmxqRFExaFZiQ2xOQ2dSWm0yc0lQaHlTSEU3dWZRMFVTdHhCSEFueXY1eExMMkF3bE8xd3ZXc2xjc0Zja2dYLXl4WUdOc2tnWktQVC1XT3paOUpWTkJHWVF0bmxGMlVGX0E?oc=5",
+   "published": "2026-11-29T00:39:00Z",
+   "source": "Hawk Central"
+  },
+  {
+   "headline": "Live Updates | Tracking Iowa Football's Big Ten And CFP Chances",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPendzbFZpNDlwLWZlYnh6SEFLQmxPaHJiTUdIajE2azhsVk1SeXJNeHI5RXRJZE91akc2ZWZJRTdEcXd4eUgyYVk5NHpKazdRaGxzaGdDNWZTamxlSGpxd1hGd21TU0laZEszMWRSanVSWGtkVm5vZUgxS01BWGtDdWp4bElORFM0cUw3c0pjUGFjUHpSaktlcE1lRXpoSEFvNk5qMA?oc=5",
+   "published": "2026-11-28T20:00:32Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "Iowa Football Stock Report: Nebraska Win Gives Hawkeyes Every Reason to Believe",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY3RkVWpWcUlqZXJuY2xsd0xxeHJKT2pDc3NzWU96U3ZzbHhSblpDbXZFN0dMc1g4QWl6cTF1NTBmd3dXcTNWcXEwWDFKaEdjTEZicGk3VlJGY0FhaXBHVmNQT2p6VUVMUFhqUnFnaFRXT2FRaS1wdFZ4M2dWVVhTUG4zdXl3NldadUZrakxQSE9zcDFkRWdBeQ?oc=5",
+   "published": "2026-11-28T18:41:37Z",
+   "source": "Sports Illustrated"
   },
   {
    "headline": "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
@@ -12944,6 +12980,12 @@
    "source": "Black Heart Gold Pants"
   },
   {
+   "headline": "A good story? Look no further than Kirk Ferentz and Iowa football",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc0RQYzFzS19GMWh1OXVycTFpR1pGaTdXakVBbEJrVERGbm5rS05ITXFJV0ZnVnVnXzFLS1ZoSExfR3hkWkkxd3NveTVsWks3REU1YTdJSXVFSnBnYVBUSUhwSDhlU0VsX2FzeXdBSWpVSkZwMldmV3BJOGxBVHdGakFVQXRlanY3eVRfUVFHVWFlYWgwWWlLQXA1S3FCcVM4d19uenR4ZVpUbVU0UTFSRzJpVUx6WkQ3aENzT1ZFZkF2SDBOLVR0X1YyNDhxRmZsLWhXaWoyNjA0UkdwNnBycHlXWVhJbmlPVmFrQg?oc=5",
+   "published": "2026-11-28T14:13:00Z",
+   "source": "Hawk Central"
+  },
+  {
    "headline": "Iowa Football Report Card: Hawkeyes Add Style Points Against Nebraska",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0d3bnZ6X2Njczg0dmtDZ2FWZDYyeW1TX0RfLVFMSWNoYlY5ZlpmWUhRdnJrX3pBMXF2U2xxRTh4S3dxLTV6bjF2Y195YnlYOVlibmJTLWh3T3ljcks1OE1YQWQ3RDlRbl9wUlVZYnk4ejVDSkFiNGFEUnpPYk1ielpITE9NZGhTMXJvZ1FVbWZXdw?oc=5",
    "published": "2026-11-28T11:30:00Z",
@@ -12956,15 +12998,15 @@
    "source": "The New York Times"
   },
   {
-   "headline": "How Iowa football can reach Big Ten Championship Game in Indianapolis",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaTJHRnk1bEhDTGVIMnFwbWpIR0FKamxaN01fU080NG9fVzlVT1lGdHhQeURDUWlHeG5yaTZhTmFOU2NuZU1OaVhpZ2FZXzUxdU5aZWdxX0IwTHByZ2Y3aG50M2hQbWxsaU9rN1BEUXpwcGduV3NHYzRMczRBbDBuWVdxRDRzdzRoVEduVFNhNjVxTUQzS3AwRHpUQWFfZ2lzSmR6NHdFT0pqTnFFOWVtUXdCdnliSThELW9scEhsRWwtN1hma2hvUDByNDV3M05OVVVGVFFzNEFMREpSNHc?oc=5",
-   "published": "2026-11-28T04:54:07Z",
-   "source": "Hawk Central"
-  },
-  {
    "headline": "Iowa’s Defense And QB Brown Crush Nebraska In CFP Stunner",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1pITUhQUk9GYUxaaURfYTdCRGs3cC1kN05YQzBRWVNDdTFZOFZEUERqdjlhY3BXTkFtZDVrM012NXA0OTBWemhsUmVraXRKajV5MW9xcTBCVHNpbVlHOEN2SG9aTnNTUm1rWVJsQ0xwdmJ2a2V5RzY1cmFLbmpkc1h1Mk16RXRtT3dIN3VaSkVmQlBBNGhIdg?oc=5",
    "published": "2026-11-28T04:15:00Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "Iowa’s Hank Brown Proves CFP Dreams Are Real Again",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObUcwVjEtem8yRnVUXzBXSFl4TXdMOENvQjctT2k4d3JWcU02Z1NYTkkyenBpamNNTFY1OXYzU2ZiYmdRMFI0Yk14cldKNDdrUDZuUEFhYU84Z0dNLWp0VEl6cVJobTFQRXVsS2d0ZTk5RW0wX3JtU1NBX2pqMFF1R1lFTGtlTjMtQnlWUWpmZHlTX1FkVjZZ?oc=5",
+   "published": "2026-11-28T02:47:00Z",
    "source": "Yahoo Sports"
   },
   {
@@ -12972,6 +13014,12 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBybkd0b0RzTkM5VjR5Y2J1bzBPMW5xZkRGdVZlSGFIR1ptNVlpdjFWUllFUU5wbWktTGJDeVROZ0FuQjU2WTZjUWV3TnpodmJ4TWpraDRWUk1FQi1tVFBRWTJDRlNxY0FPYzIxeS1ydVhKUkxUdV9ZcGFSMA?oc=5",
    "published": "2026-11-28T01:35:16Z",
    "source": "The Daily Iowan"
+  },
+  {
+   "headline": "Matt Rhule Addresses Nebraska’s Costly Mistake That Has Become Four-Year Trend Against Iowa",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcEpTbWFWNDZlSnhwd1hzRUlRM2VaM2lVdjVOYXlBNmswd2E5MUwwM0NFQjJhWWFVY3F2eW52TUJJaEoxNzE4YTVLTzY2bjJQQl9RVmVHUUZ5NFpFVHhvd2E2amxjTU9yd3JpX0k0TW9hTjZsYTBXSVAtMDlrdzUycEptV1hRdXZBT1B2aE1RdHVWS2F6VVdmWEYzT1hQWGwxcWp3cw?oc=5",
+   "published": "2026-11-28T01:23:00Z",
+   "source": "Yahoo Sports"
   },
   {
    "headline": "No. 13 Iowa football sends powerful message to Playoff Selection Committee with 31-7 drubbing of Nebraska",
@@ -12998,40 +13046,10 @@
    "source": "The Daily Iowan"
   },
   {
-   "headline": "Updated Iowa football Big Ten Championship Game scenarios",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUtjZUFIcjNkZUY3NTdwcDkzWDRMQWFuWG5SdWpOYm9FM3RWd19CdXVzN1A5eHczVnkzSjFuaU14YUdkT2dBeXVTTHFyUGVYaFphTG9VTF84Y19wajZlUC12THd0a2c5cEd2YnVCM2NxZ1d3MnFZNjlBa1JwVklyVnpzTnpRZXRXQlpOeU9QWDFCZFBwaUZxWHhwbw?oc=5",
-   "published": "2026-11-27T23:40:35Z",
-   "source": "Yahoo Sports"
-  },
-  {
    "headline": "Adam Carriker's Gut Reaction: Nebraska Owned by Iowa Yet Again",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYnNvQXZVSFVXcy1qZmwtTHVTRmZJSjE0cVBiRmxjTTE3aEtQRldxN2V0U2xPSGlkVnhNaktYWVRDRGdXdi1JN3hCT0ltMlRuN3B3TXNlOVNQYnN4YmU0SVZ3T3N0Tm1CV2k0MHVVeUotNnk2enRvWUU0TnU5amRUakwxbGswNDViWVpseF9ua2szSnRadnlhdXhuYUpwcXVZZ1lYX3lvNkEzYTJS?oc=5",
    "published": "2026-11-27T23:33:43Z",
    "source": "Sports Illustrated"
-  },
-  {
-   "headline": "Grading No. 13 Iowa’s 31-7 victory over No. 25 Nebraska",
-   "url": "https://dailyiowan.com/2026/11/27/grading-no-13-iowas-31-7-victory-over-no-25-nebraska/",
-   "published": "2026-11-27T23:29:14Z",
-   "source": "The Daily Iowan"
-  },
-  {
-   "headline": "Leistikow's 4 thoughts off Iowa's 31-7 statement win vs Nebraska",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUFd5V0pnaU9GcS03NXhOUVI4LTFxVktvWXZUQlNMNkRqMVkxUWlJSGFoZVZ2THN4MUhjVGNjWVQ0TUhJQ0hocVFmcElheTlMaVJ5ci1RU0tDTjV1UzNGUHRiQTVhZTgzcVNSNVlBWGpCcXFlUTYyNVlZalZhekZtaUNIRm93MlRNM044Zmktd3pIeHhSQ1BoSlc1UWdXaWVMT25OTXB6emltdjNDTlY5ZWswRmtCQ1VZcDJlQWYzTlVhUFdYcWZzNlF4T1RxdEpW?oc=5",
-   "published": "2026-11-27T23:20:00Z",
-   "source": "Hawk Central"
-  },
-  {
-   "headline": "Can Iowa make the CFP? Media reactions to Hawkeyes' statement vs. Nebraska",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTWVGc1psNXJTbGFCR1lWZGlGTG9KcmdKYzVhUnEwZ0ltUnpRRkQ0NEcxaGhTZnVYUjJNZ195aE9YZmV0cWM3WXI4ZXo4bExzczBDYnVsZTF3NWo4eERpSG5lbV85clo2UEZrbjktY2pyUmc2U0hmeVZweFBzcUVUSUJUaU52TndPQXczbnFvUTdXLURqejhITTNZZlQ4dlZW?oc=5",
-   "published": "2026-11-27T23:19:03Z",
-   "source": "Yahoo Sports"
-  },
-  {
-   "headline": "Numbers That Stood Out From Iowa Football's Win Over Nebraska",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOEUyWGVHTG1NQ2FKNm9tWnBoZlZEOWcyX2tNLVhEYk5ESm1VakhVOExqZFlNN0tFWm5OWkhreFE2OTV3cjRHcVducG56X3RVbzZPYnlTTUhPM1NhcmZETUc1cW92cS1kSlY2d2kxaHJ1MVZWZVFFbENvVm9KeDZiMHBwUEtpa0lOenlrUVJoRTBMcjVjQ3RVN09aQ2I0ZWM?oc=5",
-   "published": "2026-11-27T23:02:16Z",
-   "source": "Yahoo Sports"
   },
   {
    "headline": "Nebraska Cornhuskers vs. Iowa Hawkeyes: Full Highlights",
@@ -13056,23 +13074,18 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0xzemtVdWJ5YkFQRmxfUkswaWR2RDhDbEN0Zkx6Q21QaC1hNjlrenlQRUpGOUFXZGtqTm5jam4tNFltc1VxOGgzdWhpU29zcEZrS25RckFHN1IzZlN0cXdLdEtBYzNlNGlWdHhnVkg4TVNXVGRhODhNU21LcHBnRTBSc1I2aW5ZbkxXb3ZzQ18tTktjUDBn?oc=5",
    "published": "2026-11-27T21:42:13Z",
    "source": "Corn Nation"
-  },
-  {
-   "headline": "Hank Brown rushes for three touchdowns, throws for another in No. 13 Iowa's 31-7 win over Nebraska",
-   "url": "http://www.espn.com/ncf/recap?gameId=401858536",
-   "published": "2026-11-27T21:37:32Z",
-   "source": "ESPN"
   }
  ],
  "rooting": {
-  "updated": "2026-11-29T05:06:50Z",
+  "updated": "2026-11-29T05:31:54Z",
   "default": "playoff",
   "views": {
    "playoff": {
     "label": "Playoff",
     "summary": [
      "Iowa won't play for the Big Ten title, so its way in is an at-large spot.",
-     "It needs one of 7 at-large spots. At No. 13 in the committee's ranking it is 9th in line, so 2 of the 8 teams ahead of it need to fall behind it."
+     "It needs one of 7 at-large spots. At No. 13 in the committee's ranking it is 9th in line, so 2 of the 8 teams ahead of it need to fall behind it.",
+     "8 teams are all but in. Iowa (33%) is competing with Texas Tech (79%), Indiana (79%), Alabama (75%) and UCLA (26%) for what's left."
     ],
     "games": [
      {
@@ -13135,6 +13148,115 @@
      }
     ],
     "note": "Chances come from playing out the rest of the season 20,000 times. This week's games use the betting line ESPN shows (its matchup predictor where there's none, its live win probability once a game starts). The Big Ten title game comes from the conference tiebreaker and is played out with ESPN's FPI ratings; other conference champions come from FPI's title odds. The committee is modeled loosely from its latest ranking: a loss costs a team about 6 spots (3 or 4 against a ranked team), a title-game loss 1 or 2, plus some random reshuffling. Treat it as an estimate, not a prediction of the committee. The field is 12: the ACC, Big Ten, Big 12 and SEC champions, the highest-ranked team from the other conferences, and the next seven in the ranking.",
+    "bowl": {
+     "playoff": 0.335,
+     "first": 0.428,
+     "other": 0.237,
+     "firstBowl": "Citrus Bowl",
+     "otherBowls": "ReliaQuest, Music City, Duke's Mayo or another Big Ten bowl",
+     "conf": "Big Ten"
+    },
+    "field": [
+     {
+      "id": "61",
+      "name": "Georgia",
+      "rank": 1,
+      "conf": "SEC",
+      "chance": 1.0
+     },
+     {
+      "id": "254",
+      "name": "Utah",
+      "rank": 2,
+      "conf": "Big 12",
+      "chance": 1.0
+     },
+     {
+      "id": "251",
+      "name": "Texas",
+      "rank": 3,
+      "conf": "SEC",
+      "chance": 1.0
+     },
+     {
+      "id": "87",
+      "name": "Notre Dame",
+      "rank": 4,
+      "conf": "",
+      "chance": 1.0
+     },
+     {
+      "id": "2633",
+      "name": "Tennessee",
+      "rank": 5,
+      "conf": "SEC",
+      "chance": 1.0
+     },
+     {
+      "id": "2390",
+      "name": "Miami",
+      "rank": 7,
+      "conf": "ACC",
+      "chance": 1.0
+     },
+     {
+      "id": "154",
+      "name": "Wake Forest",
+      "rank": 8,
+      "conf": "ACC",
+      "chance": 0.998
+     },
+     {
+      "id": "252",
+      "name": "BYU",
+      "rank": 10,
+      "conf": "Big 12",
+      "chance": 0.994
+     },
+     {
+      "id": "2641",
+      "name": "Texas Tech",
+      "rank": 11,
+      "conf": "Big 12",
+      "chance": 0.792
+     },
+     {
+      "id": "84",
+      "name": "Indiana",
+      "rank": 14,
+      "conf": "Big Ten",
+      "chance": 0.789
+     },
+     {
+      "id": "333",
+      "name": "Alabama",
+      "rank": 6,
+      "conf": "SEC",
+      "chance": 0.753
+     },
+     {
+      "id": "2294",
+      "name": "Iowa",
+      "rank": 13,
+      "conf": "Big Ten",
+      "chance": 0.335
+     },
+     {
+      "id": "26",
+      "name": "UCLA",
+      "rank": 9,
+      "conf": "Big Ten",
+      "chance": 0.265
+     },
+     {
+      "id": "30",
+      "name": "USC",
+      "rank": 15,
+      "conf": "Big Ten",
+      "chance": 0.071
+     }
+    ],
+    "fieldNote": "Plus one spot for the highest-ranked team from the American, Conference USA, MAC, Mountain West, Pac-12 and Sun Belt, champion or not. None of them is ranked yet.",
     "pct": 0.3346
    },
    "title": {
@@ -13224,6 +13346,33 @@
    "401869533",
    "401869534",
    "401869545"
+  ]
+ },
+ "bowlMedia": {
+  "_help": "Hand-kept: where outlets project Iowa's bowl. Update asOf and items when new projections come out; the updater copies this into iowa.json.",
+  "asOf": "2026-11-28",
+  "note": "Published before Iowa's Nov. 27 win over Nebraska and Saturday's results.",
+  "items": [
+   {
+    "source": "CBS Sports",
+    "pick": "Citrus Bowl vs Oklahoma",
+    "url": "https://www.cbssports.com/college-football/news/college-football-bowl-projections-cfp-bracket-predictions-week-13-2026/"
+   },
+   {
+    "source": "USA Today",
+    "pick": "Citrus Bowl vs Ole Miss",
+    "url": "https://www.si.com/college/iowa/football/iowa-football-bowl-projections-cfp-citrus-bowl"
+   },
+   {
+    "source": "Sports Illustrated",
+    "pick": "Citrus Bowl vs LSU",
+    "url": "https://www.si.com/college/iowa/football/iowa-football-bowl-projections-cfp-citrus-bowl"
+   },
+   {
+    "source": "ESPN",
+    "pick": "Music City Bowl vs Kentucky",
+    "url": "https://www.si.com/college/iowa/football/iowa-football-bowl-projections-cfp-citrus-bowl"
+   }
   ]
  }
 }

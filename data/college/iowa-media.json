@@ -1,0 +1,11 @@
+{
+ "_help": "Hand-kept: where outlets project Iowa's bowl. Update asOf and items when new projections come out; the updater copies this into iowa.json.",
+ "asOf": "2026-11-28",
+ "note": "Published before Iowa's Nov. 27 win over Nebraska and Saturday's results.",
+ "items": [
+  {"source": "CBS Sports", "pick": "Citrus Bowl vs Oklahoma", "url": "https://www.cbssports.com/college-football/news/college-football-bowl-projections-cfp-bracket-predictions-week-13-2026/"},
+  {"source": "USA Today", "pick": "Citrus Bowl vs Ole Miss", "url": "https://www.si.com/college/iowa/football/iowa-football-bowl-projections-cfp-citrus-bowl"},
+  {"source": "Sports Illustrated", "pick": "Citrus Bowl vs LSU", "url": "https://www.si.com/college/iowa/football/iowa-football-bowl-projections-cfp-citrus-bowl"},
+  {"source": "ESPN", "pick": "Music City Bowl vs Kentucky", "url": "https://www.si.com/college/iowa/football/iowa-football-bowl-projections-cfp-citrus-bowl"}
+ ]
+}
