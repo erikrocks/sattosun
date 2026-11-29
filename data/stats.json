@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 12,
- "updated": "2026-11-29T19:13:57Z",
+ "updated": "2026-11-29T19:20:22Z",
  "source": "ESPN game summaries",
  "games": {
   "401873087": {
@@ -60,7 +60,7 @@
        "AVG": "15.5",
        "TD": "1",
        "LONG": "19",
-       "TGTS": "2"
+       "TGTS": "3"
       }
      }
     }
