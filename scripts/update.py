@@ -1353,6 +1353,7 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
 
     base = {t: float(r) for t, r in rank_of.items()}
     made = in_title = 0
+    seats = {}                                                     # every team's share of the simulated fields
     open_titles = [g for g in titles.values() if not g["winner"]]
     tally = {g["id"]: {g["away"]["id"]: [0, 0], g["home"]["id"]: [0, 0]} for g in open_regular + open_titles}
     for _ in range(SIMS):
@@ -1409,12 +1410,15 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
             field.add(t)
         hit = me in field
         made += hit
+        for t in field:
+            seats[t] = seats.get(t, 0) + 1
         for g in open_regular + open_titles:
             cell = tally[g["id"]][win[g["id"]] if g["id"] in win else title_win[g["id"]]]
             cell[0] += hit
             cell[1] += 1
     enough = max(100, SIMS // 100)                                 # an outcome seen this rarely is too noisy to quote
     cond = {gid: {t: (h / n if n >= enough else None) for t, (h, n) in sides.items()} for gid, sides in tally.items()}
+    playoff_chances.field = {t: n / SIMS for t, n in seats.items()}   # read by playoff_view; the return stays as it was
     return made / SIMS, cond, (in_title / SIMS if model else None)
 
 
@@ -1585,6 +1589,21 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
     note += (" The field is 12: the ACC, Big Ten, Big 12 and SEC champions, the highest-ranked team from the other conferences, "
              "and the next seven in the ranking.")
     view = {"label": "Playoff", "summary": lines, "games": finish_rows(rows, 10), "note": note}
+    if sim and chance is not None:
+        # The projected field: every team with a real chance, and the bid no ranked team holds yet.
+        field = getattr(playoff_chances, "field", {})
+        view["field"] = [{"id": t, "name": label.get(t) or t, "rank": rank_of.get(t), "conf": conf_of.get(t) or "",
+                          "chance": round(p, 3)} for t, p in sorted(field.items(), key=lambda x: (-x[1], rank_of.get(x[0], 99)))
+                         if p >= 0.005 and t in rank_of]
+        if not any(t not in conf_of and t != NOTRE_DAME for t in field if t in rank_of):
+            view["fieldNote"] = ("Plus one spot for the highest-ranked team from the American, Conference USA, MAC, "
+                                 "Mountain West, Pac-12 and Sun Belt, champion or not. None of them is ranked yet.")
+        bubble = [f for f in view["field"] if 0.05 <= f["chance"] < 0.95 and f["id"] != me]
+        if my_rank and me not in autos and 0.01 < chance < 0.99 and bubble:
+            names = [f"{f['name']} ({pct(f['chance'])})" for f in bubble[:4]]
+            safe = sum(1 for f in view["field"] if f["chance"] >= 0.95)
+            lines.append(f"{safe} teams are all but in. {nickname} ({pct(chance)}) is competing with "
+                         f"{', '.join(names[:-1]) + ' and ' + names[-1] if len(names) > 1 else names[0]} for what's left.")
     if chance is not None:
         view["pct"] = round(chance, 4)
     return view

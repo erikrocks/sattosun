@@ -236,6 +236,19 @@
   .chg .up,.rh .up{color:#6fe3a5}
   .chg .down,.rh .down{color:#FF8A8A}
   .rhist{border-top:1px solid var(--line);padding:10px 14px 4px}
+  .rfield{border-top:1px solid var(--line);padding:10px 14px 8px}
+  .rfield .h{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+  .rfield .safe{font-size:13px;line-height:1.5;color:var(--muted);margin:0 0 8px}
+  .rfield .safe b{color:var(--text);font-weight:600}
+  .rf{display:grid;grid-template-columns:minmax(0,1fr) 92px 42px;gap:10px;align-items:center;padding:4px 0;font-size:14px}
+  .rf .nm{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--text)}
+  .rf .nm .rk{margin-right:4px}
+  .rf.me .nm{color:var(--accent);font-weight:700}
+  .rf .bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+  .rf .bar i{display:block;height:100%;background:var(--muted)}
+  .rf.me .bar i{background:var(--accent)}
+  .rf .pc{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;color:var(--text)}
+  .rfield .fnote{font-size:12px;line-height:1.45;color:var(--dim);margin:6px 0 0}
   .rhist .h{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin-bottom:4px}
   .rh{display:flex;gap:10px;align-items:baseline;padding:5px 0;font-size:13px;line-height:1.4}
   .rh .t{flex:0 0 auto;min-width:62px;white-space:nowrap;color:var(--dim);font-variant-numeric:tabular-nums}
@@ -979,6 +992,14 @@ function rootingHTML(){
   };
   // Newest first; each line's change is against the entry before it. A recalculation is marked as one.
   const tm = h => esc(new Date(h.at).toLocaleTimeString([], {hour:"numeric", minute:"2-digit"}));
+  // Playoff view: the projected field. Safe teams in a line, the rest with their chance.
+  const fld = key === "playoff" ? (r.field || []) : [], safe = fld.filter(f => f.chance >= .95), mix = fld.filter(f => f.chance < .95);
+  const myId = String(state.college.team.id || "");
+  const field = fld.length ? `<div class="rfield"><div class="h">Projected field</div>
+      ${safe.length ? `<p class="safe">All but in (${safe.length}): ${safe.map(f => `<b>${f.rank ? "#" + esc(f.rank) + " " : ""}${esc(f.name)}</b>`).join(", ")}</p>` : ""}
+      ${mix.map(f => `<div class="rf${f.id === myId ? " me" : ""}"><span class="nm">${f.rank ? `<span class="rk">#${esc(f.rank)}</span>` : ""}${esc(f.name)}</span>
+        <span class="bar"><i style="width:${Math.round(f.chance * 100)}%"></i></span><span class="pc">${pctText(f.chance)}</span></div>`).join("")}
+      ${r.fieldNote ? `<p class="fnote">${esc(r.fieldNote)}</p>` : ""}</div>` : "";
   const moves = hist.map((h, i) => [h, hist[i - 1]]).slice(1).filter(([h]) => h[key] != null).reverse().slice(0, 8);
   const history = moves.length ? `<div class="rhist"><div class="h">How it's moved</div>${moves.map(([h, prev]) =>
       `<div class="rh"><span class="t">${tm(h)}</span><span class="l">${h.method ? "<i>" + esc(h.label) + "</i>" : esc(h.label)}</span>
@@ -988,7 +1009,7 @@ function rootingHTML(){
     <div class="p" role="button" tabindex="0" aria-expanded="${open}" data-cg="rootclosed"><span class="pmain">
       ${(open ? r.summary : r.summary.slice(0, 1)).map(l => `<span class="rsum">${esc(l)}</span>`).join("")}
       ${open ? "" : `<span class="psub">${plural((r.games || []).length, "games")}${left && left < r.games.length ? `, ${left} still to play` : ""} · tap to open</span>`}</span>${CHEV}</div>
-    ${open ? [...(r.games || [])].sort((x, y) => (x.state === "post") - (y.state === "post")).map(row).join("") + history + (r.note ? `<div class="rnote">${esc(r.note)} Worked out ${esc(fmtTime(when))}.</div>` : "") : ""}</div>`;
+    ${open ? [...(r.games || [])].sort((x, y) => (x.state === "post") - (y.state === "post")).map(row).join("") + field + history + (r.note ? `<div class="rnote">${esc(r.note)} Worked out ${esc(fmtTime(when))}.</div>` : "") : ""}</div>`;
 }
 // "Brown 173 pass yds · Phillips Jr. 76 rush yds · Vonnahme 61 rec yds": the leader of each, by last name.
 function statPreview(tops){
