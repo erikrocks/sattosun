@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T20:50:51Z",
+ "updated": "2026-11-29T21:00:54Z",
  "through": "Week 12",
  "players": {
   "george kittle": {
@@ -608,23 +608,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "0",
-       "YDS": "0",
-       "AVG": "0.0",
+       "REC": "1",
+       "YDS": "9",
+       "AVG": "9.0",
        "TD": "0",
-       "LONG": "0",
-       "TGTS": "3"
+       "LONG": "9",
+       "TGTS": "4"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "14",
-     "YDS": "115",
+     "REC": "15",
+     "YDS": "124",
      "TD": "3",
      "LONG": "16",
-     "TGTS": "27"
+     "TGTS": "28"
     },
     "defensive": {
      "TOT": "1",
@@ -3112,27 +3112,27 @@
      "team": "MIN",
      "opp": "ATL",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "W 28-14",
+     "live": false,
      "cats": {
       "receiving": {
-       "REC": "4",
-       "YDS": "60",
-       "AVG": "15.0",
+       "REC": "5",
+       "YDS": "73",
+       "AVG": "14.6",
        "TD": "1",
        "LONG": "25",
-       "TGTS": "5"
+       "TGTS": "6"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "45",
-     "YDS": "443",
+     "REC": "46",
+     "YDS": "456",
      "TD": "4",
      "LONG": "25",
-     "TGTS": "56"
+     "TGTS": "57"
     },
     "defensive": {
      "TOT": "2",
@@ -5303,15 +5303,15 @@
      "key": "tj hockenson",
      "name": "T.J. Hockenson",
      "team": "MIN",
-     "value": "443",
-     "line": "45 REC · 443 YDS · 4 TD"
+     "value": "456",
+     "line": "46 REC · 456 YDS · 4 TD"
     },
     {
      "key": "noah fant",
      "name": "Noah Fant",
      "team": "NO",
-     "value": "115",
-     "line": "14 REC · 115 YDS · 3 TD"
+     "value": "124",
+     "line": "15 REC · 124 YDS · 3 TD"
     },
     {
      "key": "erick all",
