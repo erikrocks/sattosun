@@ -1583,7 +1583,14 @@ def rooting_guide(school, team_id, nickname, prev=None):
             hist.append({"at": out["updated"], "label": "Starting point", **cur})
         elif newly and same:
             moved = max(abs(cur.get(k, 0) - (hist[-1].get(k) or 0)) for k in cur)
-            names = [final_line(g) for g in sorted(newly, key=lambda g: (g["id"] not in listed, g["kickoff"]))]
+            # Biggest first: how far each result could move a chance, per the rows shown before it finished.
+            swing = {}
+            for v in (prev.get("views") or {}).values():
+                for r in v.get("games", []):
+                    c = list((r.get("chance") or {}).values())
+                    if len(c) == 2:
+                        swing[r["id"]] = max(swing.get(r["id"], 0), abs(c[0] - c[1]))
+            names = [final_line(g) for g in sorted(newly, key=lambda g: (-swing.get(g["id"], -1 if g["id"] in listed else -2), g["kickoff"]))]
             if moved >= 0.005 or any(g["id"] in listed for g in newly):
                 hist.append({"at": out["updated"], "label": "; ".join(names[:3]) + (f" and {len(names) - 3} more" if len(names) > 3 else ""), **cur})
         out["history"] = hist[-40:]
