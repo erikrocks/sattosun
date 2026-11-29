@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T02:43:05Z",
+ "updated": "2026-11-29T02:53:24Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13064,7 +13064,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-11-29T02:43:05Z",
+  "updated": "2026-11-29T02:53:24Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13078,7 +13078,7 @@
       "id": "401858538",
       "kickoff": "2026-11-29T00:00Z",
       "state": "in",
-      "detail": "13:43 - 4th",
+      "detail": "10:58 - 4th",
       "network": "",
       "away": {
        "id": "2509",
@@ -13092,7 +13092,7 @@
        "abbr": "IU",
        "name": "Indiana",
        "rank": 14,
-       "score": 33
+       "score": 41
       },
       "winner": null,
       "pick": "2509",
@@ -13100,14 +13100,14 @@
       "level": "big",
       "chance": {
        "2509": 0.619,
-       "84": 0.428
+       "84": 0.4236
       }
      },
      {
       "id": "401856757",
       "kickoff": "2026-11-29T00:30Z",
       "state": "in",
-      "detail": "Halftime",
+      "detail": "12:22 - 3rd",
       "network": "",
       "away": {
        "id": "2",
@@ -13128,22 +13128,22 @@
       "why": "No. 6 Alabama is 7 spots ahead of Iowa in the at-large line. A loss might not drop it far enough, but it would help.",
       "level": "helps",
       "chance": {
-       "2": 0.5009,
-       "333": 0.407
+       "2": 0.5063,
+       "333": 0.4063
       }
      },
      {
       "id": "401856765",
       "kickoff": "2026-11-29T00:00Z",
       "state": "in",
-      "detail": "15:00 - 4th",
+      "detail": "12:16 - 4th",
       "network": "",
       "away": {
        "id": "2633",
        "abbr": "TENN",
        "name": "Tennessee",
        "rank": 5,
-       "score": 23
+       "score": 26
       },
       "home": {
        "id": "238",
@@ -13157,48 +13157,19 @@
       "why": "",
       "level": "minor",
       "chance": {
-       "2633": 0.4282,
-       "238": 0.4
-      }
-     },
-     {
-      "id": "401858541",
-      "kickoff": "2026-11-29T00:30Z",
-      "state": "in",
-      "detail": "12:56 - 3rd",
-      "network": "",
-      "away": {
-       "id": "264",
-       "abbr": "WASH",
-       "name": "Washington",
-       "rank": 24,
-       "score": 13
-      },
-      "home": {
-       "id": "2483",
-       "abbr": "ORE",
-       "name": "Oregon",
-       "rank": 12,
-       "score": 6
-      },
-      "winner": null,
-      "pick": "264",
-      "why": "No. 12 Oregon is 1 spot ahead of Iowa in the at-large line. A loss could drop it behind.",
-      "level": "minor",
-      "chance": {
-       "264": 0.4361,
-       "2483": 0.4252
+       "2633": 0.4239,
+       "238": 0.4118
       }
      }
     ],
     "note": "Chances come from playing out the rest of the season 20,000 times. This week's games use the betting line ESPN shows (its matchup predictor where there's none, its live win probability once a game starts). The Big Ten title game comes from the conference tiebreaker and is played out with ESPN's FPI ratings; other conference champions come from FPI's title odds. The committee is modeled loosely from its latest ranking: a loss costs a team about 6 spots (3 or 4 against a ranked team), a title-game loss 1 or 2, plus some random reshuffling. Treat it as an estimate, not a prediction of the committee. The field is 12: the ACC, Big Ten, Big 12 and SEC champions, the highest-ranked team from the other conferences, and the next seven in the ranking.",
-    "pct": 0.4282
+    "pct": 0.4239
    },
    "title": {
     "label": "Big Ten title",
-    "pct": 0.7264,
+    "pct": 0.6545,
     "summary": [
-     "Iowa gets there in 3 of the 4 ways the remaining Big Ten games can finish, or 73% once each way is weighted by the odds of its games.",
+     "Iowa gets there in 3 of the 4 ways the remaining Big Ten games can finish, or 65% once each way is weighted by the odds of its games.",
      "A win by Purdue or Oregon clinches it."
     ],
     "games": [
@@ -13206,7 +13177,7 @@
       "id": "401858541",
       "kickoff": "2026-11-29T00:30Z",
       "state": "in",
-      "detail": "12:56 - 3rd",
+      "detail": "9:13 - 3rd",
       "network": "NBC",
       "away": {
        "id": "264",
@@ -13235,7 +13206,7 @@
       "id": "401858538",
       "kickoff": "2026-11-29T00:00Z",
       "state": "in",
-      "detail": "14:47 - 4th",
+      "detail": "10:58 - 4th",
       "network": "FS1",
       "away": {
        "id": "2509",
@@ -13257,7 +13228,7 @@
       "why": "If Purdue wins, Iowa finishes in the top two whatever else happens, and plays UCLA.",
       "chance": {
        "2509": 1.0,
-       "84": 0.7261
+       "84": 0.6542
       }
      }
     ],
