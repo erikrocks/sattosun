@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T18:50:15Z",
+ "updated": "2026-11-29T19:00:17Z",
  "through": "Week 12",
  "players": {
   "george kittle": {
@@ -1256,8 +1256,8 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "1",
-       "SOLO": "1",
+       "TOT": "2",
+       "SOLO": "2",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -1269,8 +1269,8 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "89",
-     "SOLO": "43",
+     "TOT": "90",
+     "SOLO": "44",
      "SACKS": "1",
      "TFL": "2",
      "PD": "5",
@@ -5318,8 +5318,8 @@
      "key": "dane belton",
      "name": "Dane Belton",
      "team": "NYJ",
-     "value": "89",
-     "line": "89 TOT · 43 SOLO · 2 TFL"
+     "value": "90",
+     "line": "90 TOT · 44 SOLO · 2 TFL"
     },
     {
      "key": "amani hooker",
