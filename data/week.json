@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-29T22:51:16Z",
+ "updated": "2026-11-29T23:01:25Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873093",
    "kickoff": "2026-11-29T21:05Z",
    "state": "in",
-   "detail": "15:00 - 3rd",
+   "detail": "10:35 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -20,7 +20,7 @@
    "venue": "SoFi Stadium, Inglewood, CA",
    "away": {
     "abbr": "NE",
-    "score": 21
+    "score": 28
    },
    "home": {
     "abbr": "LAC",
@@ -31,7 +31,7 @@
    "id": "401873092",
    "kickoff": "2026-11-29T21:25Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "13:20 - 3rd",
    "network": "Fox",
    "watch": [
     {
