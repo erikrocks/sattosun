@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T18:20:08Z",
+ "updated": "2026-11-29T18:30:10Z",
  "through": "Week 12",
  "players": {
   "george kittle": {
@@ -1256,8 +1256,8 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "1",
-       "SOLO": "1",
+       "TOT": "2",
+       "SOLO": "2",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -1269,8 +1269,8 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "89",
-     "SOLO": "43",
+     "TOT": "90",
+     "SOLO": "44",
      "SACKS": "1",
      "TFL": "2",
      "PD": "5",
@@ -3097,23 +3097,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "1",
-       "YDS": "12",
-       "AVG": "12.0",
-       "TD": "0",
-       "LONG": "12",
-       "TGTS": "1"
+       "REC": "2",
+       "YDS": "31",
+       "AVG": "15.5",
+       "TD": "1",
+       "LONG": "19",
+       "TGTS": "2"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "42",
-     "YDS": "395",
-     "TD": "3",
+     "REC": "43",
+     "YDS": "414",
+     "TD": "4",
      "LONG": "22",
-     "TGTS": "52"
+     "TGTS": "53"
     },
     "defensive": {
      "TOT": "2",
@@ -5264,8 +5264,8 @@
      "key": "tj hockenson",
      "name": "T.J. Hockenson",
      "team": "MIN",
-     "value": "395",
-     "line": "42 REC · 395 YDS · 3 TD"
+     "value": "414",
+     "line": "43 REC · 414 YDS · 4 TD"
     },
     {
      "key": "noah fant",
@@ -5318,8 +5318,8 @@
      "key": "dane belton",
      "name": "Dane Belton",
      "team": "NYJ",
-     "value": "89",
-     "line": "89 TOT · 43 SOLO · 2 TFL"
+     "value": "90",
+     "line": "90 TOT · 44 SOLO · 2 TFL"
     },
     {
      "key": "amani hooker",
