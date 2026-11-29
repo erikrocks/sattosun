@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T19:00:17Z",
+ "updated": "2026-11-29T19:10:19Z",
  "through": "Week 12",
  "players": {
   "george kittle": {
@@ -5094,12 +5094,32 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-12",
+     "label": "Week 12",
+     "team": "NYJ",
+     "opp": "MIA",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "9",
-     "SOLO": "1",
+     "TOT": "10",
+     "SOLO": "2",
      "SACKS": "0.5",
      "TFL": "0",
      "PD": "0",
@@ -5107,7 +5127,7 @@
      "TD": "0"
     }
    },
-   "gp": 5
+   "gp": 6
   },
   "connor colby": {
    "name": "Connor Colby",
