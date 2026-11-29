@@ -1356,8 +1356,8 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
             l = g["away"]["id"] if w == g["home"]["id"] else g["home"]["id"]
             if l in score:
                 score[l] += DROP_LOSS_RANKED if w in rank_of else DROP_LOSS
-            if w in score and l in rank_of:
-                score[w] -= BUMP_WIN_RANKED
+            if w in score and l in rank_of:                       # worth more the higher the beaten team is ranked:
+                score[w] -= BUMP_WIN_RANKED * min(1.0, (26 - rank_of[l]) / 16)   # a top 10 win counts fully, No. 25 barely
         champs = {}
         for c, mem in by_conf.items():
             w = l = None
