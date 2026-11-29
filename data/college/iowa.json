@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T04:56:40Z",
+ "updated": "2026-11-29T05:06:50Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13065,7 +13065,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-11-29T04:56:40Z",
+  "updated": "2026-11-29T05:06:50Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13075,6 +13075,35 @@
      "It needs one of 7 at-large spots. At No. 13 in the committee's ranking it is 9th in line, so 2 of the 8 teams ahead of it need to fall behind it."
     ],
     "games": [
+     {
+      "id": "401869533",
+      "kickoff": "2026-12-05T01:00Z",
+      "state": "pre",
+      "detail": "",
+      "network": "ABC",
+      "away": {
+       "id": "2641",
+       "abbr": "TTU",
+       "name": "Texas Tech",
+       "rank": 11,
+       "score": null
+      },
+      "home": {
+       "id": "254",
+       "abbr": "UTAH",
+       "name": "Utah",
+       "rank": 2,
+       "score": null
+      },
+      "winner": null,
+      "pick": "254",
+      "why": "No. 11 Texas Tech is ranked ahead of Iowa and plays for its conference title. A loss could drop it behind Iowa.",
+      "level": "big",
+      "chance": {
+       "2641": 0.2389,
+       "254": 0.4119
+      }
+     },
      {
       "id": "401869534",
       "kickoff": "2026-12-06T01:00Z",
@@ -13097,41 +13126,16 @@
       },
       "winner": null,
       "pick": "26",
-      "level": "big",
-      "why": "If Indiana wins, it takes the Big Ten automatic bid from behind Iowa, and UCLA joins the at-large line ahead of it."
-     },
-     {
-      "id": "401856873",
-      "kickoff": "2026-11-29T02:00Z",
-      "state": "in",
-      "detail": "End of 3rd",
-      "network": "",
-      "away": {
-       "id": "9",
-       "abbr": "ASU",
-       "name": "Arizona State",
-       "rank": null,
-       "score": 14
-      },
-      "home": {
-       "id": "12",
-       "abbr": "ARIZ",
-       "name": "Arizona",
-       "rank": 16,
-       "score": 42
-      },
-      "winner": null,
-      "pick": "9",
-      "why": "",
-      "level": "helps",
+      "why": "If Indiana wins, it takes the Big Ten automatic bid from behind Iowa, and UCLA needs an at-large spot instead, possibly one ahead of Iowa.",
+      "level": "minor",
       "chance": {
-       "9": 0.4,
-       "12": 0.3364
+       "84": 0.3324,
+       "26": 0.3428
       }
      }
     ],
     "note": "Chances come from playing out the rest of the season 20,000 times. This week's games use the betting line ESPN shows (its matchup predictor where there's none, its live win probability once a game starts). The Big Ten title game comes from the conference tiebreaker and is played out with ESPN's FPI ratings; other conference champions come from FPI's title odds. The committee is modeled loosely from its latest ranking: a loss costs a team about 6 spots (3 or 4 against a ranked team), a title-game loss 1 or 2, plus some random reshuffling. Treat it as an estimate, not a prediction of the committee. The field is 12: the ACC, Big Ten, Big 12 and SEC champions, the highest-ranked team from the other conferences, and the next seven in the ranking.",
-    "pct": 0.3365
+    "pct": 0.3346
    },
    "title": {
     "label": "Big Ten title",
@@ -13216,7 +13220,10 @@
   "open": [
    "401856873",
    "401856874",
-   "401869534"
+   "401858318",
+   "401869533",
+   "401869534",
+   "401869545"
   ]
  }
 }
