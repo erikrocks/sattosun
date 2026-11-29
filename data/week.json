@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-29T22:01:06Z",
+ "updated": "2026-11-29T22:11:16Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873093",
    "kickoff": "2026-11-29T21:05Z",
    "state": "in",
-   "detail": "11:56 - 2nd",
+   "detail": "8:14 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873092",
    "kickoff": "2026-11-29T21:25Z",
    "state": "in",
-   "detail": "12:29 - 2nd",
+   "detail": "8:45 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -42,7 +42,7 @@
    "venue": "State Farm Stadium, Glendale, AZ",
    "away": {
     "abbr": "WAS",
-    "score": 0
+    "score": 7
    },
    "home": {
     "abbr": "ARI",
@@ -53,7 +53,7 @@
    "id": "401873091",
    "kickoff": "2026-11-29T21:25Z",
    "state": "in",
-   "detail": "15:00 - 2nd",
+   "detail": "11:54 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -64,7 +64,7 @@
    "venue": "Levi's Stadium, Santa Clara, CA",
    "away": {
     "abbr": "SEA",
-    "score": 0
+    "score": 7
    },
    "home": {
     "abbr": "SF",

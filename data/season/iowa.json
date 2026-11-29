@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T22:01:06Z",
+ "updated": "2026-11-29T22:11:16Z",
  "through": "Week 12",
  "players": {
   "george kittle": {
@@ -3347,17 +3347,35 @@
        "PTS": "16"
       }
      }
+    },
+    {
+     "key": "2-12",
+     "label": "Week 12",
+     "team": "WAS",
+     "opp": "ARI",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "kicking": {
+       "FG": "0/0",
+       "PCT": "0.0",
+       "LONG": "0",
+       "XP": "1/1",
+       "PTS": "1"
+      }
+     }
     }
    ],
    "totals": {
     "kicking": {
      "FG": "22/25",
      "LONG": "57",
-     "XP": "16/19",
-     "PTS": "82"
+     "XP": "17/20",
+     "PTS": "83"
     }
    },
-   "gp": 10
+   "gp": 11
   },
   "cooper dejean": {
    "name": "Cooper DeJean",
