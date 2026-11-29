@@ -2,58 +2,14 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-29T21:20:57Z",
+ "updated": "2026-11-29T21:31:00Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873089",
-   "kickoff": "2026-11-29T18:00Z",
-   "state": "in",
-   "detail": "1:45 - 4th",
-   "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
-   "venue": "Hard Rock Stadium, Miami Gardens, FL",
-   "away": {
-    "abbr": "NYJ",
-    "score": 23
-   },
-   "home": {
-    "abbr": "MIA",
-    "score": 12
-   }
-  },
-  {
-   "id": "401873085",
-   "kickoff": "2026-11-29T18:00Z",
-   "state": "in",
-   "detail": "End of OT",
-   "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
-   "venue": "Reliant Stadium, Houston, TX",
-   "away": {
-    "abbr": "BAL",
-    "score": 23
-   },
-   "home": {
-    "abbr": "HOU",
-    "score": 26
-   }
-  },
   {
    "id": "401873093",
    "kickoff": "2026-11-29T21:05Z",
    "state": "in",
-   "detail": "9:30 - 1st",
+   "detail": "4:41 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -68,6 +24,50 @@
    },
    "home": {
     "abbr": "LAC",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873092",
+   "kickoff": "2026-11-29T21:25Z",
+   "state": "in",
+   "detail": "12:41 - 1st",
+   "network": "Fox",
+   "watch": [
+    {
+     "name": "Fox",
+     "type": "TV"
+    }
+   ],
+   "venue": "State Farm Stadium, Glendale, AZ",
+   "away": {
+    "abbr": "WAS",
+    "score": 0
+   },
+   "home": {
+    "abbr": "ARI",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873091",
+   "kickoff": "2026-11-29T21:25Z",
+   "state": "in",
+   "detail": "12:08 - 1st",
+   "network": "Fox",
+   "watch": [
+    {
+     "name": "Fox",
+     "type": "TV"
+    }
+   ],
+   "venue": "Levi's Stadium, Santa Clara, CA",
+   "away": {
+    "abbr": "SEA",
+    "score": 0
+   },
+   "home": {
+    "abbr": "SF",
     "score": 0
    }
   },
@@ -106,6 +106,23 @@
    }
   },
   {
+   "id": "401873089",
+   "kickoff": "2026-11-29T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "CBS",
+   "watch": [],
+   "venue": "Hard Rock Stadium, Miami Gardens, FL",
+   "away": {
+    "abbr": "NYJ",
+    "score": 23
+   },
+   "home": {
+    "abbr": "MIA",
+    "score": 12
+   }
+  },
+  {
    "id": "401873084",
    "kickoff": "2026-11-29T18:00Z",
    "state": "post",
@@ -140,47 +157,20 @@
    }
   },
   {
-   "id": "401873092",
-   "kickoff": "2026-11-29T21:25Z",
-   "state": "pre",
-   "detail": "",
-   "network": "Fox",
-   "watch": [
-    {
-     "name": "Fox",
-     "type": "TV"
-    }
-   ],
-   "venue": "State Farm Stadium, Glendale, AZ",
+   "id": "401873085",
+   "kickoff": "2026-11-29T18:00Z",
+   "state": "post",
+   "detail": "Final/OT",
+   "network": "CBS",
+   "watch": [],
+   "venue": "Reliant Stadium, Houston, TX",
    "away": {
-    "abbr": "WAS",
-    "score": 0
+    "abbr": "BAL",
+    "score": 23
    },
    "home": {
-    "abbr": "ARI",
-    "score": 0
-   }
-  },
-  {
-   "id": "401873091",
-   "kickoff": "2026-11-29T21:25Z",
-   "state": "pre",
-   "detail": "",
-   "network": "Fox",
-   "watch": [
-    {
-     "name": "Fox",
-     "type": "TV"
-    }
-   ],
-   "venue": "Levi's Stadium, Santa Clara, CA",
-   "away": {
-    "abbr": "SEA",
-    "score": 0
-   },
-   "home": {
-    "abbr": "SF",
-    "score": 0
+    "abbr": "HOU",
+    "score": 26
    }
   },
   {

@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T21:20:58Z",
+ "updated": "2026-11-29T21:31:00Z",
  "through": "Week 12",
  "players": {
   "george kittle": {
@@ -1271,8 +1271,8 @@
      "team": "NYJ",
      "opp": "MIA",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "W 23-12",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "7",
@@ -1685,8 +1685,8 @@
      "team": "BAL",
      "opp": "HOU",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "L 23-26",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "2",
@@ -5120,8 +5120,8 @@
      "team": "NYJ",
      "opp": "MIA",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "W 23-12",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "2",
