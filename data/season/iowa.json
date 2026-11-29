@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T18:10:06Z",
+ "updated": "2026-11-29T18:20:08Z",
  "through": "Week 12",
  "players": {
   "george kittle": {
@@ -1245,12 +1245,32 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-12",
+     "label": "Week 12",
+     "team": "NYJ",
+     "opp": "MIA",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "88",
-     "SOLO": "42",
+     "TOT": "89",
+     "SOLO": "43",
      "SACKS": "1",
      "TFL": "2",
      "PD": "5",
@@ -1258,7 +1278,7 @@
      "TD": "0"
     }
    },
-   "gp": 11
+   "gp": 12
   },
   "amani hooker": {
    "name": "Amani Hooker",
@@ -3066,15 +3086,34 @@
        "TGTS": "7"
       }
      }
+    },
+    {
+     "key": "2-12",
+     "label": "Week 12",
+     "team": "MIN",
+     "opp": "ATL",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "receiving": {
+       "REC": "1",
+       "YDS": "12",
+       "AVG": "12.0",
+       "TD": "0",
+       "LONG": "12",
+       "TGTS": "1"
+      }
+     }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "41",
-     "YDS": "383",
+     "REC": "42",
+     "YDS": "395",
      "TD": "3",
      "LONG": "22",
-     "TGTS": "51"
+     "TGTS": "52"
     },
     "defensive": {
      "TOT": "2",
@@ -3086,7 +3125,7 @@
      "TD": "0"
     }
    },
-   "gp": 9
+   "gp": 10
   },
   "drew stevens": {
    "name": "Drew Stevens",
@@ -5225,8 +5264,8 @@
      "key": "tj hockenson",
      "name": "T.J. Hockenson",
      "team": "MIN",
-     "value": "383",
-     "line": "41 REC · 383 YDS · 3 TD"
+     "value": "395",
+     "line": "42 REC · 395 YDS · 3 TD"
     },
     {
      "key": "noah fant",
@@ -5279,8 +5318,8 @@
      "key": "dane belton",
      "name": "Dane Belton",
      "team": "NYJ",
-     "value": "88",
-     "line": "88 TOT · 42 SOLO · 2 TFL"
+     "value": "89",
+     "line": "89 TOT · 43 SOLO · 2 TFL"
     },
     {
      "key": "amani hooker",

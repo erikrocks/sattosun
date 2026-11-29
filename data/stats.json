@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 12,
- "updated": "2026-11-29T18:10:06Z",
+ "updated": "2026-11-29T18:20:08Z",
  "source": "ESPN game summaries",
  "games": {
   "401873087": {
@@ -14,11 +14,42 @@
   },
   "401873089": {
    "final": false,
-   "players": {}
+   "players": {
+    "dane belton": {
+     "team": "NYJ",
+     "id": "4426686",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
   },
   "401873084": {
    "final": false,
-   "players": {}
+   "players": {
+    "tj hockenson": {
+     "team": "MIN",
+     "id": "4036133",
+     "cats": {
+      "receiving": {
+       "REC": "1",
+       "YDS": "12",
+       "AVG": "12.0",
+       "TD": "0",
+       "LONG": "12",
+       "TGTS": "1"
+      }
+     }
+    }
+   }
   },
   "401873090": {
    "final": false,
