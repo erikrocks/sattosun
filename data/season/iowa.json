@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T23:21:28Z",
+ "updated": "2026-11-29T23:31:30Z",
  "through": "Week 12",
  "players": {
   "george kittle": {
@@ -221,23 +221,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "0",
-       "YDS": "0",
-       "AVG": "0.0",
+       "REC": "1",
+       "YDS": "37",
+       "AVG": "37.0",
        "TD": "0",
-       "LONG": "0",
-       "TGTS": "4"
+       "LONG": "37",
+       "TGTS": "6"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "47",
-     "YDS": "591",
+     "REC": "48",
+     "YDS": "628",
      "TD": "7",
      "LONG": "56",
-     "TGTS": "69"
+     "TGTS": "71"
     },
     "defensive": {
      "TOT": "1",
@@ -3358,21 +3358,21 @@
      "live": true,
      "cats": {
       "kicking": {
-       "FG": "0/1",
-       "PCT": "0.0",
-       "LONG": "0",
+       "FG": "1/2",
+       "PCT": "50.0",
+       "LONG": "52",
        "XP": "1/1",
-       "PTS": "1"
+       "PTS": "4"
       }
      }
     }
    ],
    "totals": {
     "kicking": {
-     "FG": "22/26",
+     "FG": "23/27",
      "LONG": "57",
      "XP": "17/20",
-     "PTS": "83"
+     "PTS": "86"
     }
    },
    "gp": 11
@@ -5326,8 +5326,8 @@
      "key": "george kittle",
      "name": "George Kittle",
      "team": "SF",
-     "value": "591",
-     "line": "47 REC · 591 YDS · 7 TD"
+     "value": "628",
+     "line": "48 REC · 628 YDS · 7 TD"
     },
     {
      "key": "sam laporta",
