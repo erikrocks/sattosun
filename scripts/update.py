@@ -1214,7 +1214,42 @@ def title_view(me, nickname, conf_name, members, sched, prob):
                                f"({pct(o_)} against {pct(p_)}).{timing}")
             row(g, pick, level, why, (cp - co) + (2 if level == "split" else 0), {a: ca, b: cb})
 
+    def settles(i, t):
+        """Why one result clinches or ends it: who Iowa would face, and what that depends on."""
+        sub = {c: f for c, (f, _) in pool.items() if c[i] == t}
+        g = open_games[i]
+        if all(me in f for f in sub.values()):
+            foe = {c: next((x for x in f if x != me), None) for c, f in sub.items()}
+            if any(isinstance(x, tuple) or x is None for x in foe.values()):
+                return f"If {name(t, g)} wins, {nickname} finishes in the top two whatever else happens."
+            foes = set(foe.values())
+            if len(foes) == 1:
+                return (f"If {name(t, g)} wins, {nickname} finishes in the top two whatever else happens, "
+                        f"and plays {members[foes.pop()]}.")
+            for j, pair in enumerate(ids):                         # one other game decides the opponent?
+                if j in (i, mine):
+                    continue
+                by = {}
+                for c, x in foe.items():
+                    by.setdefault(c[j], set()).add(x)
+                if all(len(v) == 1 for v in by.values()):
+                    hg = open_games[j]
+                    parts = [f"{members[next(iter(by[w]))]} if {name(w, hg)} wins" for w in pair if w in by]
+                    return (f"If {name(t, g)} wins, {nickname} finishes in the top two whatever else happens. "
+                            f"It would play {' or '.join(parts)}.")
+            return f"If {name(t, g)} wins, {nickname} finishes in the top two whatever else happens."
+        if not any(me in f for f in sub.values()):
+            return f"If {name(t, g)} wins, {nickname} can't finish in the top two."
+        return None
+
     if 0 < sum(good) < 2 * total:                                  # single results that settle it outright
+        for gid, r in rows.items():
+            i = next(k for k, gg in enumerate(open_games) if gg["id"] == gid)
+            for t in ids[i]:
+                if r.get("chance", {}).get(t) in (0, 1.0):
+                    reason = settles(i, t)
+                    if reason:
+                        r["why"] = (reason + " " + r["why"]).strip()
         clinch, out = [], []
         for i, pair in enumerate(ids):
             if i == mine:
