@@ -966,8 +966,13 @@ function rootingHTML(){
     const tag = g.state === "post" && pick && g.winner ? (g.winner === pick.id ? `<span class="tag win">Went ${esc(school().name)}'s way</span>` : `<span class="tag loss">Didn't help</span>`)
               : `<span class="tag ${esc(g.level)}">${esc(ROOT_TAG[g.level] || "")}</span>`;
     const ch = g.chance || {}, [first, second] = pick ? [pick, other] : [g.away, g.home];
+    // A result that settles it outright reads as words, not "100%" / "0%".
+    const part = (t, p, lead) => p >= 1 ? `<b>${esc(school().name)} clinches</b> if ${esc(t.name)} wins`
+      : p <= 0 ? `${esc(school().name)} is out if ${esc(t.name)} wins`
+      : `${lead ? oddsLabel + " " : ""}${lead ? "<b>" : ""}${pctText(p)}${lead ? "</b>" : ""} if ${esc(t.name)} wins`;
+    const settled = [ch[first.id], ch[second.id]].some(p => p >= 1 || p <= 0);
     const odds = ch[first.id] != null && ch[second.id] != null
-      ? `<span class="rodds">${oddsLabel} <b>${pctText(ch[first.id])}</b> if ${esc(first.name)} wins · ${pctText(ch[second.id])} if ${esc(second.name)} wins</span>` : "";
+      ? `<span class="rodds">${part(first, ch[first.id], true)} · ${part(second, ch[second.id], settled)}</span>` : "";
     return `<div class="rg"><div class="rhead">${head}${tag}</div>
       <span class="psub ${g.state === "pre" ? "" : "on"}">${when}</span>${odds}
       ${g.why ? `<p class="why">${esc(g.why)}</p>` : ""}</div>`;
@@ -983,7 +988,7 @@ function rootingHTML(){
     <div class="p" role="button" tabindex="0" aria-expanded="${open}" data-cg="rootclosed"><span class="pmain">
       ${(open ? r.summary : r.summary.slice(0, 1)).map(l => `<span class="rsum">${esc(l)}</span>`).join("")}
       ${open ? "" : `<span class="psub">${plural((r.games || []).length, "games")}${left && left < r.games.length ? `, ${left} still to play` : ""} · tap to open</span>`}</span>${CHEV}</div>
-    ${open ? (r.games || []).map(row).join("") + history + (r.note ? `<div class="rnote">${esc(r.note)} Worked out ${esc(fmtTime(when))}.</div>` : "") : ""}</div>`;
+    ${open ? [...(r.games || [])].sort((x, y) => (x.state === "post") - (y.state === "post")).map(row).join("") + history + (r.note ? `<div class="rnote">${esc(r.note)} Worked out ${esc(fmtTime(when))}.</div>` : "") : ""}</div>`;
 }
 // "Brown 173 pass yds · Phillips Jr. 76 rush yds · Vonnahme 61 rec yds": the leader of each, by last name.
 function statPreview(tops){

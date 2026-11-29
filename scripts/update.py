@@ -1214,6 +1214,22 @@ def title_view(me, nickname, conf_name, members, sched, prob):
                                f"({pct(o_)} against {pct(p_)}).{timing}")
             row(g, pick, level, why, (cp - co) + (2 if level == "split" else 0), {a: ca, b: cb})
 
+    if 0 < sum(good) < 2 * total:                                  # single results that settle it outright
+        clinch, out = [], []
+        for i, pair in enumerate(ids):
+            if i == mine:
+                continue
+            for t in pair:
+                sub = [f for c, (f, _) in pool.items() if c[i] == t]
+                if sub and all(me in f for f in sub):
+                    clinch.append(name(t, open_games[i]))
+                elif sub and not any(me in f for f in sub):
+                    out.append(name(t, open_games[i]))
+        if clinch:
+            lines.append(f"A win by {' or '.join(clinch)} clinches it.")
+        if out:
+            lines.append(f"A win by {' or '.join(out)} ends it.")
+
     note = ("Each remaining game is weighted by its odds: the betting line ESPN shows before kickoff (ESPN's matchup predictor "
             "where there's no line), ESPN's live win probability during the game. The finalists follow the Big Ten's published "
             "tiebreaker, read the way the conference's own clinch scenarios read it; ties it can only settle with a ratings "
