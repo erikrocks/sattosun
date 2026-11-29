@@ -1104,6 +1104,19 @@ def title_view(me, nickname, conf_name, members, sched, prob):
     conf_games = [g for g in sched.values() if g["away"]["id"] in members and g["home"]["id"] in members and not g["titleGame"]]
     played = {frozenset((g["away"]["id"], g["home"]["id"])): g["winner"] for g in conf_games if g["winner"]}
     open_games = sorted((g for g in conf_games if not g["winner"]), key=lambda g: g["kickoff"])
+    if not open_games and conf_games and not any(g["titleGame"] and not g["winner"] and parse_time(g["kickoff"]) < now_utc()
+                                                 for g in sched.values()):
+        # Regular season done: the title game is set. Say so, and hand the matchup to the playoff simulation.
+        f = conference_finalists(played, list(members), group_tied=True)
+        pair = [x for x in f if not isinstance(x, tuple)]
+        if len(pair) == 2:
+            a, b = (members.get(t, t) for t in pair)
+            done = me in pair
+            line = (f"{nickname} is in the {conf_name} title game against {b if pair[0] == me else a}." if done
+                    else f"The {conf_name} title game is set: {a} vs {b}. {nickname} finished outside the top two.")
+            view = {"label": f"{conf_name} title", "pct": 1.0 if done else 0.0, "summary": [line], "games": [],
+                    "note": f"Final regular-season standings, run through the {conf_name}'s published tiebreaker."}
+            return view, None, {"open": [], "outcomes": {(): (pair, pair)}}
     if not (0 < len(open_games) <= MAX_OPEN_GAMES and len(played) > len(conf_games) / 2):
         return None, None, None
     name = lambda tid, g: (g["away"] if g["away"]["id"] == tid else g["home"])["name"]
@@ -1442,6 +1455,11 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
             need = pos - spots
             lines.append(f"Otherwise it needs one of {spots} at-large spots. At No. {my_rank} in the committee's ranking it is "
                          f"{ordinal(pos)} in line, so {need} of the {len(ahead)} teams ahead of it {'needs' if need == 1 else 'need'} to fall behind it.")
+
+    settled = (sim or {}).get("model") or {}
+    if settled.get("open") == [] and me not in next(iter(settled["outcomes"].values()))[0]:
+        lines[0] = f"{nickname} won't play for the {conf_name} title, so its way in is an at-large spot."
+        lines[1:] = [l.replace("Otherwise it needs", "It needs") for l in lines[1:]]
 
     for t in set(ahead) | autos | {me}:
         try:
