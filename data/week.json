@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-29T20:20:35Z",
+ "updated": "2026-11-29T20:30:38Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873087",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "10:25 - 4th",
+   "detail": "7:58 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873088",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "1:08 - 3rd",
+   "detail": "13:53 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -46,14 +46,14 @@
    },
    "home": {
     "abbr": "IND",
-    "score": 23
+    "score": 30
    }
   },
   {
    "id": "401873089",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "5:41 - 3rd",
+   "detail": "2:25 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -75,7 +75,7 @@
    "id": "401873084",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "13:11 - 4th",
+   "detail": "10:24 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -90,14 +90,14 @@
    },
    "home": {
     "abbr": "MIN",
-    "score": 14
+    "score": 21
    }
   },
   {
    "id": "401873090",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "0:22 - 3rd",
+   "detail": "13:10 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -119,7 +119,7 @@
    "id": "401873085",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "15:00 - 4th",
+   "detail": "10:05 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -130,7 +130,7 @@
    "venue": "Reliant Stadium, Houston, TX",
    "away": {
     "abbr": "BAL",
-    "score": 20
+    "score": 23
    },
    "home": {
     "abbr": "HOU",

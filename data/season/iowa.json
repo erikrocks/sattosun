@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T20:20:36Z",
+ "updated": "2026-11-29T20:30:39Z",
  "through": "Week 12",
  "players": {
   "george kittle": {
@@ -3097,23 +3097,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "2",
-       "YDS": "31",
-       "AVG": "15.5",
+       "REC": "4",
+       "YDS": "60",
+       "AVG": "15.0",
        "TD": "1",
-       "LONG": "19",
-       "TGTS": "3"
+       "LONG": "25",
+       "TGTS": "5"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "43",
-     "YDS": "414",
+     "REC": "45",
+     "YDS": "443",
      "TD": "4",
-     "LONG": "22",
-     "TGTS": "54"
+     "LONG": "25",
+     "TGTS": "56"
     },
     "defensive": {
      "TOT": "2",
@@ -5106,11 +5106,11 @@
      "cats": {
       "defensive": {
        "TOT": "2",
-       "SOLO": "2",
-       "SACKS": "0",
+       "SOLO": "1",
+       "SACKS": "0.5",
        "TFL": "0",
        "PD": "0",
-       "QB HTS": "0",
+       "QB HTS": "1",
        "TD": "0"
       }
      }
@@ -5119,11 +5119,11 @@
    "totals": {
     "defensive": {
      "TOT": "11",
-     "SOLO": "3",
-     "SACKS": "0.5",
+     "SOLO": "2",
+     "SACKS": "1",
      "TFL": "0",
      "PD": "0",
-     "QB HTS": "4",
+     "QB HTS": "5",
      "TD": "0"
     }
    },
@@ -5284,8 +5284,8 @@
      "key": "tj hockenson",
      "name": "T.J. Hockenson",
      "team": "MIN",
-     "value": "414",
-     "line": "43 REC · 414 YDS · 4 TD"
+     "value": "443",
+     "line": "45 REC · 443 YDS · 4 TD"
     },
     {
      "key": "noah fant",
@@ -5404,11 +5404,11 @@
      "line": "1 SACKS"
     },
     {
-     "key": "xavier nwankpa",
-     "name": "Xavier Nwankpa",
-     "team": "KC",
-     "value": "0.5",
-     "line": "0.5 SACKS"
+     "key": "jack heflin",
+     "name": "Jack Heflin",
+     "team": "NYJ",
+     "value": "1",
+     "line": "1 SACKS"
     }
    ]
   },
