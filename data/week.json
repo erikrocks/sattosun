@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-29T20:00:30Z",
+ "updated": "2026-11-29T20:10:32Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873087",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "0:31 - 3rd",
+   "detail": "1:25 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873088",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "8:08 - 3rd",
+   "detail": "3:42 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -53,7 +53,7 @@
    "id": "401873089",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "15:00 - 3rd",
+   "detail": "9:09 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -75,7 +75,7 @@
    "id": "401873084",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "5:46 - 3rd",
+   "detail": "15:00 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -97,7 +97,7 @@
    "id": "401873090",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "8:02 - 3rd",
+   "detail": "5:40 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -108,7 +108,7 @@
    "venue": "EverBank Stadium, Jacksonville, FL",
    "away": {
     "abbr": "TEN",
-    "score": 10
+    "score": 17
    },
    "home": {
     "abbr": "JAX",
@@ -119,7 +119,7 @@
    "id": "401873085",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "9:21 - 3rd",
+   "detail": "3:32 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -134,7 +134,7 @@
    },
    "home": {
     "abbr": "HOU",
-    "score": 6
+    "score": 13
    }
   },
   {
