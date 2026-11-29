@@ -1,14 +1,15 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T04:46:32Z",
+ "updated": "2026-11-29T04:56:40Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
   "name": "Iowa Hawkeyes",
   "abbr": "IOWA",
   "record": "10-2",
-  "standing": "1st in Big Ten",
+  "standing": "T-1st in Big Ten",
+  "confNote": "Lost the title-game tiebreaker",
   "rank": 13,
   "polls": [
    {
@@ -13064,7 +13065,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-11-29T04:46:32Z",
+  "updated": "2026-11-29T04:56:40Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13103,7 +13104,7 @@
       "id": "401856873",
       "kickoff": "2026-11-29T02:00Z",
       "state": "in",
-      "detail": "3:38 - 3rd",
+      "detail": "End of 3rd",
       "network": "",
       "away": {
        "id": "9",
@@ -13122,15 +13123,15 @@
       "winner": null,
       "pick": "9",
       "why": "",
-      "level": "minor",
+      "level": "helps",
       "chance": {
-       "9": 0.64,
-       "12": 0.6168
+       "9": 0.4,
+       "12": 0.3364
       }
      }
     ],
     "note": "Chances come from playing out the rest of the season 20,000 times. This week's games use the betting line ESPN shows (its matchup predictor where there's none, its live win probability once a game starts). The Big Ten title game comes from the conference tiebreaker and is played out with ESPN's FPI ratings; other conference champions come from FPI's title odds. The committee is modeled loosely from its latest ranking: a loss costs a team about 6 spots (3 or 4 against a ranked team), a title-game loss 1 or 2, plus some random reshuffling. Treat it as an estimate, not a prediction of the committee. The field is 12: the ACC, Big Ten, Big 12 and SEC champions, the highest-ranked team from the other conferences, and the next seven in the ranking.",
-    "pct": 0.6168
+    "pct": 0.3365
    },
    "title": {
     "label": "Big Ten title",
@@ -13143,7 +13144,7 @@
    }
   },
   "week": 13,
-  "model": 2,
+  "model": 3,
   "history": [
    {
     "at": "2026-11-28T06:06:46Z",
@@ -13203,6 +13204,13 @@
     "at": "2026-11-29T04:36:23Z",
     "label": "Washington 33, Oregon 27",
     "playoff": 0.612
+   },
+   {
+    "at": "2026-11-29T04:56:40Z",
+    "label": "Recalculated: a win over a low-ranked team now counts for less",
+    "method": true,
+    "playoff": 0.3365,
+    "title": 0.0
    }
   ],
   "open": [
