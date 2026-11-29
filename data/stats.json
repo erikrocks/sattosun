@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 12,
- "updated": "2026-11-29T22:31:20Z",
+ "updated": "2026-11-29T22:41:21Z",
  "source": "ESPN game summaries",
  "games": {
   "401873092": {
@@ -12,7 +12,7 @@
      "id": "5081335",
      "cats": {
       "kicking": {
-       "FG": "0/0",
+       "FG": "0/1",
        "PCT": "0.0",
        "LONG": "0",
        "XP": "1/1",

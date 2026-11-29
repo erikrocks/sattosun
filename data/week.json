@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-29T22:31:20Z",
+ "updated": "2026-11-29T22:41:21Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873093",
    "kickoff": "2026-11-29T21:05Z",
    "state": "in",
-   "detail": "0:37 - 2nd",
+   "detail": "Halftime",
    "network": "CBS",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873092",
    "kickoff": "2026-11-29T21:25Z",
    "state": "in",
-   "detail": "2:41 - 2nd",
+   "detail": "0:19 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -53,7 +53,7 @@
    "id": "401873091",
    "kickoff": "2026-11-29T21:25Z",
    "state": "in",
-   "detail": "6:02 - 2nd",
+   "detail": "3:20 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -64,7 +64,7 @@
    "venue": "Levi's Stadium, Santa Clara, CA",
    "away": {
     "abbr": "SEA",
-    "score": 7
+    "score": 14
    },
    "home": {
     "abbr": "SF",
