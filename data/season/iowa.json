@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T18:00:03Z",
+ "updated": "2026-11-29T18:10:06Z",
  "through": "Week 12",
  "players": {
   "george kittle": {
@@ -1639,11 +1639,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-12",
+     "label": "Week 12",
+     "team": "BAL",
+     "opp": "HOU",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "8",
+     "TOT": "9",
      "SOLO": "3",
      "SACKS": "0",
      "TFL": "0",
@@ -1652,7 +1672,7 @@
      "TD": "0"
     }
    },
-   "gp": 7
+   "gp": 8
   },
   "kaden wetjen": {
    "name": "Kaden Wetjen",
@@ -4898,12 +4918,32 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-12",
+     "label": "Week 12",
+     "team": "JAX",
+     "opp": "TEN",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "15",
-     "SOLO": "8",
+     "TOT": "16",
+     "SOLO": "9",
      "SACKS": "0",
      "TFL": "0",
      "PD": "1",
@@ -4911,7 +4951,7 @@
      "TD": "0"
     }
    },
-   "gp": 5
+   "gp": 6
   },
   "jack heflin": {
    "name": "Jack Heflin",

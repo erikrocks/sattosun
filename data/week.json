@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-29T18:00:03Z",
+ "updated": "2026-11-29T18:10:05Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873087",
    "kickoff": "2026-11-29T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "11:20 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -30,8 +30,8 @@
   {
    "id": "401873088",
    "kickoff": "2026-11-29T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "11:59 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -46,14 +46,14 @@
    },
    "home": {
     "abbr": "IND",
-    "score": 0
+    "score": 7
    }
   },
   {
    "id": "401873089",
    "kickoff": "2026-11-29T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "13:06 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -74,8 +74,8 @@
   {
    "id": "401873084",
    "kickoff": "2026-11-29T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "12:15 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -90,14 +90,14 @@
    },
    "home": {
     "abbr": "MIN",
-    "score": 0
+    "score": 7
    }
   },
   {
    "id": "401873090",
    "kickoff": "2026-11-29T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "11:02 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -118,8 +118,8 @@
   {
    "id": "401873085",
    "kickoff": "2026-11-29T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "11:30 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -134,7 +134,7 @@
    },
    "home": {
     "abbr": "HOU",
-    "score": 0
+    "score": 3
    }
   },
   {
