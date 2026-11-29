@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-29T19:50:28Z",
+ "updated": "2026-11-29T20:00:30Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873087",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "7:06 - 3rd",
+   "detail": "0:31 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -24,14 +24,14 @@
    },
    "home": {
     "abbr": "CIN",
-    "score": 9
+    "score": 12
    }
   },
   {
    "id": "401873088",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "13:22 - 3rd",
+   "detail": "8:08 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -53,7 +53,7 @@
    "id": "401873089",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "15:00 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -75,7 +75,7 @@
    "id": "401873084",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "10:22 - 3rd",
+   "detail": "5:46 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -97,7 +97,7 @@
    "id": "401873090",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "13:45 - 3rd",
+   "detail": "8:02 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -112,14 +112,14 @@
    },
    "home": {
     "abbr": "JAX",
-    "score": 28
+    "score": 31
    }
   },
   {
    "id": "401873085",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "14:38 - 3rd",
+   "detail": "9:21 - 3rd",
    "network": "CBS",
    "watch": [
     {
