@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-29T21:31:00Z",
+ "updated": "2026-11-29T21:41:02Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873093",
    "kickoff": "2026-11-29T21:05Z",
    "state": "in",
-   "detail": "4:41 - 1st",
+   "detail": "1:53 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -24,14 +24,14 @@
    },
    "home": {
     "abbr": "LAC",
-    "score": 0
+    "score": 7
    }
   },
   {
    "id": "401873092",
    "kickoff": "2026-11-29T21:25Z",
    "state": "in",
-   "detail": "12:41 - 1st",
+   "detail": "6:53 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -53,7 +53,7 @@
    "id": "401873091",
    "kickoff": "2026-11-29T21:25Z",
    "state": "in",
-   "detail": "12:08 - 1st",
+   "detail": "7:57 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -68,7 +68,7 @@
    },
    "home": {
     "abbr": "SF",
-    "score": 0
+    "score": 3
    }
   },
   {

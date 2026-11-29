@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 12,
- "updated": "2026-11-29T21:31:00Z",
+ "updated": "2026-11-29T21:41:02Z",
  "source": "ESPN game summaries",
  "games": {
   "401873092": {
@@ -10,7 +10,22 @@
   },
   "401873091": {
    "final": false,
-   "players": {}
+   "players": {
+    "george kittle": {
+     "team": "SF",
+     "id": "3040151",
+     "cats": {
+      "receiving": {
+       "REC": "0",
+       "YDS": "0",
+       "AVG": "0.0",
+       "TD": "0",
+       "LONG": "0",
+       "TGTS": "1"
+      }
+     }
+    }
+   }
   },
   "401873087": {
    "final": true,
