@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-29T19:40:25Z",
+ "updated": "2026-11-29T19:50:28Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873087",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "11:21 - 3rd",
+   "detail": "7:06 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -20,7 +20,7 @@
    "venue": "Paycor Stadium, Cincinnati, OH",
    "away": {
     "abbr": "NO",
-    "score": 0
+    "score": 3
    },
    "home": {
     "abbr": "CIN",
@@ -31,7 +31,7 @@
    "id": "401873088",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "13:22 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -53,7 +53,7 @@
    "id": "401873089",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "1:13 - 2nd",
+   "detail": "Halftime",
    "network": "CBS",
    "watch": [
     {
@@ -75,7 +75,7 @@
    "id": "401873084",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "10:22 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -86,7 +86,7 @@
    "venue": "U.S. Bank Stadium, Minneapolis, MN",
    "away": {
     "abbr": "ATL",
-    "score": 7
+    "score": 14
    },
    "home": {
     "abbr": "MIN",
@@ -97,7 +97,7 @@
    "id": "401873090",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "13:45 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -119,7 +119,7 @@
    "id": "401873085",
    "kickoff": "2026-11-29T18:00Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "14:38 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -130,7 +130,7 @@
    "venue": "Reliant Stadium, Houston, TX",
    "away": {
     "abbr": "BAL",
-    "score": 13
+    "score": 20
    },
    "home": {
     "abbr": "HOU",
