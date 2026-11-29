@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-29T23:31:30Z",
+ "updated": "2026-11-29T23:41:32Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873093",
    "kickoff": "2026-11-29T21:05Z",
    "state": "in",
-   "detail": "13:25 - 4th",
+   "detail": "10:19 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873092",
    "kickoff": "2026-11-29T21:25Z",
    "state": "in",
-   "detail": "End of 3rd",
+   "detail": "8:15 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -53,7 +53,7 @@
    "id": "401873091",
    "kickoff": "2026-11-29T21:25Z",
    "state": "in",
-   "detail": "3:51 - 3rd",
+   "detail": "0:41 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -68,7 +68,7 @@
    },
    "home": {
     "abbr": "SF",
-    "score": 3
+    "score": 10
    }
   },
   {

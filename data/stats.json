@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 12,
- "updated": "2026-11-29T23:31:30Z",
+ "updated": "2026-11-29T23:41:32Z",
  "source": "ESPN game summaries",
  "games": {
   "401873092": {
@@ -30,12 +30,12 @@
      "id": "3040151",
      "cats": {
       "receiving": {
-       "REC": "1",
-       "YDS": "37",
-       "AVG": "37.0",
-       "TD": "0",
+       "REC": "2",
+       "YDS": "55",
+       "AVG": "27.5",
+       "TD": "1",
        "LONG": "37",
-       "TGTS": "6"
+       "TGTS": "7"
       }
      }
     }
