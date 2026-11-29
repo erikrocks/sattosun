@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-11-29T04:26:14Z",
+ "updated": "2026-11-29T04:36:23Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13064,7 +13064,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-11-29T04:26:14Z",
+  "updated": "2026-11-29T04:36:23Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13078,14 +13078,14 @@
       "id": "401856873",
       "kickoff": "2026-11-29T02:00Z",
       "state": "in",
-      "detail": "11:40 - 3rd",
+      "detail": "5:41 - 3rd",
       "network": "",
       "away": {
        "id": "9",
        "abbr": "ASU",
        "name": "Arizona State",
        "rank": null,
-       "score": 7
+       "score": 14
       },
       "home": {
        "id": "12",
@@ -13097,85 +13097,15 @@
       "winner": null,
       "pick": "9",
       "why": "",
-      "level": "minor",
+      "level": "helps",
       "chance": {
-       "9": 0.6471,
-       "12": 0.6169
-      }
-     },
-     {
-      "id": "401856874",
-      "kickoff": "2026-11-29T02:30Z",
-      "state": "in",
-      "detail": "14:54 - 3rd",
-      "network": "",
-      "away": {
-       "id": "239",
-       "abbr": "BAY",
-       "name": "Baylor",
-       "rank": null,
-       "score": 13
-      },
-      "home": {
-       "id": "248",
-       "abbr": "HOU",
-       "name": "Houston",
-       "rank": 18,
-       "score": 14
-      },
-      "winner": null,
-      "pick": "239",
-      "why": "",
-      "level": "minor",
-      "chance": {
-       "239": 0.6284,
-       "248": 0.6098
+       "9": 0.7,
+       "12": 0.6119
       }
      }
     ],
     "note": "Chances come from playing out the rest of the season 20,000 times. This week's games use the betting line ESPN shows (its matchup predictor where there's none, its live win probability once a game starts). The Big Ten title game comes from the conference tiebreaker and is played out with ESPN's FPI ratings; other conference champions come from FPI's title odds. The committee is modeled loosely from its latest ranking: a loss costs a team about 6 spots (3 or 4 against a ranked team), a title-game loss 1 or 2, plus some random reshuffling. Treat it as an estimate, not a prediction of the committee. The field is 12: the ACC, Big Ten, Big 12 and SEC champions, the highest-ranked team from the other conferences, and the next seven in the ranking.",
-    "pct": 0.617
-   },
-   "title": {
-    "label": "Big Ten title",
-    "pct": 0.001,
-    "summary": [
-     "Iowa gets there in 1 of the 2 ways the remaining Big Ten games can finish, or <1% once each way is weighted by the odds of its games.",
-     "A win by Oregon clinches it.",
-     "A win by Washington ends it."
-    ],
-    "games": [
-     {
-      "id": "401858541",
-      "kickoff": "2026-11-29T00:30Z",
-      "state": "in",
-      "detail": "2OT",
-      "network": "NBC",
-      "away": {
-       "id": "264",
-       "abbr": "WASH",
-       "name": "Washington",
-       "rank": 24,
-       "score": null
-      },
-      "home": {
-       "id": "2483",
-       "abbr": "ORE",
-       "name": "Oregon",
-       "rank": 12,
-       "score": null
-      },
-      "winner": null,
-      "pick": "2483",
-      "level": "big",
-      "why": "If Oregon wins, Iowa finishes in the top two whatever else happens, and plays Oregon. If Washington wins, Iowa can't finish in the top two.",
-      "chance": {
-       "264": 0.0,
-       "2483": 1.0
-      }
-     }
-    ],
-    "note": "Each remaining game is weighted by its odds: the betting line ESPN shows before kickoff (ESPN's matchup predictor where there's no line), ESPN's live win probability during the game. The finalists follow the Big Ten's published tiebreaker, read the way the conference's own clinch scenarios read it; ties it can only settle with a ratings service or a draw count as misses."
+    "pct": 0.612
    }
   },
   "week": 13,
@@ -13234,12 +13164,16 @@
     "label": "Auburn 30, Alabama 23",
     "playoff": 0.617,
     "title": 0.001
+   },
+   {
+    "at": "2026-11-29T04:36:23Z",
+    "label": "Washington 33, Oregon 27",
+    "playoff": 0.612
    }
   ],
   "open": [
    "401856873",
-   "401856874",
-   "401858541"
+   "401856874"
   ]
  }
 }
