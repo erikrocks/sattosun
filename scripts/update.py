@@ -1108,8 +1108,10 @@ def title_view(me, nickname, conf_name, members, sched, prob):
     conf_games = [g for g in sched.values() if g["away"]["id"] in members and g["home"]["id"] in members and not g["titleGame"]]
     played = {frozenset((g["away"]["id"], g["home"]["id"])): g["winner"] for g in conf_games if g["winner"]}
     open_games = sorted((g for g in conf_games if not g["winner"]), key=lambda g: g["kickoff"])
-    if not open_games and conf_games and not any(g["titleGame"] and not g["winner"] and parse_time(g["kickoff"]) < now_utc()
-                                                 for g in sched.values()):
+    if any(g["titleGame"] and g["winner"] and g["away"]["id"] in members and g["home"]["id"] in members
+           for g in sched.values()):
+        return None, None, None                                    # the title game has been played: nothing left to work out
+    if not open_games and conf_games:
         # Regular season done: the title game is set. Say so, and hand the matchup to the playoff simulation.
         f = conference_finalists(played, list(members), group_tied=True)
         pair = [x for x in f if not isinstance(x, tuple)]
@@ -1351,7 +1353,8 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
 
     base = {t: float(r) for t, r in rank_of.items()}
     made = in_title = 0
-    tally = {g["id"]: {g["away"]["id"]: [0, 0], g["home"]["id"]: [0, 0]} for g in open_regular}
+    open_titles = [g for g in titles.values() if not g["winner"]]
+    tally = {g["id"]: {g["away"]["id"]: [0, 0], g["home"]["id"]: [0, 0]} for g in open_regular + open_titles}
     for _ in range(SIMS):
         win = {g["id"]: g["home"]["id"] if rnd.random() < odds[g["id"]][0] else g["away"]["id"] for g in regular}
         score = {t: b + rnd.gauss(0, RESHUFFLE) for t, b in base.items()}
@@ -1362,13 +1365,14 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
                 score[l] += DROP_LOSS_RANKED if w in rank_of else DROP_LOSS
             if w in score and l in rank_of:                       # worth more the higher the beaten team is ranked:
                 score[w] -= BUMP_WIN_RANKED * min(1.0, (26 - rank_of[l]) / 16)   # a top 10 win counts fully, No. 25 barely
-        champs = {}
+        champs, title_win = {}, {}
         for c, mem in by_conf.items():
             w = l = None
             if c in titles:
                 g = titles[c]
                 w = g["winner"] or (g["home"]["id"] if rnd.random() < odds.get(g["id"], (0.5,))[0] else g["away"]["id"])
                 l = g["away"]["id"] if w == g["home"]["id"] else g["home"]["id"]
+                title_win[g["id"]] = w
             elif c == conf and model:
                 pair = model["outcomes"][tuple(win[gid] for gid in model["open"])][rnd.random() < 0.5]   # either reading
                 f = []
@@ -1405,11 +1409,12 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
             field.add(t)
         hit = me in field
         made += hit
-        for g in open_regular:
-            cell = tally[g["id"]][win[g["id"]]]
+        for g in open_regular + open_titles:
+            cell = tally[g["id"]][win[g["id"]] if g["id"] in win else title_win[g["id"]]]
             cell[0] += hit
             cell[1] += 1
-    cond = {gid: {t: (h / n if n else None) for t, (h, n) in sides.items()} for gid, sides in tally.items()}
+    enough = max(100, SIMS // 100)                                 # an outcome seen this rarely is too noisy to quote
+    cond = {gid: {t: (h / n if n >= enough else None) for t, (h, n) in sides.items()} for gid, sides in tally.items()}
     return made / SIMS, cond, (in_title / SIMS if model else None)
 
 
@@ -1513,7 +1518,7 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
         ahead_of_us = lambda t: t in rank_of and (my_rank is None or rank_of[t] < my_rank)
         if ahead_of_us(hi_) and not ahead_of_us(lo_):              # an upset would add a team to the line ahead of us
             row(g, hi_, "big", f"If {label.get(lo_) or name_of(g, lo_)} wins, it takes the {conf_of[a]} automatic bid from behind {nickname}, "
-                               f"and {label[hi_]} joins the at-large line ahead of it.", 2)
+                               f"and {label[hi_]} needs an at-large spot instead, possibly one ahead of {nickname}.", 2)
     if reach and my_rank and me not in autos:
         top = champ.get(P4_GROUPS.get(str(group)))
         for t in members:
@@ -1534,9 +1539,14 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
     chance, title_chance = None, None
     if sim:
         involved = set(rank_of) | set(members) | {t for t, v in sim["fpi"].items() if conf_of.get(t) and v["conf"]}
-        games = [g for g in sim["games"] if g["away"]["id"] in involved or g["home"]["id"] in involved]
+        ranked_at = parse_time(stamp)                              # results since the ranking came out, and games to come
+        games = [g for g in sim["games"] if (g["away"]["id"] in involved or g["home"]["id"] in involved)
+                 and parse_time(g["kickoff"]) > ranked_at]
         have = {g["id"] for g in games}
         games += [g for g in sched.values() if g["id"] in sim["model_ids"] and g["id"] not in have]
+        have = {g["id"] for g in games}                            # title games already scheduled for next week
+        games += [g for g in sched.values() if g["titleGame"] and g["id"] not in have and not g["winner"]
+                  and g["away"]["id"] in conf_of and parse_time(g["kickoff"]) - now < timedelta(days=8)]
         odds = sim["get_odds"](games)
         chance, cond, title_chance = playoff_chances(me, P4_GROUPS.get(str(group)), conf_of, rank_of, sim["fpi"],
                                                      sim["stamp"], games, odds, sim["model"])
@@ -1555,6 +1565,11 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
             pick = a if sides[a] > sides[h] else h
             old = rows.pop(gid, None)
             why = old["why"] if old and old["pick"] == pick else ""
+            other = h if pick == a else a
+            if not why and my_rank and rank_of.get(other, 99) < my_rank:      # say why when the sim alone found it
+                why = (f"No. {rank_of[other]} {label[other]} is ranked ahead of {nickname}"
+                       + (" and plays for its conference title" if g["titleGame"] else "")
+                       + f". A loss could drop it behind {nickname}.")
             moved[gid] = {**{k: g[k] for k in ROW_KEYS}, "pick": pick, "why": why, "weight": swing,
                           "level": level_for(swing),
                           "chance": {a: round(sides[a], 4), h: round(sides[h], 4)}}
@@ -1609,8 +1624,17 @@ def rooting_guide(school, team_id, nickname, prev=None):
     sb = get_json(f"{COLLEGE}/scoreboard?groups=80&limit=400")
     week_no = (sb.get("week") or {}).get("number")
     season = (sb.get("season") or {}).get("year") or now_utc().year
-    week = []
-    for ev in sb.get("events", []):
+    events = list(sb.get("events", []))
+    if week_no and week_no > 1:                                    # last week too: its results stand until the next ranking
+        try:
+            events += get_json(f"{COLLEGE}/scoreboard?groups=80&limit=400&seasontype=2&week={week_no - 1}").get("events", [])
+        except Exception as e:
+            print(f"warning: last week's scoreboard failed: {e}", file=sys.stderr)
+    week, seen_ids = [], set()
+    for ev in events:
+        if ev.get("id") in seen_ids:
+            continue
+        seen_ids.add(ev.get("id"))
         try:
             week.append(neutral_game(ev))
         except (KeyError, IndexError):

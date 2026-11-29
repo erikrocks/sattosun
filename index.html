@@ -1055,7 +1055,7 @@ function renderSaturday(){
   const lastFresh = last && Date.now() - new Date(last.kickoff) < 40*3600e3;
   const root = games.length ? rootingHTML() : "";      // sits between the two game cards
   if(live) html += sec("Live now", live) + root + sec("Last game", last);
-  else if(lastFresh) html += sec("Last game", last) + root + sec("Next up", next);
+  else if(lastFresh) html += root + sec("Last game", last) + sec("Next up", next);   // who to root for leads once our game is done
   else html += sec("Next up", next) + root + sec("Last game", last);
 
   if((c.leaders || []).length) html += `<div class="section-h">Season leaders</div><div class="game"><div class="players" style="border-top:0">${
