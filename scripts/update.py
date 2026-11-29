@@ -1052,7 +1052,9 @@ def fpi_table(season):
         if not m:
             continue
         v = {p["name"]: p.get("value") for p in it.get("predictives", [])}
-        out[m.group(1)] = {"fpi": v.get("fpi") or 0.0, "conf": (v.get("probwinconf") or 0) / 100}
+        out[m.group(1)] = {"fpi": v.get("fpi") or 0.0, "conf": (v.get("probwinconf") or 0) / 100,
+                           "sor": v.get("accomplishmentrank"),                       # ESPN's strength of record rank
+                           "playoff": (v.get("probmakeplayoffs") or 0) / 100}        # ESPN's own playoff chance
         stamp = max(stamp, it.get("lastUpdated") or "")
     return out, (parse_time(stamp) if stamp else None)
 
@@ -1318,6 +1320,7 @@ SIMS = 20000                       # simulated finishes of the season
 DROP_LOSS, DROP_LOSS_RANKED, DROP_TITLE_LOSS = 6.0, 3.5, 1.5   # spots a loss costs in the committee's ranking (2024 drops)
 BUMP_WIN_RANKED, BUMP_TITLE_WIN = 1.0, 1.0                     # spots a win over a ranked team / a title gains
 RESHUFFLE = 1.0                    # the committee's own judgment, as random spots (standard deviation)
+SOR_WEIGHT = 0.5                   # how much the committee's view leans on ESPN's strength of record (refreshed daily)
 STALE_LOSS = 0.25                  # a loss FPI hasn't seen yet cuts a team's conference-title odds to this share
 
 
@@ -1366,13 +1369,22 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
     for _ in range(SIMS):
         win = {g["id"]: g["home"]["id"] if rnd.random() < odds[g["id"]][0] else g["away"]["id"] for g in regular}
         score = {t: b + rnd.gauss(0, RESHUFFLE) for t, b in base.items()}
-        for g in regular:
-            w = win[g["id"]]
-            l = g["away"]["id"] if w == g["home"]["id"] else g["home"]["id"]
-            if l in score:
-                score[l] += DROP_LOSS_RANKED if w in rank_of else DROP_LOSS
-            if w in score and l in rank_of:                       # worth more the higher the beaten team is ranked:
-                score[w] -= BUMP_WIN_RANKED * min(1.0, (26 - rank_of[l]) / 16)   # a top 10 win counts fully, No. 25 barely
+        def results(games_):
+            for g in games_:
+                w = win[g["id"]]
+                l = g["away"]["id"] if w == g["home"]["id"] else g["home"]["id"]
+                if l in score:
+                    score[l] += DROP_LOSS_RANKED if w in rank_of else DROP_LOSS
+                if w in score and l in rank_of:                   # worth more the higher the beaten team is ranked:
+                    score[w] -= BUMP_WIN_RANKED * min(1.0, (26 - rank_of[l]) / 16)   # a top 10 win counts fully, No. 25 barely
+        # Results ESPN's strength of record already counts: apply them, then blend in that résumé measure. Results it
+        # hasn't seen yet (games to come) apply after the blend, at full strength.
+        results([g for g in regular if seen(g)])
+        for t in score:
+            sor = (fpi.get(t) or {}).get("sor")
+            if sor:
+                score[t] = (1 - SOR_WEIGHT) * score[t] + SOR_WEIGHT * sor
+        results([g for g in regular if not seen(g)])
         champs, title_win = {}, {}
         for c, mem in by_conf.items():
             w = l = None
@@ -1602,14 +1614,18 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
     note = ("Chances come from playing out the rest of the season 20,000 times. This week's games use the betting line ESPN shows "
             "(its matchup predictor where there's none, its live win probability once a game starts). The Big Ten title game comes from the conference "
             "tiebreaker and is played out with ESPN's FPI ratings; other conference champions come from FPI's title odds. "
-            "The committee is modeled loosely from its latest ranking: a loss costs a team about 6 spots (3 or 4 against a ranked "
-            "team), a title-game loss 1 or 2, plus some random reshuffling. Treat it as an estimate, not a prediction of "
+            "The committee is modeled loosely: its latest ranking, moved for results since (a loss costs a team about 6 spots, "
+            "3 or 4 against a ranked team), blended half and half with ESPN's strength of record, which is refreshed daily; "
+            "a title-game loss costs 1 or 2 spots; plus some random reshuffling. Treat it as an estimate, not a prediction of "
             "the committee." if sim else
             "Based on this week's committee ranking, which is redone every Tuesday, so a loss by a team ahead doesn't guarantee it "
             "drops behind.")
     note += (" The field is 12: the ACC, Big Ten, Big 12 and SEC champions, the highest-ranked team from the other conferences, "
              "and the next seven in the ranking.")
     view = {"label": "Playoff", "summary": lines, "games": finish_rows(rows, 10), "note": note}
+    espn = (sim or {}).get("fpi", {}).get(me, {}).get("playoff")
+    if sim and chance is not None and espn is not None and my_rank and me not in autos:
+        lines.append(f"For comparison, ESPN's own model has {nickname} at {pct(espn)}.")
     if sim and chance is not None and getattr(playoff_chances, "bowl", None):
         first = FIRST_BOWL.get(conf_name)
         if first:                                                  # where the school ends up if it misses the field
@@ -1644,8 +1660,8 @@ def final_line(g):
     return f"{w['name']} {w['score']}, {l['name']} {l['score']}" if w.get("score") is not None else f"{w['name']} beat {l['name']}"
 
 
-ROOTING_MODEL = 3                  # bump when the way the chances are worked out changes; the log notes it
-MODEL_CHANGE = "Recalculated: a win over a low-ranked team now counts for less"   # what changed in this version
+ROOTING_MODEL = 4                  # bump when the way the chances are worked out changes; the log notes it
+MODEL_CHANGE = "Recalculated: the committee model now weighs ESPN's strength of record"   # what changed in this version
 
 
 def rooting_guide(school, team_id, nickname, prev=None):
