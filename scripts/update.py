@@ -848,10 +848,14 @@ def update_college(key, school, full):
     except Exception as e:                               # an extra, never worth losing the page over; keep the last one
         print(f"warning: rooting guide for {key} failed: {e}", file=sys.stderr)
         rooting = old.get("rooting")
+    standing, conf_note = team.get("standingSummary"), None
+    title = ((rooting or {}).get("views") or {}).get("title") or {}
+    if standing and standing.startswith("1st") and title.get("pct") == 0 and not title.get("games"):
+        standing, conf_note = "T-" + standing, "Lost the title-game tiebreaker"   # tied on record, but not in the game
     write_json(rel, {
         "school": key, "season": season, "updated": iso(now_utc()), "source": "ESPN college football",
         "team": {"id": str(team_id), "name": team.get("displayName"), "abbr": team.get("abbreviation"),
-                 "record": record, "standing": team.get("standingSummary"),
+                 "record": record, "standing": standing, "confNote": conf_note,
                  "rank": polls[0]["rank"] if polls else (ranked[0] if ranked else None), "polls": polls},
         "games": games, "box": box, "leaders": season_leaders(box), "news": news, "rooting": rooting,
     })
@@ -1580,7 +1584,8 @@ def final_line(g):
     return f"{w['name']} {w['score']}, {l['name']} {l['score']}" if w.get("score") is not None else f"{w['name']} beat {l['name']}"
 
 
-ROOTING_MODEL = 2                  # bump when the way the chances are worked out changes, so the log starts over
+ROOTING_MODEL = 3                  # bump when the way the chances are worked out changes; the log notes it
+MODEL_CHANGE = "Recalculated: a win over a low-ranked team now counts for less"   # what changed in this version
 
 
 def rooting_guide(school, team_id, nickname, prev=None):
@@ -1643,14 +1648,16 @@ def rooting_guide(school, team_id, nickname, prev=None):
     cur = {k: views[k]["pct"] for k in views if views[k].get("pct") is not None}
     if cur:
         prev = prev or {}
-        same = prev.get("week") == week_no and prev.get("model") == ROOTING_MODEL   # a new week or a new method starts over
-        hist = list(prev.get("history") or []) if same else []
+        same = prev.get("week") == week_no and prev.get("model") == ROOTING_MODEL
+        hist = list(prev.get("history") or []) if prev.get("week") == week_no else []   # a new week starts over
+        if hist and not same:                                      # a new method: say so, and count changes from here
+            hist.append({"at": out["updated"], "label": MODEL_CHANGE, "method": True, **cur})
         tracked = {g["id"]: g for g in week + list(sched.values()) if g["id"] in set((sim or {}).get("seen", [])) | {x["id"] for x in conf_open}}
         listed = {g["id"] for v in (prev.get("views") or {}).values() for g in v.get("games", [])}
         newly = [tracked[gid] for gid in prev.get("open", []) if gid in tracked and tracked[gid]["winner"]]
         if not hist:
             hist.append({"at": out["updated"], "label": "Starting point", **cur})
-        elif newly and same:
+        elif newly:
             moved = max(abs(cur.get(k, 0) - (hist[-1].get(k) or 0)) for k in cur)
             # Biggest first: how far each result could move a chance, per the rows shown before it finished.
             swing = {}
