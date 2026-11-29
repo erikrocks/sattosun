@@ -2,9 +2,75 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-29T21:10:55Z",
+ "updated": "2026-11-29T21:20:57Z",
  "source": "ESPN scoreboard",
  "games": [
+  {
+   "id": "401873089",
+   "kickoff": "2026-11-29T18:00Z",
+   "state": "in",
+   "detail": "1:45 - 4th",
+   "network": "CBS",
+   "watch": [
+    {
+     "name": "CBS",
+     "type": "TV"
+    }
+   ],
+   "venue": "Hard Rock Stadium, Miami Gardens, FL",
+   "away": {
+    "abbr": "NYJ",
+    "score": 23
+   },
+   "home": {
+    "abbr": "MIA",
+    "score": 12
+   }
+  },
+  {
+   "id": "401873085",
+   "kickoff": "2026-11-29T18:00Z",
+   "state": "in",
+   "detail": "End of OT",
+   "network": "CBS",
+   "watch": [
+    {
+     "name": "CBS",
+     "type": "TV"
+    }
+   ],
+   "venue": "Reliant Stadium, Houston, TX",
+   "away": {
+    "abbr": "BAL",
+    "score": 23
+   },
+   "home": {
+    "abbr": "HOU",
+    "score": 26
+   }
+  },
+  {
+   "id": "401873093",
+   "kickoff": "2026-11-29T21:05Z",
+   "state": "in",
+   "detail": "9:30 - 1st",
+   "network": "CBS",
+   "watch": [
+    {
+     "name": "CBS",
+     "type": "TV"
+    }
+   ],
+   "venue": "SoFi Stadium, Inglewood, CA",
+   "away": {
+    "abbr": "NE",
+    "score": 0
+   },
+   "home": {
+    "abbr": "LAC",
+    "score": 0
+   }
+  },
   {
    "id": "401873087",
    "kickoff": "2026-11-29T18:00Z",
@@ -40,28 +106,6 @@
    }
   },
   {
-   "id": "401873089",
-   "kickoff": "2026-11-29T18:00Z",
-   "state": "in",
-   "detail": "3:13 - 4th",
-   "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
-   "venue": "Hard Rock Stadium, Miami Gardens, FL",
-   "away": {
-    "abbr": "NYJ",
-    "score": 23
-   },
-   "home": {
-    "abbr": "MIA",
-    "score": 6
-   }
-  },
-  {
    "id": "401873084",
    "kickoff": "2026-11-29T18:00Z",
    "state": "post",
@@ -93,50 +137,6 @@
    "home": {
     "abbr": "JAX",
     "score": 37
-   }
-  },
-  {
-   "id": "401873085",
-   "kickoff": "2026-11-29T18:00Z",
-   "state": "in",
-   "detail": "7:41 - OT",
-   "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
-   "venue": "Reliant Stadium, Houston, TX",
-   "away": {
-    "abbr": "BAL",
-    "score": 23
-   },
-   "home": {
-    "abbr": "HOU",
-    "score": 23
-   }
-  },
-  {
-   "id": "401873093",
-   "kickoff": "2026-11-29T21:05Z",
-   "state": "in",
-   "detail": "12:20 - 1st",
-   "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
-   "venue": "SoFi Stadium, Inglewood, CA",
-   "away": {
-    "abbr": "NE",
-    "score": 0
-   },
-   "home": {
-    "abbr": "LAC",
-    "score": 0
    }
   },
   {
