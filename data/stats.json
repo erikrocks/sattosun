@@ -1,11 +1,11 @@
 {
  "season": 2026,
  "week": 12,
- "updated": "2026-11-30T00:31:41Z",
+ "updated": "2026-11-30T00:41:42Z",
  "source": "ESPN game summaries",
  "games": {
   "401873091": {
-   "final": false,
+   "final": true,
    "players": {
     "george kittle": {
      "team": "SF",
