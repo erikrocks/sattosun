@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-30T02:30:17Z",
+ "updated": "2026-11-30T02:40:18Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873086",
    "kickoff": "2026-11-30T01:20Z",
    "state": "in",
-   "detail": "2:00 - 2nd",
+   "detail": "0:49 - 2nd",
    "network": "NBC",
    "watch": [
     {
@@ -20,7 +20,7 @@
    "venue": "Huntington Bank Field, Cleveland, OH",
    "away": {
     "abbr": "LV",
-    "score": 0
+    "score": 3
    },
    "home": {
     "abbr": "CLE",
