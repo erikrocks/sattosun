@@ -2,9 +2,31 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-11-30T01:20:03Z",
+ "updated": "2026-11-30T01:30:05Z",
  "source": "ESPN scoreboard",
  "games": [
+  {
+   "id": "401873086",
+   "kickoff": "2026-11-30T01:20Z",
+   "state": "in",
+   "detail": "11:11 - 1st",
+   "network": "NBC",
+   "watch": [
+    {
+     "name": "NBC",
+     "type": "TV"
+    }
+   ],
+   "venue": "Huntington Bank Field, Cleveland, OH",
+   "away": {
+    "abbr": "LV",
+    "score": 0
+   },
+   "home": {
+    "abbr": "CLE",
+    "score": 0
+   }
+  },
   {
    "id": "401873087",
    "kickoff": "2026-11-29T18:00Z",
@@ -156,28 +178,6 @@
    "home": {
     "abbr": "SF",
     "score": 20
-   }
-  },
-  {
-   "id": "401873086",
-   "kickoff": "2026-11-30T01:20Z",
-   "state": "pre",
-   "detail": "",
-   "network": "NBC",
-   "watch": [
-    {
-     "name": "NBC",
-     "type": "TV"
-    }
-   ],
-   "venue": "Huntington Bank Field, Cleveland, OH",
-   "away": {
-    "abbr": "LV",
-    "score": 0
-   },
-   "home": {
-    "abbr": "CLE",
-    "score": 0
    }
   },
   {
