@@ -1,13 +1,9 @@
 {
  "season": 2026,
  "week": 12,
- "updated": "2026-11-30T04:20:44Z",
+ "updated": "2026-11-30T04:30:47Z",
  "source": "ESPN game summaries",
  "games": {
-  "401873086": {
-   "final": false,
-   "players": {}
-  },
   "401873087": {
    "final": true,
    "players": {
@@ -161,6 +157,10 @@
      }
     }
    }
+  },
+  "401873086": {
+   "final": true,
+   "players": {}
   },
   "401873079": {
    "final": true,
