@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-01T03:05:33Z",
+ "updated": "2026-12-01T03:15:35Z",
  "through": "Week 12",
  "players": {
   "george kittle": {
@@ -449,7 +449,7 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "1",
+       "TOT": "2",
        "SOLO": "0",
        "SACKS": "0.5",
        "TFL": "0",
@@ -462,7 +462,7 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "14",
+     "TOT": "15",
      "SOLO": "6",
      "SACKS": "2",
      "TFL": "1",
