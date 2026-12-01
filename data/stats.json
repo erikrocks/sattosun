@@ -1,11 +1,11 @@
 {
  "season": 2026,
  "week": 12,
- "updated": "2026-12-01T04:15:44Z",
+ "updated": "2026-12-01T04:25:46Z",
  "source": "ESPN game summaries",
  "games": {
   "401873094": {
-   "final": false,
+   "final": true,
    "players": {
     "anthony nelson": {
      "team": "TB",
