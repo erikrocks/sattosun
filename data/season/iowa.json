@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-01T01:35:08Z",
+ "updated": "2026-12-01T01:45:19Z",
  "through": "Week 12",
  "players": {
   "george kittle": {
@@ -438,20 +438,40 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-12",
+     "label": "Week 12",
+     "team": "TB",
+     "opp": "CAR",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0.5",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "1",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "13",
+     "TOT": "14",
      "SOLO": "6",
-     "SACKS": "1.5",
+     "SACKS": "2",
      "TFL": "1",
      "PD": "0",
-     "QB HTS": "4",
+     "QB HTS": "5",
      "TD": "0"
     }
    },
-   "gp": 9
+   "gp": 10
   },
   "noah fant": {
    "name": "Noah Fant",
@@ -5442,8 +5462,8 @@
      "key": "anthony nelson",
      "name": "Anthony Nelson",
      "team": "TB",
-     "value": "1.5",
-     "line": "1.5 SACKS"
+     "value": "2",
+     "line": "2 SACKS"
     },
     {
      "key": "dane belton",
