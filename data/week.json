@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 12,
  "seasonType": "regular",
- "updated": "2026-12-01T03:25:36Z",
+ "updated": "2026-12-01T03:35:38Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873094",
    "kickoff": "2026-12-01T01:15Z",
    "state": "in",
-   "detail": "3:54 - 3rd",
+   "detail": "0:01 - 3rd",
    "network": "ESPN",
    "watch": [
     {
@@ -24,7 +24,7 @@
    },
    "home": {
     "abbr": "TB",
-    "score": 14
+    "score": 20
    }
   },
   {
