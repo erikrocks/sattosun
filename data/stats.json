@@ -1,167 +1,9 @@
 {
  "season": 2026,
  "week": 12,
- "updated": "2026-11-30T04:40:56Z",
+ "updated": "2026-12-01T00:04:53Z",
  "source": "ESPN game summaries",
  "games": {
-  "401873087": {
-   "final": true,
-   "players": {
-    "noah fant": {
-     "team": "NO",
-     "id": "4036131",
-     "cats": {
-      "receiving": {
-       "REC": "1",
-       "YDS": "9",
-       "AVG": "9.0",
-       "TD": "0",
-       "LONG": "9",
-       "TGTS": "4"
-      }
-     }
-    }
-   }
-  },
-  "401873088": {
-   "final": true,
-   "players": {}
-  },
-  "401873089": {
-   "final": true,
-   "players": {
-    "dane belton": {
-     "team": "NYJ",
-     "id": "4426686",
-     "cats": {
-      "defensive": {
-       "TOT": "7",
-       "SOLO": "4",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    },
-    "jack heflin": {
-     "team": "NYJ",
-     "id": "4039485",
-     "cats": {
-      "defensive": {
-       "TOT": "2",
-       "SOLO": "1",
-       "SACKS": "0.5",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "1",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
-  "401873084": {
-   "final": true,
-   "players": {
-    "tj hockenson": {
-     "team": "MIN",
-     "id": "4036133",
-     "cats": {
-      "receiving": {
-       "REC": "5",
-       "YDS": "73",
-       "AVG": "14.6",
-       "TD": "1",
-       "LONG": "25",
-       "TGTS": "6"
-      }
-     }
-    }
-   }
-  },
-  "401873090": {
-   "final": true,
-   "players": {
-    "kaevon merriweather": {
-     "team": "JAX",
-     "id": "4360502",
-     "cats": {
-      "defensive": {
-       "TOT": "1",
-       "SOLO": "1",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
-  "401873085": {
-   "final": true,
-   "players": {
-    "jay higgins": {
-     "team": "BAL",
-     "id": "4565350",
-     "cats": {
-      "defensive": {
-       "TOT": "2",
-       "SOLO": "0",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
-  "401873092": {
-   "final": true,
-   "players": {
-    "drew stevens": {
-     "team": "WAS",
-     "id": "5081335",
-     "cats": {
-      "kicking": {
-       "FG": "2/3",
-       "PCT": "66.7",
-       "LONG": "53",
-       "XP": "3/3",
-       "PTS": "9"
-      }
-     }
-    }
-   }
-  },
-  "401873091": {
-   "final": true,
-   "players": {
-    "george kittle": {
-     "team": "SF",
-     "id": "3040151",
-     "cats": {
-      "receiving": {
-       "REC": "2",
-       "YDS": "55",
-       "AVG": "27.5",
-       "TD": "1",
-       "LONG": "37",
-       "TGTS": "8"
-      }
-     }
-    }
-   }
-  },
-  "401873086": {
-   "final": true,
-   "players": {}
-  },
   "401873079": {
    "final": true,
    "players": {
@@ -345,6 +187,164 @@
      }
     }
    }
+  },
+  "401873087": {
+   "final": true,
+   "players": {
+    "noah fant": {
+     "team": "NO",
+     "id": "4036131",
+     "cats": {
+      "receiving": {
+       "REC": "1",
+       "YDS": "9",
+       "AVG": "9.0",
+       "TD": "0",
+       "LONG": "9",
+       "TGTS": "4"
+      }
+     }
+    }
+   }
+  },
+  "401873088": {
+   "final": true,
+   "players": {}
+  },
+  "401873089": {
+   "final": true,
+   "players": {
+    "dane belton": {
+     "team": "NYJ",
+     "id": "4426686",
+     "cats": {
+      "defensive": {
+       "TOT": "7",
+       "SOLO": "4",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    },
+    "jack heflin": {
+     "team": "NYJ",
+     "id": "4039485",
+     "cats": {
+      "defensive": {
+       "TOT": "2",
+       "SOLO": "1",
+       "SACKS": "0.5",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "1",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873084": {
+   "final": true,
+   "players": {
+    "tj hockenson": {
+     "team": "MIN",
+     "id": "4036133",
+     "cats": {
+      "receiving": {
+       "REC": "5",
+       "YDS": "73",
+       "AVG": "14.6",
+       "TD": "1",
+       "LONG": "25",
+       "TGTS": "6"
+      }
+     }
+    }
+   }
+  },
+  "401873090": {
+   "final": true,
+   "players": {
+    "kaevon merriweather": {
+     "team": "JAX",
+     "id": "4360502",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873085": {
+   "final": true,
+   "players": {
+    "jay higgins": {
+     "team": "BAL",
+     "id": "4565350",
+     "cats": {
+      "defensive": {
+       "TOT": "2",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873092": {
+   "final": true,
+   "players": {
+    "drew stevens": {
+     "team": "WAS",
+     "id": "5081335",
+     "cats": {
+      "kicking": {
+       "FG": "2/3",
+       "PCT": "66.7",
+       "LONG": "53",
+       "XP": "3/3",
+       "PTS": "9"
+      }
+     }
+    }
+   }
+  },
+  "401873091": {
+   "final": true,
+   "players": {
+    "george kittle": {
+     "team": "SF",
+     "id": "3040151",
+     "cats": {
+      "receiving": {
+       "REC": "2",
+       "YDS": "55",
+       "AVG": "27.5",
+       "TD": "1",
+       "LONG": "37",
+       "TGTS": "8"
+      }
+     }
+    }
+   }
+  },
+  "401873086": {
+   "final": true,
+   "players": {}
   }
  }
 }
