@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-02T00:47:13Z",
+ "updated": "2026-12-02T00:53:46Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -12932,22 +12932,10 @@
  ],
  "news": [
   {
-   "headline": "CFP Rankings: Iowa Football Is Finally Headed to the College Football Playoff",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPajBHeXZKRHJxRlBRMS1ucHVEckdobE45X2xkRGVqU1lYVXZ3WTM0UGdCOHF2bFVKUDZLUXZEbk50VWxDaDAwbEs3WTh4dWNhZlpPQ0doQnJ6d0lJUEQ0a2FHV2phR2l6TFEyWGdTOXVvcXdsU041ZlhfRk9oXzFoQzZHaXJkWlRZSjVFeFBvYmdrSzNuQzBN?oc=5",
-   "published": "2026-12-02T00:34:37Z",
-   "source": "Sports Illustrated"
-  },
-  {
    "headline": "How Kirk Ferentz turned a bottom-tier NIL budget into a playoff contender.",
    "url": "https://dailyiowan.com/2026/12/01/how-kirk-ferentz-turned-a-bottom-tier-nil-budget-into-a-playoff-contender/",
    "published": "2026-12-02T00:30:43Z",
    "source": "The Daily Iowan"
-  },
-  {
-   "headline": "Iowa moves into CFP field with No. 10 ranking",
-   "url": "https://www.espn.com/video/clip/_/id/50658044/iowa-moves-cfp-field-no-10-ranking",
-   "published": "2026-12-02T00:27:44Z",
-   "source": "ESPN"
   },
   {
    "headline": "Hawkeyes in College Football Playoff bracket in final rankings reveal before Selection Sunday",
@@ -12993,33 +12981,15 @@
   },
   {
    "headline": "For one Iowa fan, every football game is worth the trip",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbTJJbkRjbExJdkdNcW5CR0o2VzN0YlUxQ1JFeXJpR256U202cHRWY3lfSjZHRFRmZlFIRXhhUkFRQmJxZUVfRXhZMDIwUzRya1NDZkp5RjdTX3lkNnpsVDZJbFpOUkJPekJvbVlVajYwZUpoOTdXVURfMFRrbEJLcnVOUFhYTnlhZjRiSDdVWDhlWm8?oc=5",
-   "published": "2026-12-01T22:59:39Z",
+   "url": "https://dailyiowan.com/2026/12/01/for-one-iowa-fan-every-football-game-is-worth-the-trip/",
+   "published": "2026-12-01T22:57:26Z",
    "source": "The Daily Iowan"
-  },
-  {
-   "headline": "Iowa football to welcome in 2027 recruiting class on signing day Dec. 2",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSFRYVlN3azU1ZzRmLU52VUZqT19ZU2lZbnVLWXJPeHA3c1JDNkUzNWF4cmJxem5ENUw5bnh0eEIyQlhzcFFFUVZFWEttengtTkJvUjNkRzdiam9TaVdvZ0gzVVp4b1dyRDAxaW1LYWJ0TFRnMVg0by1DS2tIUVMxUWM1VkpmaDI5bHR0SGxnb0pMMXNNTlBCY1lDUkQ4V214c1FXV1B4NHhrNVp3NGlOc0NkWEIwbUFaMFM5MjRiUk1kNWVLWG9ENUxtVWROVDh0dWhKUHZGdzFFTW5iMVhkOEh2V2NSY01IdkEwSFNsS2pLZ2VMT1hGdHJ0QWh2ZXhIcnhJQnJwMA?oc=5",
-   "published": "2026-12-01T22:55:00Z",
-   "source": "The Gazette"
-  },
-  {
-   "headline": "New CFP rankings released Tuesday night, Iowa football hopes to climb",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZ0hLUHBYQ1ZLZTAxTFJWYi1kaFJzWkxWTnNOcDlBMkZQYjdJYVFjR1EwRjRaRW5TTEVlS1RmLXdVS0lqRTlCV0VaMlZXRlFpbFRTb0ZxMHU2c1h3VDFiRzZEUGdPRTQ0ZUtPR2FPclhWbzk2NTBab1dTWk9jcm5RMTZYaEtHOGdXc0xxNjBYYjFzMVE0ODZPaWxDb2xWS20wQVNnWlVQMXc4alZQdkpRQW5MUmxtdW5fZ0NVME44STJfU3NkMlB4QjQxU1l4NFN3MnF1eTNQZjctekd6NXFXVjlYeTFSQ2lTZ2h6RXBMUEtDaENHaGhN?oc=5",
-   "published": "2026-12-01T22:01:00Z",
-   "source": "Iowa City Press-Citizen"
   },
   {
    "headline": "Iowa football earns multiple All-Big Ten selections from USA TODAY",
    "url": "https://dailyiowan.com/2026/12/01/iowa-football-earns-multiple-all-big-ten-selections-from-usa-today/",
    "published": "2026-12-01T21:34:06Z",
    "source": "The Daily Iowan"
-  },
-  {
-   "headline": "Iowa, Alabama or USC? The cases for the last at-large bid: College Football Playoff Bubble Watch",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaXo3ZTJVU09qNFNiUWxtanVFNzM4R0NleDFvWDd1ZDdMSEtMR0dGSTc4d0RNQzA4cmlyUFlxdDhGSFdyeTlFRVAzb2F1M2M4SXZUaTJBMzVnUlpnYUlkYncxdTZBQzJUY0RWYUdCSVUxQkJLeUxyNmI4Ymk1YVpRbFNJWVVxUXF0QUN3U1NpdHZ0MFB5dWlEZVBIRENtMGF4S2tV?oc=5",
-   "published": "2026-12-01T21:16:17Z",
-   "source": "The New York Times"
   },
   {
    "headline": "Iowa offensive line named Joe Moore Award finalist",
@@ -13046,16 +13016,22 @@
    "source": "ESPN"
   },
   {
-   "headline": "Iowa football secures commitment flip from 2027 legacy OL Gabe Winter",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTk0wU0JuYWh5dERVanEtR0xiemY5RHpQZDRvUHVycjFZbDFZZkFIQ01HTFpqLTBmbURHSnVEdThPczdBd0xmRzVNM0hSUG5VQThrNTA4RVM1MVVQWV9lWTZ6eWRSVThrYzlINmpTUGczc0FsU1BIbkpVUDBGa0hkcXRoc3dfUFVEN1AzQjFtTGx0NXJRbVB6cHdaU21mRUVad0ptSFZn?oc=5",
-   "published": "2026-12-01T17:50:29Z",
-   "source": "Yahoo Sports"
+   "headline": "Kirk Ferentz makes his case for Iowa to make CFP: 'We're a much different team'",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSThBMDQwd0xUYnJ4SUpDZllEY1FmTXgyOXJaOEJnWmU2RFVVcjBzSlJPc3c1anFRX1ptUkhIZGwybDQ2WFVNODRWTmhxbHE2MmpUcEp0enM1QXUzQUhudjBXOE5LeUw3dHhOR3A5QS11UncxS3dVN0ZrT2pCMXBuYVRZdWllR3dXcTV5ZEpLVTIzelFUMThuRnQ4YWxkZlczR0FiQmxOOHNxMUp6RVdJQXMxV1FYc0V5dGxHUl9n?oc=5",
+   "published": "2026-12-01T17:45:08Z",
+   "source": "On3"
   },
   {
    "headline": "Iowa Football’s Real CFP Debate: What Seed and Opponent Should the Hawkeyes Get?",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2TmRwVVFPVjNUX2h1U2ZoRXozeGlySEZRYXAwTDR4ZWY1SGs4ajNyUTJpYUlKblFidkVMTllvdG1VQmhrMV9DeHRDVWYtQ2RHOXVsclFXVUdzR29WdEJSQXVKakIzcnhnZTFVOFBZM0x5ZWpHckF2R1ViOTY?oc=5",
    "published": "2026-12-01T17:07:25Z",
    "source": "Sports Illustrated"
+  },
+  {
+   "headline": "Iowa football flips Wyoming DL commit before early signing period",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUjYtS2FuY1h4eDZpZkp0Z2l3NUQ1RVNMeXRsRVZWb2tYZlpDcTljNC1TNXcwX0x4TUJsZF8tdmFGc0xmR2p0UGszS2t3Y1FwUXQ1QkxuNlhLSzhtb29rTjZvb2ZQdkpjZ0UyX0pYRWdjckFsX3Q3ZEFEbmR5c0J4Z1RUTDU5RC1lQWp6b0FyS2dNaERJeFpPbzNUZ3g?oc=5",
+   "published": "2026-12-01T16:45:06Z",
+   "source": "Yahoo Sports"
   },
   {
    "headline": "Where Will the Hawkeyes Land in Tuesday&#8217;s College Football Playoff Rankings?",
@@ -13074,10 +13050,34 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU004aGNia2luaDhSRndaNTAwWjdyVUh6Q1dBZFoxSVk0M3RsSFR2YmZza1VKWHBscTBYYlQ1aU82ZHRndmd0OHlZb21GMnhvejJuQ2ViWW5EZG9xWXVyRm1BVHdsQmd6RlVzOVJTNlBCdEYydzZQWDUzOFJxUVRORlZaaGdCanhyV2RnWFBtclo?oc=5",
    "published": "2026-12-01T14:15:37Z",
    "source": "Iowa Hawkeyes Athletics"
+  },
+  {
+   "headline": "Iowa football recruiting, preview of early signing period for 2027 class",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeXNaUng3T2M0cUw2ajZhUnJRSnMzeG05eDZuY2tDZjJidlVkOWctZFFJMUVEanNobHQ5Wk1HZUFaTWtiT28ySnZKdHNlbEVoUmFHTE04UVpVWXFncTQzdVRKR1pIVllLRW9OYVFiZlFHSDd6RjBtRFhqemFod0hMVHI1NTN1UFdHQzh1NmlWbFA5SjRMYmtEejAtUHJCVFp5OGdURm5JUG54Mk9GeDM1ZmQxLUQzV3dULU1OUkt4aTJaWG83bkUxbGQ5RFRFVU1acFdFLVB5bXlwT211R2RVUlFydkt3TnM?oc=5",
+   "published": "2026-12-01T12:03:00Z",
+   "source": "Hawk Central"
+  },
+  {
+   "headline": "Iowa football CFP projections, where will the Hawkeyes be ranked?",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUGlTUlNvYmV5b3dPUTNkSENjTndvWWJIVUNJV0FoUVd3V0YzQ2xBVW05UklDNUw4ZjFDanh2bkk5bGtVdGNfVEdBdVZxd044bm5PYV85QVBUX2tZNDNzclNvc0VlRWVuSy1KckQ0TE0zRzRXTXkwMFZ0UDJqeWJPMVRsUzM3UkFNUHNKOGRtRU5hci10dnp4MUlab2k4ejBPYW5rNTBQbkViT1RQSlAyU0pERUVwRzE4REUwSzZKZmRFSDkyLVlVbTdLcnoyZGVQRVMwd3hCb0Q?oc=5",
+   "published": "2026-12-01T11:07:00Z",
+   "source": "Hawk Central"
+  },
+  {
+   "headline": "No. 13 Iowa football misses Big Ten Championship, awaits playoff fate",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTDFRMUhPWVgwd3lxX3pQdzFPNjVjUHhWenZRUDA2cU1kLV9ucXhOMVV4R01fNW1EYW1NMGJUYmRGeXc1WVdBT295TkxsQkJkaDZYRmxpUGFuMzJGNEZRc19OSmotN0lhdTljTGd1Y2cxNmFoRzRJbGM5R1BLNFp6SnBaa0VhOFBLTXRhUWVBYjFRb0Yta2hhYWcxVHgyNDdJc1phdm1RaGRYQThCRFNxOTRzbkpjaVhTVWhsdE1Va2pRT3h6MThCZG9QeTR5NWxzSXpaWUlhR1dXcE1vVks3NHh5WTh4MzY3bk04eHQxUUpCMlR6WTNrRmdrVmVER09ERTc0?oc=5",
+   "published": "2026-11-30T21:35:00Z",
+   "source": "The Gazette"
+  },
+  {
+   "headline": "Iowa Football’s College Football Playoff Odds Are Surging in Betting Markets",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3NnOUxWbEI0SWsweXI2N2VDODY1OHNyUzhXVmdxd2EtU3BmZk5vTGxiSVlSd1pRcVk2Zkh1OENPYVRRblB2eG9uZVRJbTNGd2FoWlhSZHh5U2k1TTNHMzBnZXZNN1NfSzUwUWZWQ0xsenpCajZZbE5uSHdZZkwtVGppVXVrY1Vua3BF?oc=5",
+   "published": "2026-11-30T21:15:18Z",
+   "source": "Sports Illustrated"
   }
  ],
  "rooting": {
-  "updated": "2026-12-02T00:47:13Z",
+  "updated": "2026-12-02T00:53:46Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13088,17 +13088,17 @@
      "No title game this week can put another team ahead of Iowa: in each one, either both teams are already ranked ahead of it or both are behind it. Each winner takes an automatic bid and each loser stays in the at-large line, so the line ahead of Iowa doesn't get longer.",
      "Iowa drops out only if the committee moves a team from behind it to ahead of it in the next ranking. The candidates: No. 11 Indiana after a loss to UCLA (a win gives it an automatic bid instead); No. 12 USC, which doesn't play again but beat UCLA 45-10, so a UCLA title would help its case; No. 13 Alabama, which doesn't play again.",
      "For comparison, ESPN's own model has Iowa at 100%.",
-     "Most likely first-round game: at Utah (Rice-Eccles Stadium, Salt Lake City, UT), 24%."
+     "Most likely first-round game: at BYU (LaVell Edwards Stadium, Provo, UT), 31%."
     ],
     "games": [],
-    "note": "Chances come from playing out the rest of the season 20,000 times. This week's games use the betting line ESPN shows (its matchup predictor where there's none, its live win probability once a game starts). The Big Ten title game comes from the conference tiebreaker and is played out with ESPN's FPI ratings; other conference champions come from FPI's title odds. The committee is modeled loosely: its latest ranking, moved for results since (a loss costs a team about 6 spots, 3 or 4 against a ranked team), blended half and half with ESPN's strength of record, which is refreshed daily; a title-game loss costs 1 or 2 spots; plus some random reshuffling. Treat it as an estimate, not a prediction of the committee. The field is 12: the ACC, Big Ten, Big 12 and SEC champions, the highest-ranked team from the other conferences, and the next seven in the ranking.",
+    "note": "Chances come from playing out the rest of the season 20,000 times. This week's games use the betting line ESPN shows (its matchup predictor where there's none, its live win probability once a game starts). The Big Ten title game comes from the conference tiebreaker and is played out with ESPN's FPI ratings; other conference champions come from FPI's title odds. The committee is modeled loosely: its latest ranking, moved for results since (a loss costs a team about 6 spots, 3 or 4 against a ranked team), blended half and half with ESPN's strength of record, which is refreshed daily; a title-game loss costs 1 or 2 spots; plus some random reshuffling (less when the ranking already counts every result). Treat it as an estimate, not a prediction of the committee. The field is 12: the ACC, Big Ten, Big 12 and SEC champions, the highest-ranked team from the other conferences, and the next seven in the ranking.",
     "ranked": {
      "at": "2026-12-02T03:12Z",
      "rank": 10
     },
     "bowl": {
-     "playoff": 1.0,
-     "first": 0.0,
+     "playoff": 0.992,
+     "first": 0.008,
      "other": 0.0,
      "firstBowl": "Citrus Bowl",
      "otherBowls": "ReliaQuest, Music City, Duke's Mayo or another Big Ten bowl",
@@ -13162,25 +13162,25 @@
       "chance": 1.0
      },
      {
-      "id": "2641",
-      "name": "Texas Tech",
-      "rank": 9,
-      "conf": "Big 12",
-      "chance": 1.0
-     },
-     {
       "id": "2294",
       "name": "Iowa",
       "rank": 10,
       "conf": "Big Ten",
-      "chance": 1.0
+      "chance": 0.992
+     },
+     {
+      "id": "2641",
+      "name": "Texas Tech",
+      "rank": 9,
+      "conf": "Big 12",
+      "chance": 0.978
      },
      {
       "id": "84",
       "name": "Indiana",
       "rank": 11,
       "conf": "Big Ten",
-      "chance": 0.832
+      "chance": 0.833
      },
      {
       "id": "26",
@@ -13188,17 +13188,24 @@
       "rank": 14,
       "conf": "Big Ten",
       "chance": 0.168
+     },
+     {
+      "id": "30",
+      "name": "USC",
+      "rank": 12,
+      "conf": "Big Ten",
+      "chance": 0.029
      }
     ],
     "fieldNote": "Plus one spot for the highest-ranked team from the American, Conference USA, MAC, Mountain West, Pac-12 and Sun Belt, champion or not. None of them is ranked yet.",
     "bracket": {
-     "home": 0.0102,
+     "home": 0.0186,
      "bye": 0.0,
      "homeNote": "Iowa hosts a first-round game only as a No. 5 to 8 seed. It would be the No. 10 seed today, so 2 of the teams ahead of it would have to finish behind it in the final ranking. Title-game losers usually drop only a spot or two, and teams that don't play rarely move.",
      "matchups": [
       {
-       "opp": "254",
-       "oppName": "Utah",
+       "opp": "252",
+       "oppName": "BYU",
        "home": false,
        "seeds": [
         9,
@@ -13206,15 +13213,15 @@
         11
        ],
        "seedText": "No. 9–11 seed",
-       "text": "At Utah",
-       "chance": 0.2398,
-       "site": "Rice-Eccles Stadium, Salt Lake City, UT",
-       "next": "Miami",
-       "nextShare": 0.316
+       "text": "At BYU",
+       "chance": 0.314,
+       "site": "LaVell Edwards Stadium, Provo, UT",
+       "next": "Utah",
+       "nextShare": 0.478
       },
       {
-       "opp": "251",
-       "oppName": "Texas",
+       "opp": "154",
+       "oppName": "Wake Forest",
        "home": false,
        "seeds": [
         9,
@@ -13222,27 +13229,11 @@
         11
        ],
        "seedText": "No. 9–11 seed",
-       "text": "At Texas",
-       "chance": 0.2087,
-       "site": "DKR-Texas Memorial Stadium, Austin, TX",
+       "text": "At Wake Forest",
+       "chance": 0.2555,
+       "site": "Allegacy Federal Credit Union Stadium, Winston-Salem, NC",
        "next": "Utah",
-       "nextShare": 0.52
-      },
-      {
-       "opp": "87",
-       "oppName": "Notre Dame",
-       "home": false,
-       "seeds": [
-        9,
-        10,
-        11
-       ],
-       "seedText": "No. 9–11 seed",
-       "text": "At Notre Dame",
-       "chance": 0.196,
-       "site": "Notre Dame Stadium, Notre Dame, IN",
-       "next": "Utah",
-       "nextShare": 0.693
+       "nextShare": 0.357
       },
       {
        "opp": "2390",
@@ -13255,14 +13246,29 @@
        ],
        "seedText": "No. 9–11 seed",
        "text": "At Miami",
-       "chance": 0.176,
+       "chance": 0.2157,
        "site": "Hard Rock Stadium, Miami Gardens, FL",
        "next": "Utah",
-       "nextShare": 0.718
+       "nextShare": 0.433
       },
       {
-       "opp": "61",
-       "oppName": "Georgia",
+       "opp": "2633",
+       "oppName": "Tennessee",
+       "home": false,
+       "seeds": [
+        10,
+        11
+       ],
+       "seedText": "No. 10–11 seed",
+       "text": "At Tennessee",
+       "chance": 0.0804,
+       "site": "Neyland Stadium, Knoxville, TN",
+       "next": "Notre Dame",
+       "nextShare": 0.408
+      },
+      {
+       "opp": "2641",
+       "oppName": "Texas Tech",
        "home": false,
        "seeds": [
         9,
@@ -13270,34 +13276,33 @@
         11
        ],
        "seedText": "No. 9–11 seed",
-       "text": "At Georgia",
-       "chance": 0.1559,
-       "site": "Sanford Stadium, Athens, GA",
-       "next": "Texas",
-       "nextShare": 0.432
+       "text": "At Texas Tech",
+       "chance": 0.0801,
+       "site": "Galaxy Stadium, Lubbock, TX",
+       "next": "Utah",
+       "nextShare": 0.503
       },
       {
-       "opp": "154",
-       "oppName": "Wake Forest",
+       "opp": "251",
+       "oppName": "Texas",
        "home": false,
        "seeds": [
-        9,
-        10
+        11
        ],
-       "seedText": "No. 9–10 seed",
-       "text": "At Wake Forest",
-       "chance": 0.0105,
-       "site": "Allegacy Federal Credit Union Stadium, Winston-Salem, NC",
-       "next": "Utah",
-       "nextShare": 0.543
+       "seedText": "No. 11 seed",
+       "text": "At Texas",
+       "chance": 0.019,
+       "site": "DKR-Texas Memorial Stadium, Austin, TX",
+       "next": "Notre Dame",
+       "nextShare": 0.547
       }
      ],
      "seeds": {
-      "7": 0.0002,
-      "8": 0.01,
-      "9": 0.2041,
-      "10": 0.449,
-      "11": 0.3362
+      "7": 0.0016,
+      "8": 0.0169,
+      "9": 0.2723,
+      "10": 0.433,
+      "11": 0.2684
      },
      "games": [
       {
@@ -13308,16 +13313,16 @@
         {
          "winner": "Utah",
          "share": 0.577,
-         "text": "At Texas",
-         "chance": 0.253,
-         "home": 0.017
+         "text": "At BYU",
+         "chance": 0.395,
+         "home": 0.03
         },
         {
          "winner": "Texas Tech",
          "share": 0.423,
-         "text": "At Utah",
-         "chance": 0.421,
-         "home": 0.001
+         "text": "At Miami",
+         "chance": 0.245,
+         "home": 0.004
         }
        ],
        "kickoff": "2026-12-05T01:00Z"
@@ -13330,16 +13335,16 @@
         {
          "winner": "Miami",
          "share": 0.595,
-         "text": "At Miami",
-         "chance": 0.296,
-         "home": 0.011
+         "text": "At BYU",
+         "chance": 0.325,
+         "home": 0.027
         },
         {
          "winner": "Wake Forest",
          "share": 0.405,
-         "text": "At Notre Dame",
-         "chance": 0.284,
-         "home": 0.009
+         "text": "At Miami",
+         "chance": 0.364,
+         "home": 0.007
         }
        ],
        "kickoff": "2026-12-05T17:00Z"
@@ -13352,16 +13357,16 @@
         {
          "winner": "Georgia",
          "share": 0.757,
-         "text": "At Utah",
-         "chance": 0.255,
-         "home": 0.01
+         "text": "At BYU",
+         "chance": 0.318,
+         "home": 0.019
         },
         {
          "winner": "Texas",
          "share": 0.243,
-         "text": "At Georgia",
-         "chance": 0.387,
-         "home": 0.011
+         "text": "At BYU",
+         "chance": 0.312,
+         "home": 0.017
         }
        ],
        "kickoff": "2026-12-05T21:00Z"
@@ -13374,16 +13379,16 @@
         {
          "winner": "Indiana",
          "share": 0.833,
-         "text": "At Utah",
-         "chance": 0.274,
-         "home": 0.01
+         "text": "At BYU",
+         "chance": 0.298,
+         "home": 0.019
         },
         {
          "winner": "UCLA",
          "share": 0.167,
-         "text": "At Notre Dame",
-         "chance": 0.29,
-         "home": 0.011
+         "text": "At BYU",
+         "chance": 0.409,
+         "home": 0.02
         }
        ],
        "kickoff": "2026-12-06T01:00Z"
@@ -13391,7 +13396,7 @@
      ],
      "note": "First round Dec. 18 and 19 on the higher seed's campus; quarterfinals Dec. 30 and Jan. 1 at the Fiesta, Cotton, Rose and Peach Bowls. Seeds follow the final ranking: 5 hosts 12, 6 hosts 11, 7 hosts 10 and 8 hosts 9, and the winners meet the top four seeds."
     },
-    "pct": 0.9996
+    "pct": 0.9923
    },
    "title": {
     "label": "Big Ten title",
@@ -13404,7 +13409,7 @@
    }
   },
   "week": 14,
-  "model": 4,
+  "model": 5,
   "history": [
    {
     "at": "2026-11-30T12:59:27Z",
@@ -13417,6 +13422,13 @@
     "label": "New committee ranking: Iowa No. 10",
     "method": true,
     "playoff": 0.9996,
+    "title": 0.0
+   },
+   {
+    "at": "2026-12-02T00:53:46Z",
+    "label": "Recalculated: fixed the first-round opponents; a fresh committee ranking is used as is",
+    "method": true,
+    "playoff": 0.9923,
     "title": 0.0
    }
   ],
