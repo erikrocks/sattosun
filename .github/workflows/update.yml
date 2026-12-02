@@ -6,6 +6,7 @@ on:
     - cron: "17 11 * * *"     # daily ~5am CT: full refresh (scores, rosters, stats, college)
     - cron: "40 16 * * 0"     # Sunday ~10:40am CT: rosters again for final injury tags
     - cron: "0 3 * * *"       # nightly ~9pm CT (10pm in summer): college only, for evening rankings, record and news
+    - cron: "30 18 * * 0"     # Sunday ~12:30pm CT: college only, so the playoff bracket shows soon after Selection Sunday's reveal
   workflow_dispatch:          # "Run workflow" button = full refresh
     inputs:
       test_alert:
@@ -39,7 +40,7 @@ jobs:
         run: |
           if [ "${{ inputs.test_alert }}" = "true" ]; then echo "mode=test" >> "$GITHUB_OUTPUT"; python scripts/update.py --test-alert; fi
           case "${{ github.event.schedule }}" in
-            "0 3 * * *")    echo "mode=college" >> "$GITHUB_OUTPUT"; python scripts/update.py --college ;;      # rankings, record, schedule, news
+            "0 3 * * *"|"30 18 * * 0") echo "mode=college" >> "$GITHUB_OUTPUT"; python scripts/update.py --college ;;      # rankings, record, schedule, news
             *)              echo "mode=full" >> "$GITHUB_OUTPUT"; python scripts/update.py ;;          # full refresh (also manual runs)
           esac
       - name: Commit if changed
