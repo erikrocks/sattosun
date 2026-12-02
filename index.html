@@ -278,6 +278,9 @@
   .bkfinal{margin:0 14px 12px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;text-align:center}
   .bkfinal .b{font:800 18px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--text)}
   .bkfinal .w{font-size:12px;color:var(--dim)}
+  details.how{border-top:1px solid var(--line);padding:8px 14px 9px;font-size:12px;line-height:1.45;color:var(--dim)}
+  details.how summary{cursor:pointer;font-weight:600;color:var(--muted)}
+  details.how p{margin:6px 0 0}
   .rmedia{display:block;font-size:13px;line-height:1.45;color:var(--muted);padding:3px 0;text-decoration:none}
   .rmedia b{color:var(--text);font-weight:600}
   a.rmedia:hover b{color:var(--accent)}
@@ -940,7 +943,8 @@ function collegeStatus(g){
 /* Who to root for: other games that move the school's title-game and playoff chances. Written by the updater. */
 const ROOT_TAG = {must:"Must win", big:"Big", helps:"Helps", split:"Depends", minor:"Minor", longshot:"Minor"};
 // The guide has a view per goal (playoff, conference title); older files had a single list.
-const rootViews = r => r ? (r.views || (r.games ? {title: r} : {})) : {};
+const rootViews = r => { const v = r ? (r.views || (r.games ? {title: r} : {})) : {};
+  return Object.fromEntries(Object.entries(v).filter(([k, x]) => !(k === "title" && x.pct === 0 && !(x.games || []).length))); };
 function rootLive(){
   const now = Date.now();
   return Object.values(rootViews((state.college || {}).rooting)).flatMap(v => v.games || []).filter(g => g.state !== "post" &&
@@ -979,6 +983,31 @@ function ptsChange(now, then){
   const d = Math.round((now - then) * 100);
   return d ? `<span class="${d > 0 ? "up" : "down"}">${d > 0 ? "▲" : "▼"}${Math.abs(d)}</span>` : "";
 }
+// The real playoff bracket, once it's set (replaces the projection): scores as games are played.
+function realBracketHTML(){
+  const b = state.college.cfp;
+  if(!b || !(b.semis || []).some(x => (x.quarters || []).length)) return "";
+  const me = String(state.college.team.id || "");
+  const when = g => g.state === "pre" ? new Date(g.kickoff).toLocaleDateString([], {month:"short", day:"numeric"}) +
+    " · " + new Date(g.kickoff).toLocaleTimeString([], {hour:"numeric", minute:"2-digit"}) : esc(g.detail || "");
+  const rows = g => g ? g.teams.map(t => `<div class="bkt${t.id && t.id === me ? " me" : ""}"><span class="sd">${t.seed || ""}</span>
+      <span class="nm">${t.winner ? "<b>" + esc(t.name) + "</b>" : esc(t.name)}</span><span class="pc">${t.score != null ? esc(t.score) : ""}</span></div>`).join("") : "";
+  const has = g => g && g.teams.some(t => t.id === me);
+  const quarter = q => { const g = q.game, f = q.first;
+    return `<div class="bkqf${has(g) || has(f) ? " me" : ""}"><span class="r">Quarterfinal · ${when(g)}</span><div class="b">${esc(g.bowl || "Quarterfinal")}</div><span class="w">${esc(g.site)}</span>
+      ${rows(g)}
+      ${f ? `<div class="bkfr${has(f) ? " me" : ""}"><span class="r">First round · ${when(f)}${f.site ? " · " + esc(f.site.split(",")[0]) : ""}</span>${rows(f)}</div>` : ""}</div>`; };
+  const fin = b.final;
+  return `<div class="section-h">Playoff bracket</div><div class="game">
+    <div class="bkgrid" style="padding-top:12px">${b.semis.map(sm => { const g = sm.game;
+      return `<div class="bkside"><div class="bkhead"><span class="r">Semifinal${g ? " · " + when(g) : ""}</span>
+        <div class="b">${esc(g ? g.bowl || "Semifinal" : (sm.sites || []).join(" or ") || "Semifinal")}</div>
+        ${g ? `<span class="w">${esc(g.site)}</span>${g.teams.some(t => t.id) ? rows(g) : ""}` : `<span class="w">Site set by the top seed's pick</span>`}</div>
+        ${(sm.quarters || []).map(quarter).join("")}</div>`; }).join("")}</div>
+    ${fin ? `<div class="bkfinal"><div class="b">National championship</div><span class="w">${esc(fin.site)} · ${when(fin)}</span>
+      ${fin.teams.some(t => t.id) ? `<div style="text-align:left;max-width:280px;margin:6px auto 0">${rows(fin)}</div>` : ""}</div>` : ""}
+    </div>`;
+}
 // Projected bracket (Saturday tab): the simulation's likeliest team per seed, with the bowl sites, and the school's path.
 function bracketHTML(){
   const pv = ((state.college.rooting || {}).views || {}).playoff, b = pv && pv.projected;
@@ -993,15 +1022,13 @@ function bracketHTML(){
       ${f ? `<div class="bkfr${seed[f.hi].me || seed[f.lo].me ? " me" : ""}"><span class="r">First round, Dec. 18–19${f.site ? " · " + esc(f.site.split(",")[0]) : ""}</span>${team(f.hi)}${team(f.lo)}</div>` : ""}</div>`; };
   const fmt = o => Object.entries(o || {}).filter(([, p]) => p >= .01).map(([k, p]) => `${esc(k)} <b>${pctText(p)}</b>`).join(" · ");
   const fr = ((pv.bracket || {}).matchups || []).filter(m => m.chance >= .05).slice(0, 3);
-  const path = [fr.length && `${esc(nick)}'s likeliest first-round games: ${fr.map(m => `${esc(m.text.toLowerCase().startsWith("at ") ? m.text.slice(3) : m.text)} <b>${pctText(m.chance)}</b>`).join(" · ")}${fr.every(m => !m.home) ? " (all on the road)" : ""}.`,
-                fmt(b.myQF) && `Quarterfinal if ${esc(nick)} wins in the first round: ${fmt(b.myQF)}.`,
-                fmt(b.mySemi) && `Semifinal: ${fmt(b.mySemi)}.`].filter(Boolean).join(" ");
+  const path = fmt(b.myQF) ? `If ${esc(nick)} advances: ${fmt(b.myQF)}` : "";
   return `<div class="section-h">Projected bracket</div><div class="game">
     ${path ? `<div class="bk"><p class="path">${path}</p></div>` : ""}
     <div class="bkgrid">${b.semis.map(sm => `<div class="bkside"><div class="bkhead"><span class="r">Semifinal · ${esc(sm.date)}</span>
       <div class="b">${esc(sm.bowl)}</div><span class="w">${esc(sm.site)}</span></div>${sm.quarters.map(quarter).join("")}</div>`).join("")}</div>
     <div class="bkfinal"><div class="b">${esc(b.final.bowl)}</div><span class="w">${esc(b.final.site)} · ${esc(b.final.date)}</span></div>
-    <div class="rnote">${esc(b.note)}</div></div>`;
+    <details class="how"><summary>How this works</summary><p>${esc(b.note)}</p></details></div>`;
 }
 function rootingHTML(){
   const rooting = state.college.rooting, views = rootViews(rooting), keys = Object.keys(views);
@@ -1053,7 +1080,7 @@ function rootingHTML(){
   const fld = key === "playoff" ? (r.field || []) : [], safe = fld.filter(f => f.chance >= .95), mix = fld.filter(f => f.chance < .95);
   const myId = String(state.college.team.id || "");
   const field = fld.length ? `<div class="rfield"><div class="h">Projected field</div>
-      ${safe.length ? `<p class="safe">All but in (${safe.length}): ${safe.map(f => `<b>${f.rank ? "#" + esc(f.rank) + " " : ""}${esc(f.name)}</b>`).join(", ")}</p>` : ""}
+      ${safe.length ? `<p class="safe"><b>${safe.length} teams</b> all but in${safe.some(f => f.id === myId) ? `, ${esc(school().name)} among them` : ""}. On the bubble:</p>` : ""}
       ${mix.map(f => `<div class="rf${f.id === myId ? " me" : ""}"><span class="nm">${f.rank ? `<span class="rk">#${esc(f.rank)}</span>` : ""}${esc(f.name)}</span>
         <span class="bar"><i style="width:${Math.round(f.chance * 100)}%"></i></span><span class="pc">${pctText(f.chance)}</span></div>`).join("")}
       ${r.fieldNote ? `<p class="fnote">${esc(r.fieldNote)}</p>` : ""}</div>` : "";
@@ -1062,25 +1089,22 @@ function rootingHTML(){
   const postGame = (state.college.games || []).some(g => g.post);
   const bar = (label, p, me) => `<div class="rf${me ? " me" : ""}"><span class="nm">${esc(label)}</span>
       <span class="bar"><i style="width:${Math.round(p * 100)}%"></i></span><span class="pc">${pctText(p)}</span></div>`;
-  const bowlBlock = bw && !postGame ? `<div class="rfield"><div class="h">Bowl outlook</div>
+  const bowlBlock = bw && !postGame && bw.playoff < .95 ? `<div class="rfield"><div class="h">Bowl outlook</div>
       ${bar("Playoff", bw.playoff, true)}${bar(bw.firstBowl, bw.first)}${bar("Another bowl", bw.other)}
-      <p class="fnote">The ${esc(bw.firstBowl)} gets the first pick of ${esc(bw.conf || "conference")} teams that miss the playoff; "another bowl" is the ${esc(bw.otherBowls)}. Bowls pick with more than the ranking in mind (fans, travel, matchups), so this is a guide.</p>
+
       ${media && (media.items || []).length ? `<div class="sub">What others project</div>${media.items.map(m =>
         `<a class="rmedia" href="${esc(m.url)}" target="_blank" rel="noopener"><b>${esc(m.source)}:</b> ${esc(m.pick)}</a>`).join("")}
         ${media.note ? `<p class="fnote">${esc(media.note)}</p>` : ""}` : ""}</div>` : "";
   // First-round outlook (playoff view): seed, opponent and site, and how each title game this week moves it.
   const bk = key === "playoff" && !postGame ? r.bracket : null;
   const bracketBlock = bk && (bk.matchups || []).length ? `<div class="rfield"><div class="h">First-round outlook</div>
-      ${bk.home != null ? bar("Home game (No. 5–8 seed)", bk.home, true) + (bk.bye >= .005 ? bar("First-round bye (top 4)", bk.bye, true) : "") + bar("Road game", Math.max(0, 1 - bk.home - (bk.bye || 0)), false) : ""}
-      ${bk.homeNote ? `<p class="fnote">${esc(bk.homeNote)}</p>` : ""}
-      <div class="sub">Seed</div>
-      ${Object.entries(bk.seeds || {}).filter(([, p]) => p >= .01).map(([sd, p]) => bar("No. " + sd + " seed", p, false)).join("")}
-      <div class="sub">Most likely games</div>
-      ${bk.matchups.map(m => `<div class="rf wrap"><span class="nm">${esc(m.text)}<span class="site">${[m.site, m.seedText ? "as the " + m.seedText : "", m.next ? "winner likely meets " + m.next : ""].filter(Boolean).map(esc).join(" · ")}</span></span>
+      ${bk.home != null ? bar("Home game", bk.home, true) + (bk.bye >= .005 ? bar("First-round bye (top 4)", bk.bye, true) : "") + bar("Road game", Math.max(0, 1 - bk.home - (bk.bye || 0)), false) : ""}
+      <div class="sub">Likeliest opponents</div>
+      ${bk.matchups.map(m => `<div class="rf wrap"><span class="nm">${esc(m.text)}<span class="site">${esc(m.site ? m.site.split(",").slice(1).join(",").trim() : "")}</span></span>
         <span class="bar"><i style="width:${Math.round(m.chance * 100)}%"></i></span><span class="pc">${pctText(m.chance)}</span></div>`).join("")}
-      ${(bk.games || []).length ? `<div class="sub">This weekend's title games</div>${bk.games.map(g =>
-        `<div class="rif">${g.if.map(o => `If <b>${esc(o.winner)}</b> wins: likeliest is ${esc(o.text.charAt(0).toLowerCase() + o.text.slice(1))} (${pctText(o.chance)})${o.home != null ? ` · home game ${pctText(o.home)}` : ""}`).join("<br>")}</div>`).join("")}` : ""}
-      <p class="fnote">${esc(bk.note || "")} Percentages are out of all simulated seasons; the title-game lines show the likeliest opponent for each result. A game against the same team at the same stadium counts once, whatever the seeds.</p></div>` : "";
+      ${(bk.games || []).length ? `<div class="sub">If this team wins its title game</div>${bk.games.map(g =>
+        `<div class="rif">${g.if.map(o => `<b>${esc(o.winner)}</b> → ${esc(o.text.charAt(0).toLowerCase() + o.text.slice(1))} ${pctText(o.chance)}`).join(" · ")}</div>`).join("")}` : ""}
+      </div>` : "";
   const moves = hist.map((h, i) => [h, hist[i - 1]]).slice(1).filter(([h]) => h[key] != null).reverse().slice(0, 8);
   const history = moves.length ? `<div class="rhist"><div class="h">How it's moved</div>${moves.map(([h, prev]) =>
       `<div class="rh"><span class="t">${tm(h)}</span><span class="l">${h.method ? "<i>" + esc(h.label) + "</i>" : esc(h.label)}</span>
@@ -1090,7 +1114,7 @@ function rootingHTML(){
     <div class="p" role="button" tabindex="0" aria-expanded="${open}" data-cg="rootclosed"><span class="pmain">
       ${(open ? r.summary : r.summary.slice(0, 1)).map(l => `<span class="rsum">${esc(l)}</span>`).join("")}
       ${open ? "" : `<span class="psub">${plural((r.games || []).length, "games")}${left && left < r.games.length ? `, ${left} still to play` : ""} · tap to open</span>`}</span>${CHEV}</div>
-    ${open ? [...(r.games || [])].sort((x, y) => (x.state === "post") - (y.state === "post")).map(row).join("") + field + bracketBlock + bowlBlock + history + (r.note ? `<div class="rnote">${esc(r.note)} Worked out ${esc(fmtTime(when))}.</div>` : "") : ""}</div>`;
+    ${open ? [...(r.games || [])].sort((x, y) => (x.state === "post") - (y.state === "post")).map(row).join("") + field + bracketBlock + bowlBlock + history + (r.note ? `<details class="how"><summary>How this works · updated ${esc(fmtTime(when))}</summary><p>${esc(r.note)}</p>${bk ? `<p>${esc(bk.homeNote || "")} ${esc(bk.note || "")}</p>` : ""}</details>` : "") : ""}</div>`;
 }
 // "Brown 173 pass yds · Phillips Jr. 76 rush yds · Vonnahme 61 rec yds": the leader of each, by last name.
 function statPreview(tops){
@@ -1155,7 +1179,8 @@ function renderSaturday(){
   if(!games.length) html += `<div class="empty">The ${esc(c.season || "")} schedule isn't out yet. Games, stats and leaders appear here once it is.</div>`;
   const sec = (h, g) => g ? `<div class="section-h">${h}</div>${collegeCard(g)}` : "";
   const lastFresh = last && Date.now() - new Date(last.kickoff) < 40*3600e3;
-  const root = games.length ? rootingHTML() + bracketHTML() : "";      // sits between the two game cards
+  const real = realBracketHTML();                          // the real bracket replaces the projection once it's set
+  const root = games.length ? rootingHTML() + (real || bracketHTML()) : real;      // sits between the two game cards
   if(live) html += sec("Live now", live) + root + sec("Last game", last);
   else if(lastFresh) html += root + sec("Last game", last) + sec("Next up", next);   // who to root for leads once our game is done
   else html += sec("Next up", next) + root + sec("Last game", last);
