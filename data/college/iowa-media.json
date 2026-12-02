@@ -1,13 +1,42 @@
 {
  "_help": "Hand-kept: where outlets project Iowa. Update asOf, note and items when new projections come out; the updater copies this into iowa.json.",
- "asOf": "2026-11-29",
- "note": "Playoff calls are from Nov. 29, after Saturday's games. The bowl picks were published before them.",
+ "asOf": "2026-12-01",
+ "note": "Tuesday's committee ranking (Dec. 1) has Iowa No. 10. Other playoff calls are from Nov. 29; the bowl picks were published before Nov. 28.",
  "items": [
-  {"source": "The Athletic", "pick": "In the playoff as the No. 9 seed (83% in its model); Alabama second team out", "url": "https://247sports.com/college/alabama/article/updated-playoff-odds-bowl-projections-for-alabama-after-iron-bowl-loss-293567939/"},
-  {"source": "ESPN", "pick": "90% to make the playoff in its model; Alabama projected last team out", "url": "https://247sports.com/college/alabama/article/updated-playoff-odds-bowl-projections-for-alabama-after-iron-bowl-loss-293567939/"},
-  {"source": "Betting markets", "pick": "Iowa -270 to make the playoff, Alabama +196", "url": "https://247sports.com/college/alabama/article/updated-playoff-odds-bowl-projections-for-alabama-after-iron-bowl-loss-293567939/"},
-  {"source": "CBS Sports", "pick": "Still has Alabama in as the No. 11 seed; earlier had Iowa in the Citrus Bowl vs Oklahoma", "url": "https://www.cbssports.com/college-football/news/college-football-bowl-projections-cfp-bracket-predictions-week-13-2026/"},
-  {"source": "USA Today", "pick": "Citrus Bowl vs Ole Miss (before Saturday)", "url": "https://www.si.com/college/iowa/football/iowa-football-bowl-projections-cfp-citrus-bowl"},
-  {"source": "ESPN (earlier)", "pick": "Music City Bowl vs Kentucky (before Saturday)", "url": "https://www.si.com/college/iowa/football/iowa-football-bowl-projections-cfp-citrus-bowl"}
+  {
+   "source": "CFP committee",
+   "pick": "No. 10 in the Dec. 1 ranking, up from 13; needs to stay 11th or better Sunday",
+   "url": "https://cbs2iowa.com/sports/i-on-the-hawks/iowa-rises-to-10-in-second-to-last-college-football-playoff-rankings-of-2026"
+  },
+  {
+   "source": "The Athletic",
+   "pick": "In the playoff as the No. 9 seed (83% in its model); Alabama second team out",
+   "url": "https://247sports.com/college/alabama/article/updated-playoff-odds-bowl-projections-for-alabama-after-iron-bowl-loss-293567939/"
+  },
+  {
+   "source": "ESPN",
+   "pick": "90% to make the playoff in its model; Alabama projected last team out",
+   "url": "https://247sports.com/college/alabama/article/updated-playoff-odds-bowl-projections-for-alabama-after-iron-bowl-loss-293567939/"
+  },
+  {
+   "source": "Betting markets",
+   "pick": "Iowa -270 to make the playoff, Alabama +196",
+   "url": "https://247sports.com/college/alabama/article/updated-playoff-odds-bowl-projections-for-alabama-after-iron-bowl-loss-293567939/"
+  },
+  {
+   "source": "CBS Sports",
+   "pick": "Still has Alabama in as the No. 11 seed; earlier had Iowa in the Citrus Bowl vs Oklahoma",
+   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-projections-cfp-bracket-predictions-week-13-2026/"
+  },
+  {
+   "source": "USA Today",
+   "pick": "Citrus Bowl vs Ole Miss (before Saturday)",
+   "url": "https://www.si.com/college/iowa/football/iowa-football-bowl-projections-cfp-citrus-bowl"
+  },
+  {
+   "source": "ESPN (earlier)",
+   "pick": "Music City Bowl vs Kentucky (before Saturday)",
+   "url": "https://www.si.com/college/iowa/football/iowa-football-bowl-projections-cfp-citrus-bowl"
+  }
  ]
 }

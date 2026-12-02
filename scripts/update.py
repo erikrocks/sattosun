@@ -1366,6 +1366,7 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
     bowl = {"playoff": 0, "first": 0, "other": 0}                  # where the school lands: field, first conference pick, rest
     open_titles = [g for g in titles.values() if not g["winner"]]
     tally = {g["id"]: {g["away"]["id"]: [0, 0], g["home"]["id"]: [0, 0]} for g in open_regular + open_titles}
+    bracket = {"match": {}, "next": {}, "byGame": {}}                # the school's seed and first-round opponent
     for _ in range(SIMS):
         win = {g["id"]: g["home"]["id"] if rnd.random() < odds[g["id"]][0] else g["away"]["id"] for g in regular}
         score = {t: b + rnd.gauss(0, RESHUFFLE) for t, b in base.items()}
@@ -1429,6 +1430,18 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
             field.add(t)
         hit = me in field
         made += hit
+        if hit:                                                    # straight seeding by the final ranking; a bid from outside it is last
+            seeded = [t for t in order if t in field] + [None] * (PLAYOFF_FIELD - len(field))
+            seed = seeded.index(me) + 1
+            opp = seeded[PLAYOFF_FIELD - seed] if seed > 4 else None   # 5 v 12, 6 v 11, 7 v 10, 8 v 9; 1 to 4 have byes
+            nxt_ = seeded[8 - min(seed, 17 - seed)] if seed > 4 else None   # the quarterfinal: 8/9 meet the 1 seed, 5/12 the 4
+            key_ = (seed, opp)
+            bracket["match"][key_] = bracket["match"].get(key_, 0) + 1
+            bracket["next"].setdefault(key_, {})
+            bracket["next"][key_][nxt_] = bracket["next"][key_].get(nxt_, 0) + 1
+            for gid, w in title_win.items():
+                cell = bracket["byGame"].setdefault(gid, {}).setdefault(w, {})
+                cell[key_] = cell.get(key_, 0) + 1
         if hit:
             bowl["playoff"] += 1
         elif conf and me in score:                                 # first pick of the conference's teams left out?
@@ -1446,6 +1459,7 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
     cond = {gid: {t: (h / n if n >= enough else None) for t, (h, n) in sides.items()} for gid, sides in tally.items()}
     playoff_chances.field = {t: n / SIMS for t, n in seats.items()}   # read by playoff_view; the return stays as it was
     playoff_chances.bowl = {k: n / SIMS for k, n in bowl.items()}
+    playoff_chances.bracket = bracket
     return made / SIMS, cond, (in_title / SIMS if model else None)
 
 
@@ -1479,12 +1493,24 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
     for r, t, _ in ranked:
         if conf_of.get(t) and conf_of[t] not in champ:
             champ[conf_of[t]] = t
+    finals = {}                                                    # title games set for this week: the bid is one of these two
+    for g in list(sched.values()) + list((sim or {}).get("games") or []):
+        a, h = g["away"]["id"], g["home"]["id"]
+        if g["titleGame"] and not g["winner"] and conf_of.get(a) and conf_of.get(a) == conf_of.get(h) \
+                and parse_time(g["kickoff"]) - now < timedelta(days=8):
+            finals[conf_of[a]] = g
+            champ[conf_of[a]] = min((a, h), key=lambda t: rank_of.get(t, 99))   # projected: the higher-ranked finalist
     best_rest = next((t for r, t, _ in ranked if t not in conf_of and t != NOTRE_DAME), None)
     autos = set(champ.values()) | ({best_rest} if best_rest else set())
     spots = PLAYOFF_FIELD - len(P4_GROUPS) - 1
     others = [t for r, t, _ in ranked if t not in autos]
     if NOTRE_DAME in others and rank_of[NOTRE_DAME] <= PLAYOFF_FIELD and others.index(NOTRE_DAME) >= spots:
         spots -= 1                                                 # Notre Dame's own top-12 guarantee takes a spot
+    def nxt(t):
+        games = sorted((g for g in sched.values() if t in (g["away"]["id"], g["home"]["id"]) and not g["winner"]
+                        and parse_time(g["kickoff"]) - now < timedelta(days=8)), key=lambda g: g["kickoff"])
+        return games[0] if games else None
+
     lines, rows = [f"Win the {conf_name} title and {nickname} is in: the ACC, Big Ten, Big 12 and SEC champions get automatic bids."], {}
     ahead = []
     if not my_rank:
@@ -1496,7 +1522,36 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
         pos = len(ahead) + 1
         if pos <= spots:
             lines.append(f"Otherwise it needs one of {spots} at-large spots. At No. {my_rank} in the committee's ranking it is "
-                         f"{ordinal(pos)} in line, so it would be in today.")
+                         f"{ordinal(pos)} in line, so it would be in today"
+                         + (", as the last team in." if pos == spots else "."))
+            # Title games where both teams are on the same side of us can't add a team ahead: say so, then say what could.
+            split = [g for g in finals.values() if me not in (g["away"]["id"], g["home"]["id"])
+                     and len({rank_of.get(g["away"]["id"], 99) < my_rank, rank_of.get(g["home"]["id"], 99) < my_rank}) > 1]
+            if finals and not split and not any(me in (g["away"]["id"], g["home"]["id"]) for g in finals.values()):
+                lines.append(f"No title game this week can put another team ahead of {nickname}: in each one, either both teams "
+                             f"are already ranked ahead of it or both are behind it. Each winner takes an automatic bid and each "
+                             f"loser stays in the at-large line, so the line ahead of {nickname} doesn't get longer.")
+            spare = spots - pos + 1
+            behind = [t for r, t, _ in ranked if r > my_rank and (conf_of.get(t) or t == NOTRE_DAME)][:3]
+            if behind:
+                def threat(t):
+                    try:
+                        add_schedule(t)
+                    except Exception:
+                        pass
+                    g = next((f for f in finals.values() if t in (f["away"]["id"], f["home"]["id"])), None)
+                    if g:
+                        foe = next(s for s in (g["away"], g["home"]) if s["id"] != t)["name"]
+                        return f"No. {rank_of[t]} {label[t]} after a loss to {foe} (a win gives it an automatic bid instead)"
+                    g = nxt(t)
+                    if g:
+                        foe = next(s for s in (g["away"], g["home"]) if s["id"] != t)["name"]
+                        return f"No. {rank_of[t]} {label[t]} with a win over {foe}"
+                    return f"No. {rank_of[t]} {label[t]}, which doesn't play again"
+                names = [threat(t) for t in behind]
+                lines.append(f"{nickname} drops out only if the committee moves "
+                             + (f"a team from behind it to ahead of it" if spare == 1 else f"{spare} teams from behind it to ahead of it")
+                             + " in the next ranking. The candidates: " + "; ".join(names) + ".")
         else:
             need = pos - spots
             lines.append(f"Otherwise it needs one of {spots} at-large spots. At No. {my_rank} in the committee's ranking it is "
@@ -1512,11 +1567,6 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
             add_schedule(t)
         except Exception as e:
             print(f"warning: schedule for team {t} failed: {e}", file=sys.stderr)
-
-    def nxt(t):
-        games = sorted((g for g in sched.values() if t in (g["away"]["id"], g["home"]["id"]) and not g["winner"]
-                        and parse_time(g["kickoff"]) - now < timedelta(days=8)), key=lambda g: g["kickoff"])
-        return games[0] if games else None
 
     def row(g, pick, level, why, weight):
         r = rows.get(g["id"])
@@ -1622,7 +1672,8 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
             "drops behind.")
     note += (" The field is 12: the ACC, Big Ten, Big 12 and SEC champions, the highest-ranked team from the other conferences, "
              "and the next seven in the ranking.")
-    view = {"label": "Playoff", "summary": lines, "games": finish_rows(rows, 10), "note": note}
+    view = {"label": "Playoff", "summary": lines, "games": finish_rows(rows, 10), "note": note,
+            "ranked": {"at": stamp, "rank": my_rank}}
     espn = (sim or {}).get("fpi", {}).get(me, {}).get("playoff")
     if sim and chance is not None and espn is not None and my_rank and me not in autos:
         lines.append(f"For comparison, ESPN's own model has {nickname} at {pct(espn)}.")
@@ -1646,9 +1697,82 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
             safe = sum(1 for f in view["field"] if f["chance"] >= 0.95)
             lines.append(f"{safe} teams are all but in. {nickname} ({pct(chance)}) is competing with "
                          f"{', '.join(names[:-1]) + ' and ' + names[-1] if len(names) > 1 else names[0]} for what's left.")
+    br = getattr(playoff_chances, "bracket", None) if sim and chance else None
+    if br and br["match"]:
+        view["bracket"] = bracket_view(me, nickname, br, label, rank_of, sched, sim)
+        top = view["bracket"]["matchups"][0]
+        lines.append(f"Most likely first-round game: {top['text']} ({pct(top['chance'])}).")
     if chance is not None:
         view["pct"] = round(chance, 4)
     return view
+
+
+VENUES = {}
+
+
+def venue(t):
+    """'Neyland Stadium, Knoxville, Tenn.'-style home field for a team, or None."""
+    if t not in VENUES:
+        try:
+            ref = get_json(f"https://sports.core.api.espn.com/v2/sports/football/leagues/college-football/teams/{t}")["venue"]["$ref"]
+            v = get_json(ref.replace("http://", "https://"))
+            a = v.get("address") or {}
+            VENUES[t] = ", ".join(x for x in (v.get("fullName"), a.get("city"), a.get("state")) if x)
+        except Exception:
+            VENUES[t] = None
+    return VENUES[t]
+
+
+def bracket_view(me, nickname, br, label, rank_of, sched, sim):
+    """The school's likely seed and first-round game from the simulation: overall, and for each title game's result."""
+    def name(t):
+        return label.get(t) or "the top team from outside the ranking"
+
+    def text(key):
+        seed, opp = key
+        if seed <= 4:
+            return f"No. {seed} seed with a first-round bye"
+        o = 17 - seed
+        if seed < o:
+            return f"No. {seed} seed, hosting No. {o} seed {name(opp)}"
+        return f"No. {seed} seed at No. {o} seed {name(opp)}"
+
+    total = sum(br["match"].values())
+    out = []
+    for key, n in sorted(br["match"].items(), key=lambda x: -x[1])[:6]:
+        if n / SIMS < 0.01:
+            break
+        seed, opp = key
+        host = me if seed <= 8 else opp
+        nx = max(br["next"][key].items(), key=lambda x: x[1])
+        out.append({"seed": seed, "opp": opp, "oppName": name(opp) if seed > 4 else None, "home": seed <= 8,
+                    "text": text(key), "chance": round(n / SIMS, 4),
+                    "site": (venue(host) if host and seed > 4 else None),
+                    "next": name(nx[0]) if nx[0] else None, "nextShare": round(nx[1] / n, 3)})
+    seeds = {}
+    for (seed, _), n in br["match"].items():
+        seeds[seed] = seeds.get(seed, 0) + n
+    games = []
+    by_id = {g["id"]: g for g in list(sched.values()) + list(sim.get("games") or [])}
+    for gid, sides in br["byGame"].items():
+        g = by_id.get(gid)
+        if not g:
+            continue
+        rows = []
+        for w, cell in sides.items():
+            n = sum(cell.values())
+            key, k = max(cell.items(), key=lambda x: x[1])
+            rows.append({"winner": name(w) if w in label else next(s["name"] for s in (g["away"], g["home"]) if s["id"] == w),
+                         "share": round(n / total, 3), "text": text(key), "chance": round(k / n, 3)})
+        rows.sort(key=lambda r: -r["share"])
+        title = (g.get("title") or "") or f"{g['away']['name']} at {g['home']['name']}"
+        games.append({"id": gid, "name": f"{g['away']['name']} vs {g['home']['name']}", "title": title, "if": rows,
+                      "kickoff": g["kickoff"]})
+    games.sort(key=lambda x: x["kickoff"])
+    return {"matchups": out, "seeds": {str(k): round(v / SIMS, 4) for k, v in sorted(seeds.items())}, "games": games,
+            "note": "First round Dec. 18 and 19 on the higher seed's campus; quarterfinals Dec. 30 and Jan. 1 at the "
+                    "Fiesta, Cotton, Rose and Peach Bowls. Seeds follow the final ranking: 5 hosts 12, 6 hosts 11, 7 hosts 10 "
+                    "and 8 hosts 9, and the winners meet the top four seeds."}
 
 
 def name_of(g, t):
@@ -1740,6 +1864,11 @@ def rooting_guide(school, team_id, nickname, prev=None):
         tracked = {g["id"]: g for g in week + list(sched.values()) if g["id"] in set((sim or {}).get("seen", [])) | {x["id"] for x in conf_open}}
         listed = {g["id"] for v in (prev.get("views") or {}).values() for g in v.get("games", [])}
         newly = [tracked[gid] for gid in prev.get("open", []) if gid in tracked and tracked[gid]["winner"]]
+        was = ((prev.get("views") or {}).get("playoff") or {}).get("ranked") or {}
+        now_r = (views.get("playoff") or {}).get("ranked") or {}
+        if hist and now_r.get("at") and was.get("at") != now_r["at"]:   # Tuesday's ranking moves the chances by itself
+            hist.append({"at": out["updated"], "label": f"New committee ranking: {nickname} " +
+                         (f"No. {now_r['rank']}" if now_r.get("rank") else "unranked"), "method": True, **cur})
         if not hist:
             hist.append({"at": out["updated"], "label": "Starting point", **cur})
         elif newly:

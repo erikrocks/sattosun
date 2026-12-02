@@ -250,6 +250,10 @@
   .rf .pc{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;color:var(--text)}
   .rfield .fnote{font-size:12px;line-height:1.45;color:var(--dim);margin:6px 0 0}
   .rfield .sub{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin:12px 0 4px}
+  .rf.wrap .nm{white-space:normal;overflow:visible;line-height:1.35}
+  .rf .site{display:block;font-size:12px;color:var(--dim);font-weight:400}
+  .rif{font-size:13px;line-height:1.5;color:var(--muted);padding:3px 0}
+  .rif b{color:var(--text);font-weight:600}
   .rmedia{display:block;font-size:13px;line-height:1.45;color:var(--muted);padding:3px 0;text-decoration:none}
   .rmedia b{color:var(--text);font-weight:600}
   a.rmedia:hover b{color:var(--accent)}
@@ -1015,6 +1019,16 @@ function rootingHTML(){
       ${media && (media.items || []).length ? `<div class="sub">What others project</div>${media.items.map(m =>
         `<a class="rmedia" href="${esc(m.url)}" target="_blank" rel="noopener"><b>${esc(m.source)}:</b> ${esc(m.pick)}</a>`).join("")}
         ${media.note ? `<p class="fnote">${esc(media.note)}</p>` : ""}` : ""}</div>` : "";
+  // First-round outlook (playoff view): seed, opponent and site, and how each title game this week moves it.
+  const bk = key === "playoff" && !postGame ? r.bracket : null;
+  const bracketBlock = bk && (bk.matchups || []).length ? `<div class="rfield"><div class="h">First-round outlook</div>
+      ${Object.entries(bk.seeds || {}).filter(([, p]) => p >= .01).map(([sd, p]) => bar("No. " + sd + " seed", p, false)).join("")}
+      <div class="sub">Most likely games</div>
+      ${bk.matchups.map(m => `<div class="rf wrap"><span class="nm">${esc(m.text)}${m.site ? `<span class="site">${esc(m.site)}${m.next ? ` · winner likely meets ${esc(m.next)}` : ""}</span>` : ""}</span>
+        <span class="bar"><i style="width:${Math.round(m.chance * 100)}%"></i></span><span class="pc">${pctText(m.chance)}</span></div>`).join("")}
+      ${(bk.games || []).length ? `<div class="sub">This weekend's title games</div>${bk.games.map(g =>
+        `<div class="rif">${g.if.map(o => `If <b>${esc(o.winner)}</b> wins: ${esc(o.text)} (${pctText(o.chance)})`).join("<br>")}</div>`).join("")}` : ""}
+      <p class="fnote">${esc(bk.note || "")} Percentages are out of all simulated seasons; the title-game lines show the single likeliest game for each result.</p></div>` : "";
   const moves = hist.map((h, i) => [h, hist[i - 1]]).slice(1).filter(([h]) => h[key] != null).reverse().slice(0, 8);
   const history = moves.length ? `<div class="rhist"><div class="h">How it's moved</div>${moves.map(([h, prev]) =>
       `<div class="rh"><span class="t">${tm(h)}</span><span class="l">${h.method ? "<i>" + esc(h.label) + "</i>" : esc(h.label)}</span>
@@ -1024,7 +1038,7 @@ function rootingHTML(){
     <div class="p" role="button" tabindex="0" aria-expanded="${open}" data-cg="rootclosed"><span class="pmain">
       ${(open ? r.summary : r.summary.slice(0, 1)).map(l => `<span class="rsum">${esc(l)}</span>`).join("")}
       ${open ? "" : `<span class="psub">${plural((r.games || []).length, "games")}${left && left < r.games.length ? `, ${left} still to play` : ""} · tap to open</span>`}</span>${CHEV}</div>
-    ${open ? [...(r.games || [])].sort((x, y) => (x.state === "post") - (y.state === "post")).map(row).join("") + field + bowlBlock + history + (r.note ? `<div class="rnote">${esc(r.note)} Worked out ${esc(fmtTime(when))}.</div>` : "") : ""}</div>`;
+    ${open ? [...(r.games || [])].sort((x, y) => (x.state === "post") - (y.state === "post")).map(row).join("") + field + bracketBlock + bowlBlock + history + (r.note ? `<div class="rnote">${esc(r.note)} Worked out ${esc(fmtTime(when))}.</div>` : "") : ""}</div>`;
 }
 // "Brown 173 pass yds · Phillips Jr. 76 rush yds · Vonnahme 61 rec yds": the leader of each, by last name.
 function statPreview(tops){
