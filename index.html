@@ -542,7 +542,8 @@ function defaultTab(){
   if(!state.college) return "sunday";
   const today = new Date().toDateString();
   const gameToday = (state.college.games || []).some(g => new Date(g.kickoff).toDateString() === today);
-  return collegeLive() || gameToday || (new Date().getDay() === 6 && !liveWindow()) ? "saturday" : "sunday";
+  // Saturday (college) by default; Sunday (NFL) only on Sundays, unless Iowa plays or is live that day.
+  return collegeLive() || gameToday || new Date().getDay() !== 0 ? "saturday" : "sunday";
 }
 async function loadSchool(){
   state.schoolKey = pickSchool();
