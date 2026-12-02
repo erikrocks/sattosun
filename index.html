@@ -254,6 +254,30 @@
   .rf .site{display:block;font-size:12px;color:var(--dim);font-weight:400}
   .rif{font-size:13px;line-height:1.5;color:var(--muted);padding:3px 0}
   .rif b{color:var(--text);font-weight:600}
+  .bk{padding:12px 14px 6px}
+  .bk .path{font-size:13px;line-height:1.5;color:var(--muted);margin:0 0 4px}
+  .bk .path b{color:var(--accent);font-weight:700}
+  .bkgrid{display:grid;grid-template-columns:1fr;gap:12px;padding:0 14px 12px}
+  @media (min-width:720px){.bkgrid{grid-template-columns:1fr 1fr}}
+  .bkside{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .bkhead{background:#1d1d1d;padding:8px 10px}
+  .bkhead .r,.bkqf .r{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+  .bkhead .b{font:800 18px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;color:var(--text)}
+  .bkhead .w,.bkqf .w{font-size:12px;color:var(--dim)}
+  .bkqf{padding:8px 10px;border-top:1px solid var(--line)}
+  .bkqf .b{font:800 16px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;color:var(--text)}
+  .bkqf.me .b{color:var(--accent)}
+  .bkt{display:flex;align-items:baseline;gap:6px;font-size:14px;padding:3px 0;color:var(--text)}
+  .bkt .sd{flex:none;width:22px;font-size:11px;font-weight:700;color:var(--dim);text-align:right}
+  .bkt .nm{flex:1;min-width:0}
+  .bkt .pc{flex:none;font-size:11px;color:var(--dim);font-variant-numeric:tabular-nums}
+  .bkt.me .nm{color:var(--accent);font-weight:700}
+  .bkfr{margin:4px 0 0 28px;padding:4px 0 2px 8px;border-left:2px solid var(--line)}
+  .bkfr.me{border-left-color:var(--accent)}
+  .bkfr .r{display:block;margin-bottom:2px}
+  .bkfinal{margin:0 14px 12px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;text-align:center}
+  .bkfinal .b{font:800 18px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--text)}
+  .bkfinal .w{font-size:12px;color:var(--dim)}
   .rmedia{display:block;font-size:13px;line-height:1.45;color:var(--muted);padding:3px 0;text-decoration:none}
   .rmedia b{color:var(--text);font-weight:600}
   a.rmedia:hover b{color:var(--accent)}
@@ -955,6 +979,30 @@ function ptsChange(now, then){
   const d = Math.round((now - then) * 100);
   return d ? `<span class="${d > 0 ? "up" : "down"}">${d > 0 ? "▲" : "▼"}${Math.abs(d)}</span>` : "";
 }
+// Projected bracket (Saturday tab): the simulation's likeliest team per seed, with the bowl sites, and the school's path.
+function bracketHTML(){
+  const pv = ((state.college.rooting || {}).views || {}).playoff, b = pv && pv.projected;
+  if(!b || (state.college.games || []).some(g => g.post)) return "";
+  const nick = school().name, seed = Object.fromEntries(b.seeds.map(x => [x.seed, x]));
+  const pctOf = p => p >= .995 ? "" : pctText(p);
+  const team = sd => { const x = seed[sd];
+    return `<div class="bkt${x.me ? " me" : ""}"><span class="sd">${sd}</span><span class="nm">${esc(x.name)}</span><span class="pc">${x.id ? pctOf(x.chance) : ""}</span></div>`; };
+  const quarter = q => { const f = q.first, me = [q.top, f && f.hi, f && f.lo].some(sd => sd && seed[sd].me);
+    return `<div class="bkqf${me ? " me" : ""}"><span class="r">Quarterfinal · ${esc(q.date)}</span><div class="b">${esc(q.bowl)}</div><span class="w">${esc(q.site)}</span>
+      ${team(q.top)}
+      ${f ? `<div class="bkfr${seed[f.hi].me || seed[f.lo].me ? " me" : ""}"><span class="r">First round, Dec. 18–19${f.site ? " · " + esc(f.site.split(",")[0]) : ""}</span>${team(f.hi)}${team(f.lo)}</div>` : ""}</div>`; };
+  const fmt = o => Object.entries(o || {}).filter(([, p]) => p >= .01).map(([k, p]) => `${esc(k)} <b>${pctText(p)}</b>`).join(" · ");
+  const fr = ((pv.bracket || {}).matchups || []).filter(m => m.chance >= .05).slice(0, 3);
+  const path = [fr.length && `${esc(nick)}'s likeliest first-round games: ${fr.map(m => `${esc(m.text.toLowerCase().startsWith("at ") ? m.text.slice(3) : m.text)} <b>${pctText(m.chance)}</b>`).join(" · ")}${fr.every(m => !m.home) ? " (all on the road)" : ""}.`,
+                fmt(b.myQF) && `Quarterfinal if ${esc(nick)} wins in the first round: ${fmt(b.myQF)}.`,
+                fmt(b.mySemi) && `Semifinal: ${fmt(b.mySemi)}.`].filter(Boolean).join(" ");
+  return `<div class="section-h">Projected bracket</div><div class="game">
+    ${path ? `<div class="bk"><p class="path">${path}</p></div>` : ""}
+    <div class="bkgrid">${b.semis.map(sm => `<div class="bkside"><div class="bkhead"><span class="r">Semifinal · ${esc(sm.date)}</span>
+      <div class="b">${esc(sm.bowl)}</div><span class="w">${esc(sm.site)}</span></div>${sm.quarters.map(quarter).join("")}</div>`).join("")}</div>
+    <div class="bkfinal"><div class="b">${esc(b.final.bowl)}</div><span class="w">${esc(b.final.site)} · ${esc(b.final.date)}</span></div>
+    <div class="rnote">${esc(b.note)}</div></div>`;
+}
 function rootingHTML(){
   const rooting = state.college.rooting, views = rootViews(rooting), keys = Object.keys(views);
   if(!keys.length) return "";
@@ -1107,7 +1155,7 @@ function renderSaturday(){
   if(!games.length) html += `<div class="empty">The ${esc(c.season || "")} schedule isn't out yet. Games, stats and leaders appear here once it is.</div>`;
   const sec = (h, g) => g ? `<div class="section-h">${h}</div>${collegeCard(g)}` : "";
   const lastFresh = last && Date.now() - new Date(last.kickoff) < 40*3600e3;
-  const root = games.length ? rootingHTML() : "";      // sits between the two game cards
+  const root = games.length ? rootingHTML() + bracketHTML() : "";      // sits between the two game cards
   if(live) html += sec("Live now", live) + root + sec("Last game", last);
   else if(lastFresh) html += root + sec("Last game", last) + sec("Next up", next);   // who to root for leads once our game is done
   else html += sec("Next up", next) + root + sec("Last game", last);

@@ -1325,7 +1325,7 @@ SOR_WEIGHT = 0.5                   # how much the committee's view leans on ESPN
 STALE_LOSS = 0.25                  # a loss FPI hasn't seen yet cuts a team's conference-title odds to this share
 
 
-def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, model):
+def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, model, locs=None):
     """Simulate the rest of the season SIMS times: this week's games with ESPN's odds, the conference title games, and
     the committee's final ranking (loosely, from the latest one). Returns (chance of making the field,
     {event: {team: chance if that team wins}}, chance of reaching our own conference title game)."""
@@ -1371,6 +1371,7 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
     open_titles = [g for g in titles.values() if not g["winner"]]
     tally = {g["id"]: {g["away"]["id"]: [0, 0], g["home"]["id"]: [0, 0]} for g in open_regular + open_titles}
     bracket = {"match": {}, "next": {}, "byGame": {}}                # the school's seed and first-round opponent
+    full = {"seed": {}, "qf": {}, "semi": {}, "n": 0}                 # every seed's team; the school's bowl path
     for _ in range(SIMS):
         win = {g["id"]: g["home"]["id"] if rnd.random() < odds[g["id"]][0] else g["away"]["id"] for g in regular}
         score = {t: b + rnd.gauss(0, RESHUFFLE if stale else RESHUFFLE_FRESH) for t, b in base.items()}
@@ -1434,6 +1435,19 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
             field.add(t)
         hit = me in field
         made += hit
+        seeded_all = [t for t in order if t in field] + [None] * (PLAYOFF_FIELD - len(field))
+        full["n"] += 1
+        for i, t in enumerate(seeded_all):
+            cell = full["seed"].setdefault(i + 1, {})
+            cell[t] = cell.get(t, 0) + 1
+        if hit and locs is not None:                               # which bowls the school's path runs through
+            sd = seeded_all.index(me) + 1
+            top = sd if sd <= 4 else 9 - min(sd, 17 - sd)          # the top seed whose quarterfinal it plays in
+            qf, semi1 = bowl_picks(seeded_all[:4], locs)
+            b = QF_BOWLS[qf[top]][0]
+            full["qf"][b] = full["qf"].get(b, 0) + 1
+            sm = SEMI_BOWLS[semi1 if top in (1, 4) else 1 - semi1][0]
+            full["semi"][sm] = full["semi"].get(sm, 0) + 1
         if hit:                                                    # straight seeding by the final ranking; a bid from outside it is last
             seeded = [t for t in order if t in field] + [None] * (PLAYOFF_FIELD - len(field))
             seed = seeded.index(me) + 1
@@ -1465,6 +1479,7 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
     playoff_chances.bowl = {k: n / SIMS for k, n in bowl.items()}
     bracket["likely"] = {t for t, n in seats.items() if n / SIMS >= 0.5}
     playoff_chances.bracket = bracket
+    playoff_chances.full = full
     return made / SIMS, cond, (in_title / SIMS if model else None)
 
 
@@ -1651,8 +1666,14 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
         games += [g for g in sched.values() if g["titleGame"] and g["id"] not in have and not g["winner"]
                   and g["away"]["id"] in conf_of and parse_time(g["kickoff"]) - now < timedelta(days=8)]
         odds = sim["get_odds"](games)
+        locs = {}
+        for t, r in rank_of.items():                               # only teams that could be a top-four seed pick a bowl
+            if r <= 14:
+                venue(t)
+                if STATE_LL.get(VENUE_STATE.get(t)):
+                    locs[t] = STATE_LL[VENUE_STATE[t]]
         chance, cond, title_chance = playoff_chances(me, P4_GROUPS.get(str(group)), conf_of, rank_of, sim["fpi"],
-                                                     sim["stamp"], games, odds, sim["model"])
+                                                     sim["stamp"], games, odds, sim["model"], locs)
         sim["seen"] = [g["id"] for g in games]
         by_id = {g["id"]: g for g in games}
         moved = {}
@@ -1713,6 +1734,9 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
             safe = sum(1 for f in view["field"] if f["chance"] >= 0.95)
             lines.append(f"{safe} teams are all but in. {nickname} ({pct(chance)}) is competing with "
                          f"{', '.join(names[:-1]) + ' and ' + names[-1] if len(names) > 1 else names[0]} for what's left.")
+    full = getattr(playoff_chances, "full", None) if sim and chance is not None else None
+    if full and full["n"]:
+        view["projected"] = projected_bracket(me, full, label, rank_of, locs)
     br = getattr(playoff_chances, "bracket", None) if sim and chance else None
     if br and br["match"]:
         view["bracket"] = bracket_view(me, nickname, br, label, rank_of, sched, sim)
@@ -1735,9 +1759,100 @@ def venue(t):
             v = get_json(ref.replace("http://", "https://"))
             a = v.get("address") or {}
             VENUES[t] = ", ".join(x for x in (v.get("fullName"), a.get("city"), a.get("state")) if x)
+            VENUE_STATE[t] = a.get("state")
         except Exception:
             VENUES[t] = None
     return VENUES[t]
+
+
+VENUE_STATE = {}
+# Rough middle of each state (lat, lon): enough to tell which bowl is nearest a campus.
+STATE_LL = {"AL": (32.8, -86.8), "AZ": (34.3, -111.7), "AR": (34.9, -92.4), "CA": (36.8, -119.4), "CO": (39.0, -105.5),
+            "CT": (41.6, -72.7), "DE": (39.0, -75.5), "DC": (38.9, -77.0), "FL": (28.6, -82.4), "GA": (32.7, -83.4),
+            "ID": (44.4, -114.6), "IL": (40.0, -89.2), "IN": (39.9, -86.3), "IA": (42.1, -93.5), "KS": (38.5, -98.4),
+            "KY": (37.5, -85.3), "LA": (31.1, -92.0), "ME": (45.4, -69.2), "MD": (39.0, -76.8), "MA": (42.3, -71.8),
+            "MI": (44.3, -85.4), "MN": (46.3, -94.3), "MS": (32.7, -89.7), "MO": (38.4, -92.5), "MT": (47.0, -109.6),
+            "NE": (41.5, -99.8), "NV": (39.3, -116.6), "NH": (43.7, -71.6), "NJ": (40.2, -74.7), "NM": (34.4, -106.1),
+            "NY": (42.9, -75.5), "NC": (35.6, -79.4), "ND": (47.5, -100.5), "OH": (40.3, -82.8), "OK": (35.6, -97.5),
+            "OR": (43.9, -120.6), "PA": (40.9, -77.8), "RI": (41.7, -71.5), "SC": (33.9, -80.9), "SD": (44.4, -100.2),
+            "TN": (35.9, -86.4), "TX": (31.5, -99.3), "UT": (39.3, -111.7), "VT": (44.0, -72.7), "VA": (37.5, -78.8),
+            "WA": (47.4, -120.5), "WV": (38.6, -80.6), "WI": (44.6, -89.9), "WY": (43.0, -107.6), "HI": (20.8, -156.3)}
+
+# 2026-27 playoff sites. From 2026 the No. 1, 2 and 3 seeds pick their quarterfinal bowl in that order (No. 1 also
+# picks its semifinal site) and No. 4 gets the one left; the projection assumes each picks the one nearest home.
+QF_BOWLS = [("Fiesta Bowl", "State Farm Stadium, Glendale, Ariz.", "Dec. 30", (33.53, -112.26)),
+            ("Cotton Bowl", "AT&T Stadium, Arlington, Texas", "Jan. 1", (32.75, -97.09)),
+            ("Rose Bowl", "Rose Bowl, Pasadena, Calif.", "Jan. 1", (34.16, -118.17)),
+            ("Peach Bowl", "Mercedes-Benz Stadium, Atlanta", "Jan. 1", (33.76, -84.40))]
+SEMI_BOWLS = [("Orange Bowl", "Hard Rock Stadium, Miami Gardens, Fla.", "Jan. 14", (25.96, -80.24)),
+              ("Sugar Bowl", "Caesars Superdome, New Orleans", "Jan. 15", (29.95, -90.08))]
+TITLE_GAME = ("National championship", "Allegiant Stadium, Las Vegas", "Jan. 25")
+
+
+def miles(a, b):
+    from math import radians, sin, cos, asin, sqrt
+    la1, lo1, la2, lo2 = map(radians, (*a, *b))
+    h = sin((la2 - la1) / 2) ** 2 + cos(la1) * cos(la2) * sin((lo2 - lo1) / 2) ** 2
+    return 7918 * asin(sqrt(h))
+
+
+def bowl_picks(top4, locs):
+    """Quarterfinal bowl for each of seeds 1 to 4, and the No. 1 seed's semifinal site, if each picks the nearest."""
+    left, out = list(range(len(QF_BOWLS))), {}
+    for i, t in enumerate(top4[:3]):
+        ll = locs.get(t)
+        pick = min(left, key=lambda b: miles(ll, QF_BOWLS[b][3])) if ll else left[0]
+        out[i + 1] = pick
+        left.remove(pick)
+    out[4] = left[0]
+    ll = locs.get(top4[0])
+    semi1 = min(range(len(SEMI_BOWLS)), key=lambda b: miles(ll, SEMI_BOWLS[b][3])) if ll else 0
+    return out, semi1
+
+
+def projected_bracket(me, full, label, rank_of, locs):
+    """The likeliest team for each seed (each team placed once), its bowls if top seeds pick the nearest, and the
+    school's chances of each quarterfinal and semifinal site."""
+    n = full["n"]
+    tot, cnt = {}, {}                                              # average seed of each team that's usually in
+    for sd, cell in full["seed"].items():
+        for t, c in cell.items():
+            if t is not None:
+                tot[t] = tot.get(t, 0) + sd * c
+                cnt[t] = cnt.get(t, 0) + c
+    order = sorted((t for t in cnt if cnt[t] / n >= 0.5), key=lambda t: tot[t] / cnt[t])[:PLAYOFF_FIELD]
+    order += [None] * (PLAYOFF_FIELD - len(order))                 # a bid from outside the ranking is seeded last
+    seeds = []
+    for sd, t in enumerate(order, 1):
+        seeds.append({"seed": sd, "id": t, "name": label.get(t) if t else "Group of 6 bid",
+                      "rank": rank_of.get(t), "chance": round(full["seed"].get(sd, {}).get(t, 0) / n, 3),
+                      "in": round(cnt.get(t, n) / n, 3), "me": t == me})
+    team = {x["seed"]: x for x in seeds}
+    qf, semi1 = bowl_picks([team[i]["id"] for i in range(1, 5)], locs)
+
+    def first(hi):
+        lo = 17 - hi
+        return {"hi": hi, "lo": lo, "site": venue(team[hi]["id"]) if team[hi]["id"] else None}
+
+    def quarter(top):
+        b = QF_BOWLS[qf[top]]
+        return {"bowl": b[0], "site": b[1], "date": b[2], "top": top,
+                "first": first(9 - top) if top else None}
+    semis = []
+    for i, tops in ((semi1, (1, 4)), (1 - semi1, (2, 3))):        # 1 and 4 meet; so do 2 and 3 (fixed bracket)
+        b = SEMI_BOWLS[i]
+        semis.append({"bowl": b[0], "site": b[1], "date": b[2], "quarters": [quarter(t) for t in tops]})
+    semis.sort(key=lambda x: x["date"].replace("Jan. ", "").zfill(2))
+    tot = sum(full["qf"].values()) or 1
+    return {"seeds": seeds, "semis": semis, "final": {"bowl": TITLE_GAME[0], "site": TITLE_GAME[1], "date": TITLE_GAME[2]},
+            "myQF": {k: round(v / n, 3) for k, v in sorted(full["qf"].items(), key=lambda x: -x[1])},
+            "mySemi": {k: round(v / n, 3) for k, v in sorted(full["semi"].items(), key=lambda x: -x[1])},
+            "note": "Teams are placed by their average seed across the simulated seasons; the percentage is how often a team "
+                    "lands on exactly that seed. From 2026 "
+                    "the No. 1, 2 and 3 seeds choose their quarterfinal bowl in that order (No. 1 also chooses its "
+                    "semifinal site) and No. 4 gets the bowl left over; here each is assumed to pick the one nearest "
+                    "its campus, which is a guess. First-round games are on the higher seed's campus, Dec. 18 and 19. "
+                    "The bracket is fixed: No. 1 and No. 4's sides meet in one semifinal, No. 2 and No. 3's in the other."}
 
 
 def bracket_view(me, nickname, br, label, rank_of, sched, sim):
