@@ -1,29 +1,9 @@
 {
  "season": 2026,
  "week": 12,
- "updated": "2026-12-01T04:25:46Z",
+ "updated": "2026-12-02T00:22:20Z",
  "source": "ESPN game summaries",
  "games": {
-  "401873094": {
-   "final": true,
-   "players": {
-    "anthony nelson": {
-     "team": "TB",
-     "id": "3894856",
-     "cats": {
-      "defensive": {
-       "TOT": "1",
-       "SOLO": "0",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
   "401873079": {
    "final": true,
    "players": {
@@ -365,6 +345,26 @@
   "401873086": {
    "final": true,
    "players": {}
+  },
+  "401873094": {
+   "final": true,
+   "players": {
+    "anthony nelson": {
+     "team": "TB",
+     "id": "3894856",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
   }
  }
 }
