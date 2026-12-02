@@ -1547,6 +1547,17 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
                     if g:
                         foe = next(s for s in (g["away"], g["home"]) if s["id"] != t)["name"]
                         return f"No. {rank_of[t]} {label[t]} with a win over {foe}"
+                    # Idle, but a win over a title-game team gets better if that team wins its title.
+                    fin = {x: f for f in finals.values() for x in (f["away"]["id"], f["home"]["id"])}
+                    beat = [g for g in sched.values() if g["winner"] == t and not g["titleGame"]
+                            and fin.keys() & {g["away"]["id"], g["home"]["id"]} - {t}]
+                    if beat:
+                        g = beat[0]
+                        o = next(s for s in (g["away"], g["home"]) if s["id"] != t)
+                        sc = (f" {g['away']['score'] if g['away']['id'] == t else g['home']['score']}-{o['score']}"
+                              if o.get("score") is not None else "")
+                        return (f"No. {rank_of[t]} {label[t]}, which doesn't play again but beat {o['name']}{sc}, "
+                                f"so a {o['name']} title would help its case")
                     return f"No. {rank_of[t]} {label[t]}, which doesn't play again"
                 names = [threat(t) for t in behind]
                 lines.append(f"{nickname} drops out only if the committee moves "
