@@ -38,6 +38,16 @@
     -webkit-font-smoothing:antialiased}
   button{font:inherit;color:inherit}
   .wrap{max-width:640px;margin:0 auto;padding:0 14px}
+  .only-d{display:none}
+  /* Wide screens: a wider page; Saturday runs the bracket full width over two columns, Sunday's games sit two across. */
+  @media (min-width:1000px){
+    .wrap{max-width:1120px;padding:0 24px}
+    .only-d{display:block} .only-m{display:none}
+    .satgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:0 24px;align-items:start}
+    #content .list{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+    .bcols{min-width:0}
+    .bt{font-size:14px}
+  }
 
   /* Header */
   header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:3px solid var(--accent)}
@@ -254,6 +264,26 @@
   .rf .site{display:block;font-size:12px;color:var(--dim);font-weight:400}
   .rif{font-size:13px;line-height:1.5;color:var(--muted);padding:3px 0}
   .rif b{color:var(--text);font-weight:600}
+  .bhint{font-size:11px;color:var(--dim);text-align:right;padding:8px 14px 0}
+  @media (min-width:1000px){.bhint{display:none}}
+  .bwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:10px 0 12px}
+  .bcols{display:flex;gap:18px;min-width:700px;padding:0 14px}
+  .bcol{flex:1 1 0;min-width:150px;display:flex;flex-direction:column}
+  .bh{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+  .bgames{flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:10px}
+  .bg{position:relative;border:1px solid var(--line);border-radius:8px;background:#1a1a1a;padding:5px 7px}
+  .bg.me{border-color:var(--accent)}
+  .bcol:not(:last-child) .bg::after{content:"";position:absolute;right:-19px;top:50%;width:18px;border-top:1px solid var(--line)}
+  .bl{font-size:10.5px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:2px}
+  .bl b{color:var(--text);font-weight:700;text-transform:uppercase;letter-spacing:.03em}
+  .bs{font-size:10.5px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+  .bt{display:flex;align-items:baseline;gap:6px;font-size:13px;padding:1px 0;color:var(--text)}
+  .bt .sd{flex:none;width:16px;font-size:10.5px;font-weight:700;color:var(--dim);text-align:right}
+  .bt .nm{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .bt .pc{flex:none;font-size:10.5px;color:var(--dim);font-variant-numeric:tabular-nums}
+  .bt.me .nm{color:var(--accent);font-weight:700}
+  .bt.ph .nm{color:var(--dim);font-style:italic}
+  .bt.win .nm,.bt.win .pc{font-weight:700;color:var(--text)}
   .bk{padding:12px 14px 6px}
   .bk .path{font-size:13px;line-height:1.5;color:var(--muted);margin:0 0 4px}
   .bk .path b{color:var(--accent);font-weight:700}
@@ -983,52 +1013,67 @@ function ptsChange(now, then){
   const d = Math.round((now - then) * 100);
   return d ? `<span class="${d > 0 ? "up" : "down"}">${d > 0 ? "▲" : "▼"}${Math.abs(d)}</span>` : "";
 }
+// Playoff bracket, drawn left to right: first round → quarterfinals → semifinals → championship. Columns use
+// space-around so each game sits level with the two that feed it. Scrolls sideways on narrow screens.
+function bracketGrid(cols, footer){
+  const me = String((state.college.team || {}).id || "");
+  const mine = t => t.me || (t.id && t.id === me);
+  const team = t => `<div class="bt${mine(t) ? " me" : ""}${t.ph ? " ph" : ""}${t.win ? " win" : ""}">
+      <span class="sd">${t.seed || ""}</span><span class="nm">${esc(t.name)}</span><span class="pc">${t.sub != null ? esc(t.sub) : ""}</span></div>`;
+  const box = g => `<div class="bg${g.teams.some(mine) ? " me" : ""}">
+      <div class="bl"><b>${esc(g.title)}</b>${g.when ? " · " + esc(g.when) : ""}</div>${g.teams.map(team).join("")}
+      ${g.site ? `<div class="bs">${esc(g.site)}</div>` : ""}</div>`;
+  return `<div class="bhint">Swipe for later rounds →</div><div class="bwrap"><div class="bcols">${cols.map(c => `<div class="bcol"><div class="bh">${esc(c.name)}</div>
+      <div class="bgames">${c.games.map(box).join("")}</div></div>`).join("")}</div></div>${footer || ""}`;
+}
+const cityOf = site => { const x = (site || "").replace(/\s*\([^)]*\)/g, ""); return x.split(",").slice(1).join(",").trim() || x; };
+const shortDate = k => new Date(k).toLocaleDateString([], {month:"short", day:"numeric"});
+const ROUNDS = ["First round", "Quarterfinals", "Semifinals", "Final"];
+
 // The real playoff bracket, once it's set (replaces the projection): scores as games are played.
 function realBracketHTML(){
   const b = state.college.cfp;
   if(!b || !(b.semis || []).some(x => (x.quarters || []).length)) return "";
-  const me = String(state.college.team.id || "");
-  const when = g => g.state === "pre" ? new Date(g.kickoff).toLocaleDateString([], {month:"short", day:"numeric"}) +
-    " · " + new Date(g.kickoff).toLocaleTimeString([], {hour:"numeric", minute:"2-digit"}) : esc(g.detail || "");
-  const rows = g => g ? g.teams.map(t => `<div class="bkt${t.id && t.id === me ? " me" : ""}"><span class="sd">${t.seed || ""}</span>
-      <span class="nm">${t.winner ? "<b>" + esc(t.name) + "</b>" : esc(t.name)}</span><span class="pc">${t.score != null ? esc(t.score) : ""}</span></div>`).join("") : "";
-  const has = g => g && g.teams.some(t => t.id === me);
-  const quarter = q => { const g = q.game, f = q.first;
-    return `<div class="bkqf${has(g) || has(f) ? " me" : ""}"><span class="r">Quarterfinal · ${when(g)}</span><div class="b">${esc(g.bowl || "Quarterfinal")}</div><span class="w">${esc(g.site)}</span>
-      ${rows(g)}
-      ${f ? `<div class="bkfr${has(f) ? " me" : ""}"><span class="r">First round · ${when(f)}${f.site ? " · " + esc(f.site.split(",")[0]) : ""}</span>${rows(f)}</div>` : ""}</div>`; };
+  const when = g => g.state === "pre" ? shortDate(g.kickoff) : (g.detail || "");
+  const teams = (g, ph) => (g ? g.teams : [{}, {}]).map((t, i) => t && t.id ? {id: t.id, seed: t.seed, name: t.name, sub: t.score, win: t.winner}
+                                                              : {ph: true, name: (ph || [])[i] || "TBD"});
+  const fr = [], qf = [], sf = [];
+  for(const sm of b.semis){
+    for(const q of sm.quarters || []){
+      const f = q.first, g = q.game;
+      if(f) fr.push({title: "at " + cityOf(f.site).split(",")[0], when: when(f), teams: teams(f)});
+      const ph = f ? [null, `Winner ${f.teams.map(t => t.seed || "").filter(Boolean).join("/")}`] : [];
+      qf.push({title: g.bowl || "Quarterfinal", when: when(g), site: cityOf(g.site), teams: teams(g).map((t, i) => t.ph && ph[i] ? {...t, name: ph[i]} : t)});
+    }
+    const g = sm.game, names = (sm.quarters || []).map(q => `${(q.game.bowl || "Quarterfinal").replace(" Bowl", "")} winner`);
+    sf.push({title: g ? g.bowl || "Semifinal" : (sm.sites || []).join(" or ") || "Semifinal", when: g ? when(g) : "",
+             site: g ? cityOf(g.site) : "", teams: teams(g && g.teams.some(t => t.id) ? g : null, names)});
+  }
   const fin = b.final;
-  return `<div class="section-h">Playoff bracket</div><div class="game">
-    <div class="bkgrid" style="padding-top:12px">${b.semis.map(sm => { const g = sm.game;
-      return `<div class="bkside"><div class="bkhead"><span class="r">Semifinal${g ? " · " + when(g) : ""}</span>
-        <div class="b">${esc(g ? g.bowl || "Semifinal" : (sm.sites || []).join(" or ") || "Semifinal")}</div>
-        ${g ? `<span class="w">${esc(g.site)}</span>${g.teams.some(t => t.id) ? rows(g) : ""}` : `<span class="w">Site set by the top seed's pick</span>`}</div>
-        ${(sm.quarters || []).map(quarter).join("")}</div>`; }).join("")}</div>
-    ${fin ? `<div class="bkfinal"><div class="b">National championship</div><span class="w">${esc(fin.site)} · ${when(fin)}</span>
-      ${fin.teams.some(t => t.id) ? `<div style="text-align:left;max-width:280px;margin:6px auto 0">${rows(fin)}</div>` : ""}</div>` : ""}
-    </div>`;
+  const final = [{title: "Championship", when: fin ? when(fin) : "", site: fin ? cityOf(fin.site) : "",
+                  teams: teams(fin && fin.teams.some(t => t.id) ? fin : null, ["Semifinal winner", "Semifinal winner"])}];
+  return `<div class="section-h">Playoff bracket</div><div class="game">${bracketGrid([fr, qf, sf, final].map((games, i) => ({name: ROUNDS[i], games})))}</div>`;
 }
-// Projected bracket (Saturday tab): the simulation's likeliest team per seed, with the bowl sites, and the school's path.
+// Projected bracket: the simulation's likeliest team per seed, with the bowl sites, and the school's path.
 function bracketHTML(){
   const pv = ((state.college.rooting || {}).views || {}).playoff, b = pv && pv.projected;
   if(!b || (state.college.games || []).some(g => g.post)) return "";
   const nick = school().name, seed = Object.fromEntries(b.seeds.map(x => [x.seed, x]));
-  const pctOf = p => p >= .995 ? "" : pctText(p);
-  const team = sd => { const x = seed[sd];
-    return `<div class="bkt${x.me ? " me" : ""}"><span class="sd">${sd}</span><span class="nm">${esc(x.name)}</span><span class="pc">${x.id ? pctOf(x.chance) : ""}</span></div>`; };
-  const quarter = q => { const f = q.first, me = [q.top, f && f.hi, f && f.lo].some(sd => sd && seed[sd].me);
-    return `<div class="bkqf${me ? " me" : ""}"><span class="r">Quarterfinal · ${esc(q.date)}</span><div class="b">${esc(q.bowl)}</div><span class="w">${esc(q.site)}</span>
-      ${team(q.top)}
-      ${f ? `<div class="bkfr${seed[f.hi].me || seed[f.lo].me ? " me" : ""}"><span class="r">First round, Dec. 18–19${f.site ? " · " + esc(f.site.split(",")[0]) : ""}</span>${team(f.hi)}${team(f.lo)}</div>` : ""}</div>`; };
+  const t = sd => { const x = seed[sd]; return {id: x.id, me: x.me, seed: sd, name: x.name, sub: x.id && x.chance < .995 ? pctText(x.chance) : ""}; };
+  const fr = [], qf = [], sf = [];
+  for(const sm of b.semis){
+    for(const q of sm.quarters){
+      const f = q.first;
+      if(f) fr.push({title: f.site ? "at " + cityOf(f.site).split(",")[0] : "Campus site", when: "Dec. 18–19", teams: [t(f.hi), t(f.lo)]});
+      qf.push({title: q.bowl, when: q.date, site: cityOf(q.site), teams: [t(q.top), {ph: true, name: f ? `Winner ${f.hi}/${f.lo}` : "TBD"}]});
+    }
+    sf.push({title: sm.bowl, when: sm.date, site: cityOf(sm.site), teams: sm.quarters.map(q => ({ph: true, name: `${q.bowl.replace(" Bowl", "")} winner`}))});
+  }
+  const final = [{title: "Championship", when: b.final.date, site: cityOf(b.final.site), teams: [{ph: true, name: "Semifinal winner"}, {ph: true, name: "Semifinal winner"}]}];
   const fmt = o => Object.entries(o || {}).filter(([, p]) => p >= .01).map(([k, p]) => `${esc(k)} <b>${pctText(p)}</b>`).join(" · ");
-  const fr = ((pv.bracket || {}).matchups || []).filter(m => m.chance >= .05).slice(0, 3);
-  const path = fmt(b.myQF) ? `If ${esc(nick)} advances: ${fmt(b.myQF)}` : "";
-  return `<div class="section-h">Projected bracket</div><div class="game">
-    ${path ? `<div class="bk"><p class="path">${path}</p></div>` : ""}
-    <div class="bkgrid">${b.semis.map(sm => `<div class="bkside"><div class="bkhead"><span class="r">Semifinal · ${esc(sm.date)}</span>
-      <div class="b">${esc(sm.bowl)}</div><span class="w">${esc(sm.site)}</span></div>${sm.quarters.map(quarter).join("")}</div>`).join("")}</div>
-    <div class="bkfinal"><div class="b">${esc(b.final.bowl)}</div><span class="w">${esc(b.final.site)} · ${esc(b.final.date)}</span></div>
-    <details class="how"><summary>How this works</summary><p>${esc(b.note)}</p></details></div>`;
+  const path = fmt(b.myQF) ? `<div class="bk"><p class="path">If ${esc(nick)} advances: ${fmt(b.myQF)}</p></div>` : "";
+  return `<div class="section-h">Projected bracket</div><div class="game">${path}${bracketGrid([fr, qf, sf, final].map((games, i) => ({name: ROUNDS[i], games})),
+    `<details class="how"><summary>How this works</summary><p>${esc(b.note)}</p></details>`)}</div>`;
 }
 function rootingHTML(){
   const rooting = state.college.rooting, views = rootViews(rooting), keys = Object.keys(views);
@@ -1179,23 +1224,28 @@ function renderSaturday(){
   if(!games.length) html += `<div class="empty">The ${esc(c.season || "")} schedule isn't out yet. Games, stats and leaders appear here once it is.</div>`;
   const sec = (h, g) => g ? `<div class="section-h">${h}</div>${collegeCard(g)}` : "";
   const lastFresh = last && Date.now() - new Date(last.kickoff) < 40*3600e3;
-  const real = realBracketHTML();                          // the real bracket replaces the projection once it's set
-  const root = games.length ? rootingHTML() + (real || bracketHTML()) : real;      // sits between the two game cards
-  if(live) html += sec("Live now", live) + root + sec("Last game", last);
-  else if(lastFresh) html += root + sec("Last game", last) + sec("Next up", next);   // who to root for leads once our game is done
-  else html += sec("Next up", next) + root + sec("Last game", last);
+  // The real bracket replaces the projection once it's set. Phones get it under Who to root for; wide screens get
+  // it full width above two columns (games and rooting on the left, leaders, schedule and news on the right).
+  const bracket = realBracketHTML() || (games.length ? bracketHTML() : "");
+  if(bracket) html += `<div class="only-d">${bracket}</div>`;
+  const root = (games.length ? rootingHTML() : "") + (bracket ? `<div class="only-m">${bracket}</div>` : "");
+  let main = "", side = "";
+  if(live) main += sec("Live now", live) + root + sec("Last game", last);
+  else if(lastFresh) main += root + sec("Last game", last) + sec("Next up", next);   // who to root for leads once our game is done
+  else main += sec("Next up", next) + root + sec("Last game", last);
 
-  if((c.leaders || []).length) html += `<div class="section-h">Season leaders</div><div class="game"><div class="players" style="border-top:0">${
+  if((c.leaders || []).length) side += `<div class="section-h">Season leaders</div><div class="game"><div class="players" style="border-top:0">${
     c.leaders.map(l => { const [a, ...rest] = l.players;
       return `<div class="p static"><span class="pos cat">${esc(LEADER_TAG[l.label] || l.label.slice(0,4))}</span><span class="pmain">
         <span class="pname">${esc(a.name)}</span><span class="sl">${esc(leaderLine(a.line))}</span>
         ${rest.length ? `<span class="psub">${rest.map(r => `${esc(r.name)} ${esc(r.value)}`).join(" · ")}</span>` : ""}</span></div>`; }).join("")}</div></div>`;
 
-  if(games.length) html += `<div class="section-h">Schedule</div><div class="game"><div class="players" style="border-top:0">${games.map(scheduleRow).join("")}</div></div>`;
+  if(games.length) side += `<div class="section-h">Schedule</div><div class="game"><div class="players" style="border-top:0">${games.map(scheduleRow).join("")}</div></div>`;
 
   const news = (c.news || []).slice(0, 14);
-  if(news.length) html += `<div class="section-h">${esc(s.name)} football news</div><div class="game">${news.map(a =>
+  if(news.length) side += `<div class="section-h">${esc(s.name)} football news</div><div class="game">${news.map(a =>
     `<a class="news" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener"><b>${esc(a.headline)}</b><span><i>${esc(a.source || "ESPN")}</i> · ${esc(fmtDay(a.published))}</span></a>`).join("")}</div>`;
+  html += `<div class="satgrid"><div class="satmain">${main}</div><div class="satside">${side}</div></div>`;
   $("saturday").innerHTML = html;
 
   $("footer").innerHTML = `<span class="sync ${state.collegeSync ? "on" : ""}">${state.collegeSync ? `Live · synced ${esc(fmtTime(state.collegeSync))}` : `Updated ${esc(fmtTime(c.updated))}`}</span><br>
