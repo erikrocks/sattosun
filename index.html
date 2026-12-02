@@ -1022,12 +1022,15 @@ function rootingHTML(){
   // First-round outlook (playoff view): seed, opponent and site, and how each title game this week moves it.
   const bk = key === "playoff" && !postGame ? r.bracket : null;
   const bracketBlock = bk && (bk.matchups || []).length ? `<div class="rfield"><div class="h">First-round outlook</div>
+      ${bk.home != null ? bar("Home game (No. 5–8 seed)", bk.home, true) + (bk.bye >= .005 ? bar("First-round bye (top 4)", bk.bye, true) : "") + bar("Road game", Math.max(0, 1 - bk.home - (bk.bye || 0)), false) : ""}
+      ${bk.homeNote ? `<p class="fnote">${esc(bk.homeNote)}</p>` : ""}
+      <div class="sub">Seed</div>
       ${Object.entries(bk.seeds || {}).filter(([, p]) => p >= .01).map(([sd, p]) => bar("No. " + sd + " seed", p, false)).join("")}
       <div class="sub">Most likely games</div>
       ${bk.matchups.map(m => `<div class="rf wrap"><span class="nm">${esc(m.text)}${m.site ? `<span class="site">${esc(m.site)}${m.next ? ` · winner likely meets ${esc(m.next)}` : ""}</span>` : ""}</span>
         <span class="bar"><i style="width:${Math.round(m.chance * 100)}%"></i></span><span class="pc">${pctText(m.chance)}</span></div>`).join("")}
       ${(bk.games || []).length ? `<div class="sub">This weekend's title games</div>${bk.games.map(g =>
-        `<div class="rif">${g.if.map(o => `If <b>${esc(o.winner)}</b> wins: ${esc(o.text)} (${pctText(o.chance)})`).join("<br>")}</div>`).join("")}` : ""}
+        `<div class="rif">${g.if.map(o => `If <b>${esc(o.winner)}</b> wins: ${esc(o.text)} (${pctText(o.chance)})${o.home != null ? ` · home game ${pctText(o.home)}` : ""}`).join("<br>")}</div>`).join("")}` : ""}
       <p class="fnote">${esc(bk.note || "")} Percentages are out of all simulated seasons; the title-game lines show the single likeliest game for each result.</p></div>` : "";
   const moves = hist.map((h, i) => [h, hist[i - 1]]).slice(1).filter(([h]) => h[key] != null).reverse().slice(0, 8);
   const history = moves.length ? `<div class="rhist"><div class="h">How it's moved</div>${moves.map(([h, prev]) =>

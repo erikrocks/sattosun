@@ -1459,6 +1459,7 @@ def playoff_chances(me, conf, conf_of, rank_of, fpi, fpi_stamp, games, odds, mod
     cond = {gid: {t: (h / n if n >= enough else None) for t, (h, n) in sides.items()} for gid, sides in tally.items()}
     playoff_chances.field = {t: n / SIMS for t, n in seats.items()}   # read by playoff_view; the return stays as it was
     playoff_chances.bowl = {k: n / SIMS for k, n in bowl.items()}
+    bracket["likely"] = {t for t, n in seats.items() if n / SIMS >= 0.5}
     playoff_chances.bracket = bracket
     return made / SIMS, cond, (in_title / SIMS if model else None)
 
@@ -1774,13 +1775,22 @@ def bracket_view(me, nickname, br, label, rank_of, sched, sim):
             n = sum(cell.values())
             key, k = max(cell.items(), key=lambda x: x[1])
             rows.append({"winner": name(w) if w in label else next(s["name"] for s in (g["away"], g["home"]) if s["id"] == w),
-                         "share": round(n / total, 3), "text": text(key), "chance": round(k / n, 3)})
+                         "share": round(n / total, 3), "text": text(key), "chance": round(k / n, 3),
+                         "home": round(sum(c for (sd, _), c in cell.items() if 5 <= sd <= 8) / n, 3)})
         rows.sort(key=lambda r: -r["share"])
         title = (g.get("title") or "") or f"{g['away']['name']} at {g['home']['name']}"
         games.append({"id": gid, "name": f"{g['away']['name']} vs {g['home']['name']}", "title": title, "if": rows,
                       "kickoff": g["kickoff"]})
     games.sort(key=lambda x: x["kickoff"])
-    return {"matchups": out, "seeds": {str(k): round(v / SIMS, 4) for k, v in sorted(seeds.items())}, "games": games,
+    home = sum(n for (sd, _), n in br["match"].items() if 5 <= sd <= 8) / SIMS
+    bye = sum(n for (sd, _), n in br["match"].items() if sd <= 4) / SIMS
+    now_seed = 1 + sum(1 for t, r in rank_of.items() if r < rank_of.get(me, 99) and t in br.get("likely", set()))
+    need = now_seed - 8
+    home_note = (f"{nickname} hosts a first-round game only as a No. 5 to 8 seed. "
+                 + (f"It would be the No. {now_seed} seed today, so {need} of the teams ahead of it would have to finish behind it "
+                    f"in the final ranking. Title-game losers usually drop only a spot or two, and teams that don't play rarely move."
+                    if need > 0 else f"It would be the No. {now_seed} seed today."))
+    return {"home": round(home, 4), "bye": round(bye, 4), "homeNote": home_note, "matchups": out, "seeds": {str(k): round(v / SIMS, 4) for k, v in sorted(seeds.items())}, "games": games,
             "note": "First round Dec. 18 and 19 on the higher seed's campus; quarterfinals Dec. 30 and Jan. 1 at the "
                     "Fiesta, Cotton, Rose and Peach Bowls. Seeds follow the final ranking: 5 hosts 12, 6 hosts 11, 7 hosts 10 "
                     "and 8 hosts 9, and the winners meet the top four seeds."}
