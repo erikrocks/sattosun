@@ -1713,7 +1713,8 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
     if br and br["match"]:
         view["bracket"] = bracket_view(me, nickname, br, label, rank_of, sched, sim)
         top = view["bracket"]["matchups"][0]
-        lines.append(f"Most likely first-round game: {top['text']} ({pct(top['chance'])}).")
+        lines.append(f"Most likely first-round game: {top['text'][0].lower() + top['text'][1:]}"
+                     + (f" ({top['site']})" if top.get("site") else "") + f", {pct(top['chance'])}.")
     if chance is not None:
         view["pct"] = round(chance, 4)
     return view
@@ -1740,27 +1741,41 @@ def bracket_view(me, nickname, br, label, rank_of, sched, sim):
     def name(t):
         return label.get(t) or "the top team from outside the ranking"
 
-    def text(key):
-        seed, opp = key
-        if seed <= 4:
-            return f"No. {seed} seed with a first-round bye"
-        o = 17 - seed
-        if seed < o:
-            return f"No. {seed} seed, hosting No. {o} seed {name(opp)}"
-        return f"No. {seed} seed at No. {o} seed {name(opp)}"
+    def group(cell, nexts=None):
+        """Seed-and-opponent outcomes folded into games: the same opponent at the same site is the same game,
+        whichever seeds it comes with."""
+        out = {}
+        for (seed, opp), n in cell.items():
+            k = ("bye",) if seed <= 4 else (opp, seed <= 8)
+            o = out.setdefault(k, {"n": 0, "seeds": {}, "next": {}})
+            o["n"] += n
+            o["seeds"][seed] = o["seeds"].get(seed, 0) + n
+            for t, c in ((nexts or {}).get((seed, opp)) or {}).items():
+                o["next"][t] = o["next"].get(t, 0) + c
+        return out
+
+    def text(k, o):
+        if k == ("bye",):
+            return "First-round bye"
+        opp, home = k
+        return f"Hosting {name(opp)}" if home else f"At {name(opp)}"
+
+    def seed_range(o):
+        lo, hi = min(o["seeds"]), max(o["seeds"])
+        return f"No. {lo} seed" if lo == hi else f"No. {lo}–{hi} seed"
 
     total = sum(br["match"].values())
     out = []
-    for key, n in sorted(br["match"].items(), key=lambda x: -x[1])[:6]:
-        if n / SIMS < 0.01:
+    for k, o in sorted(group(br["match"], br["next"]).items(), key=lambda x: -x[1]["n"])[:6]:
+        if o["n"] / SIMS < 0.01:
             break
-        seed, opp = key
-        host = me if seed <= 8 else opp
-        nx = max(br["next"][key].items(), key=lambda x: x[1])
-        out.append({"seed": seed, "opp": opp, "oppName": name(opp) if seed > 4 else None, "home": seed <= 8,
-                    "text": text(key), "chance": round(n / SIMS, 4),
-                    "site": (venue(host) if host and seed > 4 else None),
-                    "next": name(nx[0]) if nx[0] else None, "nextShare": round(nx[1] / n, 3)})
+        host = None if k == ("bye",) else (me if k[1] else k[0])
+        nx = max(o["next"].items(), key=lambda x: x[1]) if o["next"] else (None, 0)
+        out.append({"opp": None if k == ("bye",) else k[0], "oppName": None if k == ("bye",) else name(k[0]),
+                    "home": bool(k != ("bye",) and k[1]), "seeds": sorted(o["seeds"]), "seedText": seed_range(o),
+                    "text": text(k, o), "chance": round(o["n"] / SIMS, 4),
+                    "site": venue(host) if host else None,
+                    "next": name(nx[0]) if nx[0] else None, "nextShare": round(nx[1] / o["n"], 3) if nx[0] else None})
     seeds = {}
     for (seed, _), n in br["match"].items():
         seeds[seed] = seeds.get(seed, 0) + n
@@ -1773,9 +1788,9 @@ def bracket_view(me, nickname, br, label, rank_of, sched, sim):
         rows = []
         for w, cell in sides.items():
             n = sum(cell.values())
-            key, k = max(cell.items(), key=lambda x: x[1])
+            gk, go = max(group(cell).items(), key=lambda x: x[1]["n"])
             rows.append({"winner": name(w) if w in label else next(s["name"] for s in (g["away"], g["home"]) if s["id"] == w),
-                         "share": round(n / total, 3), "text": text(key), "chance": round(k / n, 3),
+                         "share": round(n / total, 3), "text": text(gk, go), "chance": round(go["n"] / n, 3),
                          "home": round(sum(c for (sd, _), c in cell.items() if 5 <= sd <= 8) / n, 3)})
         rows.sort(key=lambda r: -r["share"])
         title = (g.get("title") or "") or f"{g['away']['name']} at {g['home']['name']}"
