@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-02T09:00:07Z",
+ "updated": "2026-12-03T01:41:35Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -12932,16 +12932,82 @@
  ],
  "news": [
   {
-   "headline": "Monday Night Therapy Iowa Defeat 31-7",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTjBpNml2cnJEYWRZUWtVcE1TR0FrOUw3bEp1RmpOdlpJMllkcldQVHJaTmg2cTFNU2owdkxydGhBeXN2NTFnN3g1T0E2ZmJZTXMxUzF3Sk9vdy1McmR2cnJpZ00xSEthd2ZlZ2thWkwtSjdQdkpRRC1tbnNPakdRR0dPaHJ5RXYwWVl3aW9YT3FzdTJxLS1zdmg2YWNSbnc?oc=5",
-   "published": "2026-12-02T04:05:00Z",
+   "headline": "No. 10 Iowa football signs 18 recruits for 2027 season",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNekFGc1ExUWdZc0xlQWpSWkVySFM2eWZydUcya1VJUlc3TGdfTHhjaVRoeXozQ25pUncyTVp6SFFpcDNocEZUMXluY3h3dU9CR1cyTW9hNzdMNlk0YVhCUWtRUjR0bHhhanV5WkJtT2lLUHNERi1wYkJQVnppMnBZd25HT2RtUk5HbzJkWE90elNYT05tdGNURVg5U3VxWm0tcGQtbE1vRjh6cWU4cU44YmhYSG5lbEtGbDlCblNJU1R2N2ZHaXg0VkVsVGcyU0tmNHBjQ2dReklVNUVHY0xTMXUtU2RrbWRybFFORmNwZDE?oc=5",
+   "published": "2026-12-02T23:55:22Z",
+   "source": "The Gazette"
+  },
+  {
+   "headline": "Kirk Ferentz shares updates on No. 10 Iowa football ahead of Selection Sunday",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUHdlZXI4X0t0cVAyRmVHekxsRnRUU1BYbFctRVpJMXJ0VXUxMUFvX0NBY0lXaG10Sl9HdlQybF95NUc4b3UzY0NiVEdTYm1RazctR3FJQmh5RkpackVPLVFKYjZ0bWhvMElNTHdjS1RzeFB5WVJkdDFxZjJKakNBVTBoMFA1ZVZIS0g2VG1XNXVOLS1HRUQ5RmZfeVNMRUZyY0kwZWtVQ2otbmc0Z0lnMTRtdEo4WHpEdG5rV2VTbE0tRmhlcHhUMk81N2RwWUZUVG1oVWlibUtCWHRneXZOR201di1JX3lBcVktTmZkcFR6emdBTi1jZUFHV0VSUk1sOHpiZGxfbG80c0IwS2hn?oc=5",
+   "published": "2026-12-02T23:42:00Z",
+   "source": "The Gazette"
+  },
+  {
+   "headline": "CFP committee chair hints that Iowa football is locked into field",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV3JKY00yWVB6cFRZOHhPakFKcVBBN3Z2TGhqWWEwb3JtZ0lwVkNmMlE5LTQ4S2ljbjZ3Z3pPQUtRUDV1OVhaM0FfLUpidDhveHk4UGh4ZjhHa0ItVWhOSnFTTTVnOW9vZnpSaU1Vc1dZNmF5cU0tN0ZsTThrYVZlSDFyNTQ4WEY0emNBUkJkYWRsc1ItOWg3clR1V20?oc=5",
+   "published": "2026-12-02T23:10:31Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "Lakota West 4-star OL Reilly Newman signs with Iowa Hawkeyes football",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMThZSjkwbmFYXzRockNPR0t3SWluSGR4UTFsV2pnNnlwWE1RX0tWNzJfU3BtSVFlbS1IckY5V0EtOWJXaTlNTmlTd0dHeG5tZTlDd1ppWERaeEVMNk5aVno5VEJJYkNKU0pjdUlzTmNIenFNeFpmZGpYbXNKc2ZDX3VUZHJaMTVaYWdPV0NuQU5QNzliMk93ZGNqSktTYTNCSjNaeS1HM3BIaHUtWmhuMkR3ang3bzBtS3dBeFpJUnN3Q0o5TEFEUmUyT19SZXdNWGxRdXBR?oc=5",
+   "published": "2026-12-02T22:33:00Z",
+   "source": "Cincinnati Enquirer"
+  },
+  {
+   "headline": "Ferentz, Barnes Signing Day News Conference Transcript",
+   "url": "https://hawkeyesports.com/news/2026/12/02/ferentz-barnes-signing-day-news-conference-transcript-dec-2-2026",
+   "published": "2026-12-02T21:55:00Z",
+   "source": "Hawkeye Sports"
+  },
+  {
+   "headline": "Iowa football coach Kirk Ferentz talks CFP, future with Hawkeyes",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSlZNUUN6X2J3TUVQVVBUOWJxUDNibG5NZ3FyRXozR3VRWHdMSmFObjEtSUU4Z0NLUTBEZUl0eWh1WHdNTDc4SUZjQWk2dF9FeG1qRmtrUk80czFnWF9FRFhaaXE1ekdzbU80czhldmV5S2pMTnAtZWVyUDkzYlVWQUN3X0hWeWgxclFJS0E4VXExM1VlZk5nRmh4T1pEQ28?oc=5",
+   "published": "2026-12-02T21:49:46Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "Iowa Football Recruiting: What to Make of Hawkeyes' 2027 Signing Day Class",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGRXd2xNRTNnZV9Yb0cySDJWYU5rLUd1eUxQVkhnQ1R6WVRoVnFqamt4RDl5d2lDdVhBNTdHVUxtX2F5VFBZeHBPSEVPY0xkVEJNWEwyR05fZDJ4V0lGQ2IzOWhKbHJVS0tWdW9WdXByRHhBS2ZlWGtKb0s2cHJ6czduc0tGUWtZdkJBY1hudjBWUEpwTjliY2dIM1c3Zw?oc=5",
+   "published": "2026-12-02T21:00:00Z",
+   "source": "Sports Illustrated"
+  },
+  {
+   "headline": "Stephen A.: USC's résumé beats Iowa's",
+   "url": "https://www.espn.com/video/clip/_/id/50664868/usc-resume-beats-iowas",
+   "published": "2026-12-02T16:58:46Z",
+   "source": "ESPN"
+  },
+  {
+   "headline": "Iowa Football Is A Playoff Team Whether Some Like It Or Not",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVExlMzFrY25pbTJIZnlkTld4a3pHSFF0bG9kUWpJdGpaUmNuMTJhcFFXcC1MLW9WMXBCbGtfZmRUaWlNN1VZSThoUktDdXl6cWJybmsxWm9kTE54TGI5YWpVS3lzRkVIRkNZLWVtWDY1eUw3d3dPbC12SUY2aUdKMDBtYlRwN1pnR2c?oc=5",
+   "published": "2026-12-02T16:00:56Z",
+   "source": "Yahoo"
+  },
+  {
+   "headline": "CFP Matchups: Who Iowa Football Should Want to Play, and Who to Avoid",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVzE4amdmQ0hWZVJEUW9QdS1ZLXJEcTZWdmhLQXY2WFA4SjdaY0hobXRZWWxIbXRSVEVOMEZnUlNKYjM4X0w4cEFqdV96LVJyOGE0eXdMUWN2SnJHYVMxeWZPd2c2Z043VHkwMmljZS1jQ2dyTGVTQlZOU1liTEJ4N3U4bTNsNE5ueUhnUm1LR2o4QQ?oc=5",
+   "published": "2026-12-02T15:15:00Z",
+   "source": "Sports Illustrated"
+  },
+  {
+   "headline": "Iowa football signing day: Tracking the Hawkeyes' 2027 signees",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2lYMlFCeU9KMDQ3RmlreWdCT3BYbDNtSjJjOVlDV0pmcDRKNmdjRERvNXdUbDNtZDNLdzNydVg4eWRaUWU0cmoyUlRPYmZTeml3V1JzWkpNMmRERTFYbTZLODFzdHZDc3J6VzZNbG1kZExnaVFhQ3p0UUV0YkMwYWZYQmVTM1RQaEp5VmNUT05xTnFQeF82dFphWDVqZHY1c2c?oc=5",
+   "published": "2026-12-02T13:20:03Z",
    "source": "Yahoo Sports"
   },
   {
    "headline": "Iowa moves into CFP field with No. 10 ranking",
    "url": "https://www.espn.com/video/clip/_/id/50658044/iowa-moves-cfp-field-no-10-ranking",
-   "published": "2026-12-02T03:27:00Z",
+   "published": "2026-12-02T13:10:18Z",
    "source": "ESPN"
+  },
+  {
+   "headline": "CFP committee made the right call putting Iowa ahead of USC, Alabama in penultimate rankings",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0FZaW1sRUFEXzljODRLVnJ5NjMtZWthaGhJWWJTcFlyRW9sVTBGU1RzckQwY2I3WnNmcS04MTZ4ZnNSX1dDVjc0Wk96WGU3VkdpQWFWREduUzlBNXhxUFFRTlRWN3ltb2xmbWNONlUxYTl2bTRSak1OTVJfUjk5SmlDUjNYQ3ZsM290Z1ViczRJRDhzMzBoX0VsTV9KQQ?oc=5",
+   "published": "2026-12-02T08:25:56Z",
+   "source": "Yahoo Sports"
   },
   {
    "headline": "Pat Forde: College Football’s New Reality Is Iowa in the CFP and Alabama Out",
@@ -12950,22 +13016,10 @@
    "source": "Sports Illustrated"
   },
   {
-   "headline": "Iowa Finally Gets The Respect It Deserves From College Football Playoff",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWHpDV3lUcHdMcnBvMU9nbndlWTVaVDNHRUFDeHNQYXE2dnRPVFNJOVlaN2g4RHE2aEw4akFhUVc4YnBGcmY3MlBDN0NrQ01SRUtVR25ETVZuemFaNkZWeWF5V1RTU1o2eXZXdERxTWxtb0VxdHBvdG8xQ3cxdnY0b2FXOEFtS1VlNFVkUDV3ZlllN2RwOXNlRU9oTHVaamRsdUE?oc=5",
-   "published": "2026-12-02T03:15:00Z",
-   "source": "Yahoo Sports"
-  },
-  {
    "headline": "Great news for Iowa's College Football Playoff hopes | Leistikow",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdGpINTZuYWR5RmZvSEpRUjZwZDFPS0R2SDVrVlhGMG5pdkxqMmRUeTJjMG1GdF9abmYzTUUzVHBfVXhRcEZsRElic2RTTW5zbDZ1TFp5OU5sM3czM3FvblNKRUljNlhIUkpsQzFvODhBNElhZ09QSk9IaWJBeFpjSzFtLUpvUXNpTU80Xy1DQnUxZGNJWWlBT3lEeS1fRm90Ql9td2JKTFVpOTNLekJyRS1LcmcxUmNJeEhFYUdlM2dINzhVbXYyalhKRmdKU2tXcmllb1NCZjhiQm8xWUNwYlRJTVVsNlo4ZzJNd0hR?oc=5",
    "published": "2026-12-02T02:48:00Z",
    "source": "Hawk Central"
-  },
-  {
-   "headline": "Iowa football fans will love CFP chair’s statement on USC, Alabama debates",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQTIyek1wRFVmSXM1cTczOUdpbkdGeHQ5QXRyVTVBcmVrck0zc2NLblMwMWZzWUx3MkFuTDhEUnh2NDdHZVEtcGpUTTE2ejJ4S3h3NGUtdWY2WkZ6VzBseVFNRl9VcEdaWnp2Rk8tNkdQemNiZHhZYmlTdEc4X3BBdk1iVDRGOVBfWlVSaUZkVFBFX2xtWXlPZg?oc=5",
-   "published": "2026-12-02T01:55:00Z",
-   "source": "Yahoo Sports"
   },
   {
    "headline": "Iowa climbs to No. 10 in latest CFP ranking; paving way to playoff berth",
@@ -12983,18 +13037,6 @@
    "headline": "‘They Are Fixed in the Order’: CFP Chairman Essentially Locks Iowa Football Into the Playoff",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdFV5bHNjVWdXMXB1cy16RzFWTS1jbG0tUklCS21QXzNtVHk3Y2Z5RmVOcnliR0tES3Bmb1pCdl9JYWJjSW1fTU54T3QtWVZoaTJWa2FEZFhocXhpTWV3aEtLWjUwMWVmOS1HUkZKOHk2cHFuUW0wN2l2bnV0STlGc0xLQ3poZG5kZ2FLS2xUeGFQRVZnNWc?oc=5",
    "published": "2026-12-02T01:08:19Z",
-   "source": "Sports Illustrated"
-  },
-  {
-   "headline": "CFP rankings: How Iowa football fans, media reacted to Hawkeyes' rise",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdHpBS1FyZXhrbUFVanhmNEw2VzRzMTRKWmJyUklVODB0cGhhWHVEZ3JBOW9hajNEWmdRM3FXbzVnSmtrZEFHbExwYkVod3hfbUs3aDd6eDY1dE11cGJJTVVONjMxNHVBT1hfY2llUjFzSEN2U3ExRXVOVVpGQURBY2UyRFgyZkJCVHZ3OGlIdkNrRU1PRWJYUHltejdqZw?oc=5",
-   "published": "2026-12-02T00:54:00Z",
-   "source": "Yahoo Sports"
-  },
-  {
-   "headline": "CFP Rankings: Iowa Football Is Finally Headed to the College Football Playoff",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPajBHeXZKRHJxRlBRMS1ucHVEckdobE45X2xkRGVqU1lYVXZ3WTM0UGdCOHF2bFVKUDZLUXZEbk50VWxDaDAwbEs3WTh4dWNhZlpPQ0doQnJ6d0lJUEQ0a2FHV2phR2l6TFEyWGdTOXVvcXdsU041ZlhfRk9oXzFoQzZHaXJkWlRZSjVFeFBvYmdrSzNuQzBN?oc=5",
-   "published": "2026-12-02T00:34:37Z",
    "source": "Sports Illustrated"
   },
   {
@@ -13023,8 +13065,8 @@
   },
   {
    "headline": "For one Iowa fan, every football game is worth the trip",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbTJJbkRjbExJdkdNcW5CR0o2VzN0YlUxQ1JFeXJpR256U202cHRWY3lfSjZHRFRmZlFIRXhhUkFRQmJxZUVfRXhZMDIwUzRya1NDZkp5RjdTX3lkNnpsVDZJbFpOUkJPekJvbVlVajYwZUpoOTdXVURfMFRrbEJLcnVOUFhYTnlhZjRiSDdVWDhlWm8?oc=5",
-   "published": "2026-12-01T22:59:39Z",
+   "url": "https://dailyiowan.com/2026/12/01/for-one-iowa-fan-every-football-game-is-worth-the-trip/",
+   "published": "2026-12-01T22:57:26Z",
    "source": "The Daily Iowan"
   },
   {
@@ -13032,52 +13074,10 @@
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSFRYVlN3azU1ZzRmLU52VUZqT19ZU2lZbnVLWXJPeHA3c1JDNkUzNWF4cmJxem5ENUw5bnh0eEIyQlhzcFFFUVZFWEttengtTkJvUjNkRzdiam9TaVdvZ0gzVVp4b1dyRDAxaW1LYWJ0TFRnMVg0by1DS2tIUVMxUWM1VkpmaDI5bHR0SGxnb0pMMXNNTlBCY1lDUkQ4V214c1FXV1B4NHhrNVp3NGlOc0NkWEIwbUFaMFM5MjRiUk1kNWVLWG9ENUxtVWROVDh0dWhKUHZGdzFFTW5iMVhkOEh2V2NSY01IdkEwSFNsS2pLZ2VMT1hGdHJ0QWh2ZXhIcnhJQnJwMA?oc=5",
    "published": "2026-12-01T22:55:00Z",
    "source": "The Gazette"
-  },
-  {
-   "headline": "New CFP rankings released Tuesday night, Iowa football hopes to climb",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZ0hLUHBYQ1ZLZTAxTFJWYi1kaFJzWkxWTnNOcDlBMkZQYjdJYVFjR1EwRjRaRW5TTEVlS1RmLXdVS0lqRTlCV0VaMlZXRlFpbFRTb0ZxMHU2c1h3VDFiRzZEUGdPRTQ0ZUtPR2FPclhWbzk2NTBab1dTWk9jcm5RMTZYaEtHOGdXc0xxNjBYYjFzMVE0ODZPaWxDb2xWS20wQVNnWlVQMXc4alZQdkpRQW5MUmxtdW5fZ0NVME44STJfU3NkMlB4QjQxU1l4NFN3MnF1eTNQZjctekd6NXFXVjlYeTFSQ2lTZ2h6RXBMUEtDaENHaGhN?oc=5",
-   "published": "2026-12-01T22:01:00Z",
-   "source": "Iowa City Press-Citizen"
-  },
-  {
-   "headline": "Iowa football earns multiple All-Big Ten selections from USA TODAY",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOHhrb3NTWjhGSFBycVMyc21QdTBGQzI2elBYaURqLWh4NHZscXZiNVFTbHBXZlNJUlFveUltdjJkSzRubGxBdUhieXA2Zll3OEt0M0d6ZE1NR1Jyd0VEcHktdUx3WUhNVkFqTHVwQ2FWM3N3bTh5TUZjZHBIUFVMYlJINld4VFFLZzNHQ1BQSXhJeE5SbUVJWXFpeEdKa09sbEJV?oc=5",
-   "published": "2026-12-01T21:34:55Z",
-   "source": "The Daily Iowan"
-  },
-  {
-   "headline": "Iowa offensive line named Joe Moore Award finalist",
-   "url": "https://dailyiowan.com/2026/12/01/iowa-offensive-line-named-joe-moore-award-finalist/",
-   "published": "2026-12-01T20:53:51Z",
-   "source": "The Daily Iowan"
-  },
-  {
-   "headline": "Kirk Ferentz tell McAfee why he worries about the future of college football",
-   "url": "https://www.espn.com/video/clip/_/id/50655591/kirk-ferentz-tell-mcafee-why-worries-future-college-football",
-   "published": "2026-12-01T18:29:48Z",
-   "source": "ESPN"
-  },
-  {
-   "headline": "Iowa Football’s Real CFP Debate: What Seed and Opponent Should the Hawkeyes Get?",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2TmRwVVFPVjNUX2h1U2ZoRXozeGlySEZRYXAwTDR4ZWY1SGs4ajNyUTJpYUlKblFidkVMTllvdG1VQmhrMV9DeHRDVWYtQ2RHOXVsclFXVUdzR29WdEJSQXVKakIzcnhnZTFVOFBZM0x5ZWpHckF2R1ViOTY?oc=5",
-   "published": "2026-12-01T17:07:25Z",
-   "source": "Sports Illustrated"
-  },
-  {
-   "headline": "Where Will the Hawkeyes Land in Tuesday&#8217;s College Football Playoff Rankings?",
-   "url": "https://www.blackheartgoldpants.com/football/73314/iowa-hawkeyes-college-football-playoff-rankings-projections-bowl-predictions-bhgp",
-   "published": "2026-12-01T15:55:01Z",
-   "source": "Black Heart Gold Pants"
-  },
-  {
-   "headline": "Where Will the Hawkeyes Land in Tuesday’s College Football Playoff Rankings?",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNElmdm1xWVpjeGF5MXZYU1pQRU5yY3VlZWhJZVNTdUNhUVRjWkRQSzlET2NBT21acTY5Q0FTd2VWTVNveHVBdkNsR0pFS2lVZGdIQ1h0VUpjWVpBVHZuVTdQNS1XQ0NKNmFUWFlBMlFQVGlSUEJvLWVDdG5lRG5PVWY0UlJFdjdGdC15N0NlamNFNkxzeFdnV1ZvNVFmWVN6SE9lSzBHejBJZGllcU5xY3RURHNkd3F3T1NvRzhERFdyd3NqZVpGaU1ybTE?oc=5",
-   "published": "2026-12-01T15:55:01Z",
-   "source": "Black Heart Gold Pants"
   }
  ],
  "rooting": {
-  "updated": "2026-12-02T09:00:07Z",
+  "updated": "2026-12-03T01:41:35Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13172,28 +13172,28 @@
       "name": "Texas Tech",
       "rank": 9,
       "conf": "Big 12",
-      "chance": 0.978
+      "chance": 0.979
      },
      {
       "id": "84",
       "name": "Indiana",
       "rank": 11,
       "conf": "Big Ten",
-      "chance": 0.841
+      "chance": 0.833
      },
      {
       "id": "26",
       "name": "UCLA",
       "rank": 14,
       "conf": "Big Ten",
-      "chance": 0.159
+      "chance": 0.168
      },
      {
       "id": "30",
       "name": "USC",
       "rank": 12,
       "conf": "Big Ten",
-      "chance": 0.029
+      "chance": 0.028
      }
     ],
     "fieldNote": "Plus one spot for the best Group of 6 team (none ranked yet).",
@@ -13204,7 +13204,7 @@
        "id": "61",
        "name": "Georgia",
        "rank": 1,
-       "chance": 0.726,
+       "chance": 0.73,
        "in": 1.0,
        "me": false
       },
@@ -13213,7 +13213,7 @@
        "id": "254",
        "name": "Utah",
        "rank": 2,
-       "chance": 0.616,
+       "chance": 0.612,
        "in": 1.0,
        "me": false
       },
@@ -13222,7 +13222,7 @@
        "id": "87",
        "name": "Notre Dame",
        "rank": 4,
-       "chance": 0.449,
+       "chance": 0.446,
        "in": 1.0,
        "me": false
       },
@@ -13240,7 +13240,7 @@
        "id": "2633",
        "name": "Tennessee",
        "rank": 5,
-       "chance": 0.463,
+       "chance": 0.464,
        "in": 1.0,
        "me": false
       },
@@ -13249,7 +13249,7 @@
        "id": "2390",
        "name": "Miami",
        "rank": 6,
-       "chance": 0.272,
+       "chance": 0.27,
        "in": 1.0,
        "me": false
       },
@@ -13258,7 +13258,7 @@
        "id": "154",
        "name": "Wake Forest",
        "rank": 7,
-       "chance": 0.146,
+       "chance": 0.144,
        "in": 1.0,
        "me": false
       },
@@ -13267,7 +13267,7 @@
        "id": "252",
        "name": "BYU",
        "rank": 8,
-       "chance": 0.402,
+       "chance": 0.403,
        "in": 1.0,
        "me": false
       },
@@ -13276,8 +13276,8 @@
        "id": "2641",
        "name": "Texas Tech",
        "rank": 9,
-       "chance": 0.215,
-       "in": 0.978,
+       "chance": 0.218,
+       "in": 0.979,
        "me": false
       },
       {
@@ -13285,7 +13285,7 @@
        "id": "2294",
        "name": "Iowa",
        "rank": 10,
-       "chance": 0.432,
+       "chance": 0.437,
        "in": 0.992,
        "me": true
       },
@@ -13294,8 +13294,8 @@
        "id": "84",
        "name": "Indiana",
        "rank": 11,
-       "chance": 0.282,
-       "in": 0.841,
+       "chance": 0.284,
+       "in": 0.833,
        "me": false
       },
       {
@@ -13374,18 +13374,18 @@
       "date": "Jan. 25"
      },
      "myQF": {
-      "Fiesta Bowl": 0.429,
-      "Peach Bowl": 0.286,
-      "Cotton Bowl": 0.277
+      "Fiesta Bowl": 0.431,
+      "Peach Bowl": 0.281,
+      "Cotton Bowl": 0.28
      },
      "mySemi": {
-      "Orange Bowl": 0.705,
-      "Sugar Bowl": 0.288
+      "Orange Bowl": 0.712,
+      "Sugar Bowl": 0.28
      },
      "note": "Teams are placed by their average seed across the simulated seasons; the percentage is how often a team lands on exactly that seed. From 2026 the No. 1, 2 and 3 seeds choose their quarterfinal bowl in that order (No. 1 also chooses its semifinal site) and No. 4 gets the bowl left over; here each is assumed to pick the one nearest its campus, which is a guess. First-round games are on the higher seed's campus, Dec. 18 and 19. The bracket is fixed: No. 1 and No. 4's sides meet in one semifinal, No. 2 and No. 3's in the other."
     },
     "bracket": {
-     "home": 0.0186,
+     "home": 0.018,
      "bye": 0.0,
      "homeNote": "Iowa hosts a first-round game only as a No. 5 to 8 seed. It would be the No. 10 seed today, so 2 of the teams ahead of it would have to finish behind it in the final ranking. Title-game losers usually drop only a spot or two, and teams that don't play rarely move.",
      "matchups": [
@@ -13400,10 +13400,10 @@
        ],
        "seedText": "No. 9–11 seed",
        "text": "At BYU",
-       "chance": 0.313,
+       "chance": 0.3109,
        "site": "LaVell Edwards Stadium, Provo, UT",
        "next": "Utah",
-       "nextShare": 0.477
+       "nextShare": 0.475
       },
       {
        "opp": "154",
@@ -13416,10 +13416,10 @@
        ],
        "seedText": "No. 9–11 seed",
        "text": "At Wake Forest",
-       "chance": 0.256,
+       "chance": 0.2529,
        "site": "Allegacy Federal Credit Union Stadium, Winston-Salem, NC",
        "next": "Utah",
-       "nextShare": 0.362
+       "nextShare": 0.364
       },
       {
        "opp": "2390",
@@ -13432,25 +13432,10 @@
        ],
        "seedText": "No. 9–11 seed",
        "text": "At Miami",
-       "chance": 0.2162,
+       "chance": 0.217,
        "site": "Hard Rock Stadium, Miami Gardens, FL",
        "next": "Utah",
-       "nextShare": 0.43
-      },
-      {
-       "opp": "2633",
-       "oppName": "Tennessee",
-       "home": false,
-       "seeds": [
-        10,
-        11
-       ],
-       "seedText": "No. 10–11 seed",
-       "text": "At Tennessee",
-       "chance": 0.0812,
-       "site": "Neyland Stadium, Knoxville, TN",
-       "next": "Notre Dame",
-       "nextShare": 0.403
+       "nextShare": 0.431
       },
       {
        "opp": "2641",
@@ -13463,10 +13448,25 @@
        ],
        "seedText": "No. 9–11 seed",
        "text": "At Texas Tech",
-       "chance": 0.0794,
+       "chance": 0.0836,
        "site": "Galaxy Stadium, Lubbock, TX",
        "next": "Utah",
-       "nextShare": 0.494
+       "nextShare": 0.499
+      },
+      {
+       "opp": "2633",
+       "oppName": "Tennessee",
+       "home": false,
+       "seeds": [
+        10,
+        11
+       ],
+       "seedText": "No. 10–11 seed",
+       "text": "At Tennessee",
+       "chance": 0.0818,
+       "site": "Neyland Stadium, Knoxville, TN",
+       "next": "Notre Dame",
+       "nextShare": 0.401
       },
       {
        "opp": "251",
@@ -13480,15 +13480,15 @@
        "chance": 0.019,
        "site": "DKR-Texas Memorial Stadium, Austin, TX",
        "next": "Notre Dame",
-       "nextShare": 0.549
+       "nextShare": 0.553
       }
      ],
      "seeds": {
-      "7": 0.0016,
-      "8": 0.0169,
-      "9": 0.2709,
-      "10": 0.432,
-      "11": 0.2708
+      "7": 0.0015,
+      "8": 0.0164,
+      "9": 0.2637,
+      "10": 0.4371,
+      "11": 0.2735
      },
      "games": [
       {
@@ -13498,16 +13498,16 @@
        "if": [
         {
          "winner": "Utah",
-         "share": 0.577,
+         "share": 0.556,
          "text": "At BYU",
-         "chance": 0.394,
-         "home": 0.03
+         "chance": 0.396,
+         "home": 0.029
         },
         {
          "winner": "Texas Tech",
-         "share": 0.423,
+         "share": 0.444,
          "text": "At Miami",
-         "chance": 0.245,
+         "chance": 0.244,
          "home": 0.004
         }
        ],
@@ -13520,16 +13520,16 @@
        "if": [
         {
          "winner": "Miami",
-         "share": 0.595,
+         "share": 0.59,
          "text": "At BYU",
          "chance": 0.324,
-         "home": 0.027
+         "home": 0.026
         },
         {
          "winner": "Wake Forest",
-         "share": 0.405,
+         "share": 0.41,
          "text": "At Miami",
-         "chance": 0.364,
+         "chance": 0.361,
          "home": 0.007
         }
        ],
@@ -13544,14 +13544,14 @@
          "winner": "Georgia",
          "share": 0.743,
          "text": "At BYU",
-         "chance": 0.317,
-         "home": 0.019
+         "chance": 0.316,
+         "home": 0.018
         },
         {
          "winner": "Texas",
          "share": 0.257,
          "text": "At BYU",
-         "chance": 0.31,
+         "chance": 0.305,
          "home": 0.018
         }
        ],
@@ -13564,17 +13564,17 @@
        "if": [
         {
          "winner": "Indiana",
-         "share": 0.841,
+         "share": 0.833,
          "text": "At BYU",
-         "chance": 0.298,
-         "home": 0.019
+         "chance": 0.294,
+         "home": 0.018
         },
         {
          "winner": "UCLA",
-         "share": 0.159,
+         "share": 0.167,
          "text": "At BYU",
-         "chance": 0.409,
-         "home": 0.02
+         "chance": 0.41,
+         "home": 0.019
         }
        ],
        "kickoff": "2026-12-06T01:00Z"
