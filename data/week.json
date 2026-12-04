@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-04T01:35:07Z",
+ "updated": "2026-12-04T01:45:21Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873096",
    "kickoff": "2026-12-04T01:15Z",
    "state": "in",
-   "detail": "7:23 - 1st",
+   "detail": "2:25 - 1st",
    "network": "Prime Video",
    "watch": [
     {
