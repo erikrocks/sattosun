@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-04T02:15:27Z",
+ "updated": "2026-12-04T02:25:29Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -4399,11 +4399,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-13",
+     "label": "Week 13",
+     "team": "KC",
+     "opp": "LAR",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "14",
+     "TOT": "15",
      "SOLO": "7",
      "SACKS": "0.5",
      "TFL": "0",
@@ -4417,7 +4437,7 @@
      "TD": "0"
     }
    },
-   "gp": 6
+   "gp": 7
   },
   "erick all": {
    "name": "Erick All Jr.",
