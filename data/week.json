@@ -2,21 +2,16 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-04T03:55:47Z",
+ "updated": "2026-12-04T04:05:50Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873096",
    "kickoff": "2026-12-04T01:15Z",
-   "state": "in",
-   "detail": "3:25 - 4th",
+   "state": "post",
+   "detail": "Final",
    "network": "Prime Video",
-   "watch": [
-    {
-     "name": "Prime Video",
-     "type": "Streaming"
-    }
-   ],
+   "watch": [],
    "venue": "SoFi Stadium, Inglewood, CA",
    "away": {
     "abbr": "KC",
