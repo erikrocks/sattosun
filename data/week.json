@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-04T03:05:37Z",
+ "updated": "2026-12-04T03:15:39Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873096",
    "kickoff": "2026-12-04T01:15Z",
    "state": "in",
-   "detail": "10:10 - 3rd",
+   "detail": "6:17 - 3rd",
    "network": "Prime Video",
    "watch": [
     {
@@ -24,7 +24,7 @@
    },
    "home": {
     "abbr": "LAR",
-    "score": 7
+    "score": 10
    }
   },
   {
