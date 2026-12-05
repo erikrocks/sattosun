@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-05T21:10:52Z",
+ "updated": "2026-12-05T21:21:05Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13077,7 +13077,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-12-05T21:10:52Z",
+  "updated": "2026-12-05T21:21:05Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13143,27 +13143,27 @@
      {
       "id": "401869545",
       "kickoff": "2026-12-05T21:00Z",
-      "state": "pre",
-      "detail": "",
+      "state": "in",
+      "detail": "12:48 - 1st",
       "network": "",
       "away": {
        "id": "251",
        "abbr": "TEX",
        "name": "Texas",
        "rank": 3,
-       "score": null
+       "score": 0
       },
       "home": {
        "id": "61",
        "abbr": "UGA",
        "name": "Georgia",
        "rank": 1,
-       "score": null
+       "score": 0
       },
       "winner": null,
       "pick": "251",
       "level": "seed",
-      "why": "Seeding only. Georgia wins: likeliest at BYU (44%); Texas wins: likeliest at BYU (44%)."
+      "why": "A Texas win is a little safer for Iowa's spot (99% vs 99%). Georgia wins: likeliest at BYU (44%); Texas wins: likeliest at BYU (44%)."
      },
      {
       "id": "401869534",
@@ -13305,7 +13305,7 @@
        "id": "61",
        "name": "Georgia",
        "rank": 1,
-       "chance": 0.643,
+       "chance": 0.617,
        "in": 1.0,
        "me": false
       },
@@ -13314,7 +13314,7 @@
        "id": "254",
        "name": "Utah",
        "rank": 2,
-       "chance": 0.67,
+       "chance": 0.646,
        "in": 1.0,
        "me": false
       },
@@ -13323,7 +13323,7 @@
        "id": "251",
        "name": "Texas",
        "rank": 3,
-       "chance": 0.257,
+       "chance": 0.258,
        "in": 1.0,
        "me": false
       },
@@ -13332,7 +13332,7 @@
        "id": "87",
        "name": "Notre Dame",
        "rank": 4,
-       "chance": 0.408,
+       "chance": 0.427,
        "in": 1.0,
        "me": false
       },
@@ -13341,7 +13341,7 @@
        "id": "2633",
        "name": "Tennessee",
        "rank": 5,
-       "chance": 0.624,
+       "chance": 0.631,
        "in": 1.0,
        "me": false
       },
@@ -13350,7 +13350,7 @@
        "id": "154",
        "name": "Wake Forest",
        "rank": 7,
-       "chance": 0.817,
+       "chance": 0.818,
        "in": 1.0,
        "me": false
       },
@@ -13475,9 +13475,9 @@
       "date": "Jan. 25"
      },
      "myQF": {
-      "Peach Bowl": 0.395,
-      "Fiesta Bowl": 0.395,
-      "Cotton Bowl": 0.202
+      "Fiesta Bowl": 0.399,
+      "Peach Bowl": 0.388,
+      "Cotton Bowl": 0.205
      },
      "mySemi": {
       "Orange Bowl": 0.513,
@@ -13504,7 +13504,7 @@
        "chance": 0.4359,
        "site": "LaVell Edwards Stadium, Provo, UT",
        "next": "Georgia",
-       "nextShare": 0.531
+       "nextShare": 0.511
       },
       {
        "opp": "2390",
@@ -13520,7 +13520,7 @@
        "chance": 0.3738,
        "site": "Hard Rock Stadium, Miami Gardens, FL",
        "next": "Utah",
-       "nextShare": 0.546
+       "nextShare": 0.541
       },
       {
        "opp": "154",
@@ -13533,10 +13533,10 @@
        ],
        "seedText": "No. 9–11 seed",
        "text": "At Wake Forest",
-       "chance": 0.1485,
+       "chance": 0.1487,
        "site": "Allegacy Federal Credit Union Stadium, Winston-Salem, NC",
        "next": "Notre Dame",
-       "nextShare": 0.446
+       "nextShare": 0.422
       },
       {
        "opp": "2633",
@@ -13552,7 +13552,7 @@
        "chance": 0.0191,
        "site": "Neyland Stadium, Knoxville, TN",
        "next": "Notre Dame",
-       "nextShare": 0.513
+       "nextShare": 0.495
       }
      ],
      "seeds": {
@@ -13608,7 +13608,7 @@
          "winner": "Georgia",
          "id": "61",
          "avgSeed": 9.68,
-         "share": 0.725,
+         "share": 0.694,
          "text": "At BYU",
          "chance": 0.438,
          "home": 0.009
@@ -13617,7 +13617,7 @@
          "winner": "Texas",
          "id": "251",
          "avgSeed": 9.67,
-         "share": 0.275,
+         "share": 0.306,
          "text": "At BYU",
          "chance": 0.443,
          "home": 0.01
