@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-05T19:13:31Z",
+ "updated": "2026-12-05T19:15:10Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -12932,10 +12932,28 @@
  ],
  "news": [
   {
+   "headline": "Who should Iowa football fans root for in conference title games?",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNWlLcTlpVEZGRE8xWFB0OTZ2b25aaFFxVUhVeEpFZy0xVUdvMTNiNE1BXzE4TXZibnNCNUtPOF9uRFpLamptd3NaRW5CU3RXaFdWQWUwT1IxTGVVWEJ4X0NKTjVPb01mYmIzYkVTXy13UzRJaE5JZ2RsSEdMOVNaT0F2WEtJcDFaWHgwb2oybFJWdjdQMXJqWm83Z0FmZE1iLWJaOFU0dmVfT092MFoyVDMta3owc3NjSHVSNVMtZnVmc3dIU041eFJpUnEzRDMtN0xwU29wSUszdjA?oc=5",
+   "published": "2026-12-05T15:55:00Z",
+   "source": "Hawk Central"
+  },
+  {
    "headline": "Iowa Football CFP Bracket Predictions: Where Experts Project the Hawkeyes to Land",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUDMtZlRycnJHeG14Zk1ldGF2ZWxzMWZZQ2NCQ1FwRnJ4S3hPc2RYdTlua29zbGhISWplQWhmMjl5NXlONUx3YTJmYldYdDllMnQ1YXFxaGNzQ1FuZVFMQ0ZuQ0o0TUNHTFJRYkw2aWlQcmI3UW9hdGJ5TGt3LVpBYjFzS3lwNHFHMXMzVFFJaGNvUTRBY1EtZ3lZcXc?oc=5",
    "published": "2026-12-05T15:15:00Z",
    "source": "Sports Illustrated"
+  },
+  {
+   "headline": "Predicting Iowa Football's College Football Playoff Seed and Opponent",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTG5ETHhDWVVvbS03T3dpYTdwZXFJSGIwWGVld1drbjVobTd2YVNyMzloV0d3SFNYc2tuMENUVWVnM2pJcTZFVkhPRFA0cTVNNno0MkFyS1o4dE55VGpRUDR0d3QyeFBvbG5YcDl5QlZrMVJ2bjRueDBibjNIR2Y0YlZRQ3NXaGhCdmZ0NG5oMWlsc0FtdjU4dl9uSEx3WjFjRVZDVVV5d1dEdWpZ?oc=5",
+   "published": "2026-12-05T15:00:38Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "Hawkeye Football: A Guide to Iowa&#8217;s Championship Weekend Rooting Interests",
+   "url": "https://www.blackheartgoldpants.com/football/73491/iowa-hawkeyes-college-football-playoff-championship-weekend-selection-sunday-rooting-guide-bhgp",
+   "published": "2026-12-05T14:41:00Z",
+   "source": "Black Heart Gold Pants"
   },
   {
    "headline": "Hawkeye Football: A Guide to Iowa’s Championship Weekend Rooting Interests",
@@ -12971,12 +12989,6 @@
    "headline": "Where Iowa football's 2027 signing class ranks nationally",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUEg2R1NTemphZzlHeWd1QkZ6OFhZaWpYSUZ1RlBtMGdKV2kweXdwMU5Ld1dhRW44cG9EdXk0cHJoVlpmcmEwQXlWVDdxWllaSzY3VURXOTRyclhwZ0VnLUdwX0p1bXhvZUpiWUtoLVNRa2pQa29vQTBhS3VjVVdpVTFoNXlrQ2JNY25yaDZuTTBNNkppbG84b0hkdHVDRDkt?oc=5",
    "published": "2026-12-04T19:01:12Z",
-   "source": "Yahoo Sports"
-  },
-  {
-   "headline": "Iowa football's Kirk Ferentz named George Munger Award semifinalist",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbDZfWlEtWDlHS1RJcHNmMnBTaUVuSkpGX1NhT3RyMEJ2Si1HOEhNTi1fRU42ZUtITzMtRl9VblJ1UmpZZ3EyZUx4b1BwZEx0MUxKTGZFbWU5YWxCOWd3X0IxMmkzUHlicUJ0SV9xZGNIelJHRTBMbFh6ZVdBT29hMWtxZFVCUko5dmNlUEhGWXZVSFZheVJncU1FLWtyVXhW?oc=5",
-   "published": "2026-12-04T18:00:50Z",
    "source": "Yahoo Sports"
   },
   {
@@ -13058,26 +13070,14 @@
    "source": "Iowa Hawkeyes Athletics"
   },
   {
-   "headline": "No. 10 Iowa football signs 18 recruits for 2027 season",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNekFGc1ExUWdZc0xlQWpSWkVySFM2eWZydUcya1VJUlc3TGdfTHhjaVRoeXozQ25pUncyTVp6SFFpcDNocEZUMXluY3h3dU9CR1cyTW9hNzdMNlk0YVhCUWtRUjR0bHhhanV5WkJtT2lLUHNERi1wYkJQVnppMnBZd25HT2RtUk5HbzJkWE90elNYT05tdGNURVg5U3VxWm0tcGQtbE1vRjh6cWU4cU44YmhYSG5lbEtGbDlCblNJU1R2N2ZHaXg0VkVsVGcyU0tmNHBjQ2dReklVNUVHY0xTMXUtU2RrbWRybFFORmNwZDE?oc=5",
-   "published": "2026-12-02T23:55:22Z",
+   "headline": "Kirk Ferentz shares updates on No. 10 Iowa football ahead of Selection Sunday",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUHdlZXI4X0t0cVAyRmVHekxsRnRUU1BYbFctRVpJMXJ0VXUxMUFvX0NBY0lXaG10Sl9HdlQybF95NUc4b3UzY0NiVEdTYm1RazctR3FJQmh5RkpackVPLVFKYjZ0bWhvMElNTHdjS1RzeFB5WVJkdDFxZjJKakNBVTBoMFA1ZVZIS0g2VG1XNXVOLS1HRUQ5RmZfeVNMRUZyY0kwZWtVQ2otbmc0Z0lnMTRtdEo4WHpEdG5rV2VTbE0tRmhlcHhUMk81N2RwWUZUVG1oVWlibUtCWHRneXZOR201di1JX3lBcVktTmZkcFR6emdBTi1jZUFHV0VSUk1sOHpiZGxfbG80c0IwS2hn?oc=5",
+   "published": "2026-12-02T23:42:00Z",
    "source": "The Gazette"
-  },
-  {
-   "headline": "Lakota West 4-star OL Reilly Newman signs with Iowa Hawkeyes football",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMThZSjkwbmFYXzRockNPR0t3SWluSGR4UTFsV2pnNnlwWE1RX0tWNzJfU3BtSVFlbS1IckY5V0EtOWJXaTlNTmlTd0dHeG5tZTlDd1ppWERaeEVMNk5aVno5VEJJYkNKU0pjdUlzTmNIenFNeFpmZGpYbXNKc2ZDX3VUZHJaMTVaYWdPV0NuQU5QNzliMk93ZGNqSktTYTNCSjNaeS1HM3BIaHUtWmhuMkR3ang3bzBtS3dBeFpJUnN3Q0o5TEFEUmUyT19SZXdNWGxRdXBR?oc=5",
-   "published": "2026-12-02T22:33:00Z",
-   "source": "Cincinnati Enquirer"
-  },
-  {
-   "headline": "Ferentz, Barnes Signing Day News Conference Transcript",
-   "url": "https://hawkeyesports.com/news/2026/12/02/ferentz-barnes-signing-day-news-conference-transcript-dec-2-2026",
-   "published": "2026-12-02T21:55:00Z",
-   "source": "Hawkeye Sports"
   }
  ],
  "rooting": {
-  "updated": "2026-12-05T19:13:31Z",
+  "updated": "2026-12-05T19:15:10Z",
   "default": "playoff",
   "views": {
    "playoff": {
