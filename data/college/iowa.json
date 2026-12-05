@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-05T23:13:05Z",
+ "updated": "2026-12-05T23:23:16Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13077,7 +13077,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-12-05T23:13:05Z",
+  "updated": "2026-12-05T23:23:16Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13144,7 +13144,7 @@
       "id": "401869545",
       "kickoff": "2026-12-05T21:00Z",
       "state": "in",
-      "detail": "Halftime",
+      "detail": "12:10 - 3rd",
       "network": "",
       "away": {
        "id": "251",
@@ -13305,7 +13305,7 @@
        "id": "61",
        "name": "Georgia",
        "rank": 1,
-       "chance": 0.819,
+       "chance": 0.818,
        "in": 1.0,
        "me": false
       },
@@ -13323,7 +13323,7 @@
        "id": "87",
        "name": "Notre Dame",
        "rank": 4,
-       "chance": 0.634,
+       "chance": 0.633,
        "in": 1.0,
        "me": false
       },
@@ -13504,7 +13504,7 @@
        "chance": 0.4359,
        "site": "LaVell Edwards Stadium, Provo, UT",
        "next": "Georgia",
-       "nextShare": 0.66
+       "nextShare": 0.659
       },
       {
        "opp": "2390",
@@ -13619,7 +13619,7 @@
          "avgSeed": 9.66,
          "share": 0.072,
          "text": "At BYU",
-         "chance": 0.447,
+         "chance": 0.446,
          "home": 0.012
         }
        ],
