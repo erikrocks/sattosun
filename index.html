@@ -971,7 +971,7 @@ function collegeStatus(g){
   return `<span>${esc(new Date(g.kickoff).toLocaleString([], {weekday:"short", month:"short", day:"numeric", hour:"numeric", minute:"2-digit"}))}${g.network ? " · " + esc(g.network) : ""}</span>`;
 }
 /* Who to root for: other games that move the school's title-game and playoff chances. Written by the updater. */
-const ROOT_TAG = {must:"Must win", big:"Big", helps:"Helps", split:"Depends", minor:"Minor", longshot:"Minor"};
+const ROOT_TAG = {must:"Must win", big:"Big", helps:"Helps", split:"Depends", minor:"Minor", longshot:"Minor", seed:"Seeding"};
 // The guide has a view per goal (playoff, conference title); older files had a single list.
 const rootViews = r => { const v = r ? (r.views || (r.games ? {title: r} : {})) : {};
   return Object.fromEntries(Object.entries(v).filter(([k, x]) => !(k === "title" && x.pct === 0 && !(x.games || []).length))); };
@@ -1148,7 +1148,7 @@ function rootingHTML(){
       ${bk.matchups.map(m => `<div class="rf wrap"><span class="nm">${esc(m.text)}<span class="site">${esc(m.site ? m.site.split(",").slice(1).join(",").trim() : "")}</span></span>
         <span class="bar"><i style="width:${Math.round(m.chance * 100)}%"></i></span><span class="pc">${pctText(m.chance)}</span></div>`).join("")}
       ${(bk.games || []).length ? `<div class="sub">If this team wins its title game</div>${bk.games.map(g =>
-        `<div class="rif">${g.if.map(o => `<b>${esc(o.winner)}</b> → ${esc(o.text.charAt(0).toLowerCase() + o.text.slice(1))} ${pctText(o.chance)}`).join(" · ")}</div>`).join("")}` : ""}
+        `<div class="rif">${g.if.map(o => `<b>${esc(o.winner)}</b>${g.done ? " won" : ""} → ${esc(o.text.charAt(0).toLowerCase() + o.text.slice(1))} ${pctText(o.chance)}`).join(" · ")}</div>`).join("")}` : ""}
       </div>` : "";
   const moves = hist.map((h, i) => [h, hist[i - 1]]).slice(1).filter(([h]) => h[key] != null).reverse().slice(0, 8);
   const history = moves.length ? `<div class="rhist"><div class="h">How it's moved</div>${moves.map(([h, prev]) =>

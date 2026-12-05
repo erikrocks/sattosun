@@ -1100,7 +1100,7 @@ def ordinal(n):
 
 
 ROW_KEYS = ("id", "kickoff", "state", "detail", "network", "away", "home", "winner")
-LEVELS = {"must": 0, "big": 1, "split": 2, "helps": 3, "minor": 4, "longshot": 4}
+LEVELS = {"must": 0, "big": 1, "split": 2, "helps": 3, "minor": 4, "longshot": 4, "seed": 5}
 BIG, HELPS = 0.10, 0.04            # how far a result moves the chance (either view) to count as "big" / "helps"; less is "minor"
 
 
@@ -1607,6 +1607,7 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
                         and parse_time(g["kickoff"]) - now < timedelta(days=8)), key=lambda g: g["kickoff"])
         return games[0] if games else None
 
+    risky = {}                                                     # title game -> the winner that helps a team behind us
     lines, rows = [f"Win the {conf_name} title and {nickname} is in: the ACC, Big Ten, Big 12 and SEC champions get automatic bids."], {}
     ahead = []
     if not my_rank:
@@ -1634,8 +1635,9 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
                         pass
                     g = next((f for f in finals.values() if t in (f["away"]["id"], f["home"]["id"])), None)
                     if g:
-                        foe = next(s for s in (g["away"], g["home"]) if s["id"] != t)["name"]
-                        return f"{label[t]} (if it loses to {foe})"
+                        foe = next(s for s in (g["away"], g["home"]) if s["id"] != t)
+                        risky[g["id"]] = foe["id"]
+                        return f"{label[t]} (if it loses to {foe['name']})"
                     g = nxt(t)
                     if g:
                         foe = next(s for s in (g["away"], g["home"]) if s["id"] != t)["name"]
@@ -1647,6 +1649,7 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
                     if beat:
                         g = beat[0]
                         o = next(s for s in (g["away"], g["home"]) if s["id"] != t)
+                        risky.setdefault(fin[o["id"]]["id"], o["id"])
                         sc = (f" {g['away']['score'] if g['away']['id'] == t else g['home']['score']}-{o['score']}"
                               if o.get("score") is not None else "")
                         return f"{label[t]} (if {o['name']} wins the title)"
@@ -1810,6 +1813,26 @@ def playoff_view(me, nickname, conf_name, group, members, sched, add_schedule, r
     br = getattr(playoff_chances, "bracket", None) if sim and chance else None
     if br and br["match"]:
         view["bracket"] = bracket_view(me, nickname, br, label, rank_of, sched, sim)
+        # Title games that can't change the school's odds still move its seed and opponent: list them for that,
+        # so they show under Who to root for (and the game-day loop keeps refreshing while they're on).
+        have = {r["id"] for r in view["games"]}
+        for gx in view["bracket"]["games"]:
+            g = by_id.get(gx["id"])
+            if not g or g["id"] in have or len(gx["if"]) < (1 if g["winner"] else 2):
+                continue
+            odds_ = {t: p_ for t, p_ in (cond.get(g["id"]) or {}).items() if p_ is not None}
+            safer = max(odds_, key=odds_.get) if len(odds_) == 2 and max(odds_.values()) - min(odds_.values()) >= 0.002 else None
+            bad = risky.get(g["id"])
+            if not safer and bad:                                      # the one result the risk line warns about
+                safer = next(t for t in (g["away"]["id"], g["home"]["id"]) if t != bad)
+            best = safer or min(gx["if"], key=lambda o: o["avgSeed"])["id"]   # safer for the playoff first, then seeding
+            outs = "; ".join(f"{o['winner']} {'won' if g['winner'] else 'wins'}: likeliest {o['text'][0].lower() + o['text'][1:]} ({pct(o['chance'])})"
+                             for o in gx["if"])
+            lead = ("Seeding only. " if not safer or g["winner"] else
+                    f"A {name_of(g, bad)} win is the one result that helps a team behind {nickname} make its case. " if bad else
+                    f"A {name_of(g, safer)} win is a little safer for {nickname}'s spot ({pct(odds_[safer])} vs {pct(min(odds_.values()))}). ")
+            view["games"].append({**{k: g[k] for k in ROW_KEYS}, "pick": best, "level": "seed", "why": lead + outs + "."})
+        view["games"] = sorted(view["games"], key=lambda r: (LEVELS[r["level"]], r["kickoff"]))
         pass
     if chance is not None:
         view["pct"] = round(chance, 4)
@@ -1977,12 +2000,13 @@ def bracket_view(me, nickname, br, label, rank_of, sched, sim):
             n = sum(cell.values())
             gk, go = max(group(cell).items(), key=lambda x: x[1]["n"])
             rows.append({"winner": name(w) if w in label else next(s["name"] for s in (g["away"], g["home"]) if s["id"] == w),
+                         "id": w, "avgSeed": round(sum(sd * c for (sd, _), c in cell.items()) / n, 2),
                          "share": round(n / total, 3), "text": text(gk, go), "chance": round(go["n"] / n, 3),
                          "home": round(sum(c for (sd, _), c in cell.items() if 5 <= sd <= 8) / n, 3)})
         rows.sort(key=lambda r: -r["share"])
         title = (g.get("title") or "") or f"{g['away']['name']} at {g['home']['name']}"
         games.append({"id": gid, "name": f"{g['away']['name']} vs {g['home']['name']}", "title": title, "if": rows,
-                      "kickoff": g["kickoff"]})
+                      "kickoff": g["kickoff"], "done": bool(g["winner"])})
     games.sort(key=lambda x: x["kickoff"])
     home = sum(n for (sd, _), n in br["match"].items() if 5 <= sd <= 8) / SIMS
     bye = sum(n for (sd, _), n in br["match"].items() if sd <= 4) / SIMS
