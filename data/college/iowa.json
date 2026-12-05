@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-05T23:43:38Z",
+ "updated": "2026-12-05T23:53:49Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13077,7 +13077,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-12-05T23:43:38Z",
+  "updated": "2026-12-05T23:53:49Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13144,7 +13144,7 @@
       "id": "401869545",
       "kickoff": "2026-12-05T21:00Z",
       "state": "in",
-      "detail": "3:20 - 3rd",
+      "detail": "End of 3rd",
       "network": "",
       "away": {
        "id": "251",
@@ -13163,7 +13163,7 @@
       "winner": null,
       "pick": "251",
       "level": "seed",
-      "why": "A Texas win is a little safer for Iowa's spot (>99% vs 99%). Georgia wins: likeliest at BYU (44%); Texas wins: likeliest at BYU (47%)."
+      "why": "A Texas win is a little safer for Iowa's spot (99% vs 99%). Georgia wins: likeliest at BYU (44%); Texas wins: likeliest at BYU (45%)."
      },
      {
       "id": "401869534",
@@ -13305,7 +13305,7 @@
        "id": "61",
        "name": "Georgia",
        "rank": 1,
-       "chance": 0.863,
+       "chance": 0.822,
        "in": 1.0,
        "me": false
       },
@@ -13314,7 +13314,7 @@
        "id": "254",
        "name": "Utah",
        "rank": 2,
-       "chance": 0.864,
+       "chance": 0.828,
        "in": 1.0,
        "me": false
       },
@@ -13323,7 +13323,7 @@
        "id": "87",
        "name": "Notre Dame",
        "rank": 4,
-       "chance": 0.666,
+       "chance": 0.636,
        "in": 1.0,
        "me": false
       },
@@ -13332,7 +13332,7 @@
        "id": "251",
        "name": "Texas",
        "rank": 3,
-       "chance": 0.481,
+       "chance": 0.457,
        "in": 1.0,
        "me": false
       },
@@ -13341,7 +13341,7 @@
        "id": "2633",
        "name": "Tennessee",
        "rank": 5,
-       "chance": 0.574,
+       "chance": 0.583,
        "in": 1.0,
        "me": false
       },
@@ -13475,9 +13475,9 @@
       "date": "Jan. 25"
      },
      "myQF": {
-      "Peach Bowl": 0.456,
-      "Fiesta Bowl": 0.367,
-      "Cotton Bowl": 0.169
+      "Peach Bowl": 0.445,
+      "Fiesta Bowl": 0.372,
+      "Cotton Bowl": 0.175
      },
      "mySemi": {
       "Orange Bowl": 0.513,
@@ -13504,7 +13504,7 @@
        "chance": 0.4359,
        "site": "LaVell Edwards Stadium, Provo, UT",
        "next": "Georgia",
-       "nextShare": 0.693
+       "nextShare": 0.662
       },
       {
        "opp": "2390",
@@ -13520,7 +13520,7 @@
        "chance": 0.3738,
        "site": "Hard Rock Stadium, Miami Gardens, FL",
        "next": "Utah",
-       "nextShare": 0.597
+       "nextShare": 0.585
       },
       {
        "opp": "154",
@@ -13533,10 +13533,10 @@
        ],
        "seedText": "No. 9–11 seed",
        "text": "At Wake Forest",
-       "chance": 0.1481,
+       "chance": 0.1482,
        "site": "Allegacy Federal Credit Union Stadium, Winston-Salem, NC",
        "next": "Notre Dame",
-       "nextShare": 0.599
+       "nextShare": 0.571
       },
       {
        "opp": "2633",
@@ -13552,7 +13552,7 @@
        "chance": 0.0188,
        "site": "Neyland Stadium, Knoxville, TN",
        "next": "Notre Dame",
-       "nextShare": 0.705
+       "nextShare": 0.662
       }
      ],
      "seeds": {
@@ -13608,7 +13608,7 @@
          "winner": "Georgia",
          "id": "61",
          "avgSeed": 9.68,
-         "share": 0.979,
+         "share": 0.932,
          "text": "At BYU",
          "chance": 0.439,
          "home": 0.009
@@ -13616,11 +13616,11 @@
         {
          "winner": "Texas",
          "id": "251",
-         "avgSeed": 9.6,
-         "share": 0.021,
+         "avgSeed": 9.65,
+         "share": 0.068,
          "text": "At BYU",
-         "chance": 0.469,
-         "home": 0.014
+         "chance": 0.449,
+         "home": 0.011
         }
        ],
        "kickoff": "2026-12-05T21:00Z",
