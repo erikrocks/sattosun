@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-05T17:51:58Z",
+ "updated": "2026-12-05T18:02:13Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13077,7 +13077,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-12-05T17:51:58Z",
+  "updated": "2026-12-05T18:02:13Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13119,7 +13119,7 @@
       "id": "401858318",
       "kickoff": "2026-12-05T17:00Z",
       "state": "in",
-      "detail": "13:55 - 2nd",
+      "detail": "10:52 - 2nd",
       "network": "",
       "away": {
        "id": "154",
@@ -13341,7 +13341,7 @@
        "id": "2633",
        "name": "Tennessee",
        "rank": 5,
-       "chance": 0.484,
+       "chance": 0.483,
        "in": 1.0,
        "me": false
       },
@@ -13350,7 +13350,7 @@
        "id": "2390",
        "name": "Miami",
        "rank": 6,
-       "chance": 0.25,
+       "chance": 0.252,
        "in": 1.0,
        "me": false
       },
@@ -13359,7 +13359,7 @@
        "id": "154",
        "name": "Wake Forest",
        "rank": 7,
-       "chance": 0.165,
+       "chance": 0.166,
        "in": 1.0,
        "me": false
       },
@@ -13368,7 +13368,7 @@
        "id": "252",
        "name": "BYU",
        "rank": 8,
-       "chance": 0.474,
+       "chance": 0.472,
        "in": 1.0,
        "me": false
       },
@@ -13501,10 +13501,10 @@
        ],
        "seedText": "No. 9–11 seed",
        "text": "At BYU",
-       "chance": 0.3995,
+       "chance": 0.3991,
        "site": "LaVell Edwards Stadium, Provo, UT",
        "next": "Utah",
-       "nextShare": 0.473
+       "nextShare": 0.474
       },
       {
        "opp": "154",
@@ -13517,7 +13517,7 @@
        ],
        "seedText": "No. 9–11 seed",
        "text": "At Wake Forest",
-       "chance": 0.2895,
+       "chance": 0.2908,
        "site": "Allegacy Federal Credit Union Stadium, Winston-Salem, NC",
        "next": "Georgia",
        "nextShare": 0.453
@@ -13533,10 +13533,10 @@
        ],
        "seedText": "No. 9–11 seed",
        "text": "At Miami",
-       "chance": 0.215,
+       "chance": 0.2137,
        "site": "Hard Rock Stadium, Miami Gardens, FL",
        "next": "Utah",
-       "nextShare": 0.444
+       "nextShare": 0.443
       },
       {
        "opp": "2633",
@@ -13548,10 +13548,10 @@
        ],
        "seedText": "No. 10–11 seed",
        "text": "At Tennessee",
-       "chance": 0.0457,
+       "chance": 0.0459,
        "site": "Neyland Stadium, Knoxville, TN",
        "next": "Notre Dame",
-       "nextShare": 0.499
+       "nextShare": 0.5
       },
       {
        "opp": "154",
@@ -13566,7 +13566,7 @@
        "chance": 0.0131,
        "site": "Kinnick Stadium, Iowa City, IA",
        "next": "Georgia",
-       "nextShare": 0.651
+       "nextShare": 0.653
       },
       {
        "opp": "251",
@@ -13586,7 +13586,7 @@
      ],
      "seeds": {
       "7": 0.0019,
-      "8": 0.0234,
+      "8": 0.0235,
       "9": 0.4552,
       "10": 0.3405,
       "11": 0.1715
@@ -13619,7 +13619,7 @@
          "winner": "Miami",
          "id": "2390",
          "avgSeed": 9.64,
-         "share": 0.529,
+         "share": 0.533,
          "text": "At Wake Forest",
          "chance": 0.41,
          "home": 0.038
@@ -13628,7 +13628,7 @@
          "winner": "Wake Forest",
          "id": "154",
          "avgSeed": 9.68,
-         "share": 0.471,
+         "share": 0.467,
          "text": "At BYU",
          "chance": 0.434,
          "home": 0.011
@@ -13657,7 +13657,7 @@
          "avgSeed": 9.65,
          "share": 0.259,
          "text": "At BYU",
-         "chance": 0.418,
+         "chance": 0.417,
          "home": 0.024
         }
        ],
@@ -13684,8 +13684,8 @@
          "avgSeed": 9.28,
          "share": 0.161,
          "text": "At BYU",
-         "chance": 0.488,
-         "home": 0.022
+         "chance": 0.487,
+         "home": 0.023
         }
        ],
        "kickoff": "2026-12-06T01:00Z",
