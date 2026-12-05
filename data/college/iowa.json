@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-05T21:00:43Z",
+ "updated": "2026-12-05T21:10:52Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13077,7 +13077,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-12-05T21:00:43Z",
+  "updated": "2026-12-05T21:10:52Z",
   "default": "playoff",
   "views": {
    "playoff": {
