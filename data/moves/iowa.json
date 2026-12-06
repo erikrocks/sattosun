@@ -1,7 +1,23 @@
 {
  "school": "iowa",
- "updated": "2026-11-26T20:10:26Z",
+ "updated": "2026-12-06T19:16:21Z",
  "moves": [
+  {
+   "date": "2026-12-06",
+   "name": "Gennings Dunker",
+   "team": "PIT",
+   "pos": "OT",
+   "type": "status",
+   "text": "Activated from the reserve list"
+  },
+  {
+   "date": "2026-12-06",
+   "name": "Sebastian Castro",
+   "team": "PIT",
+   "pos": "DB",
+   "type": "status",
+   "text": "Promoted from the practice squad"
+  },
   {
    "date": "2026-11-26",
    "name": "Max Llewellyn",
