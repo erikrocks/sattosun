@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-06T21:31:17Z",
+ "updated": "2026-12-06T21:41:19Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873103",
    "kickoff": "2026-12-06T21:05Z",
    "state": "in",
-   "detail": "2:06 - 1st",
+   "detail": "End of 1st",
    "network": "Fox",
    "watch": [
     {
@@ -24,14 +24,14 @@
    },
    "home": {
     "abbr": "DEN",
-    "score": 3
+    "score": 6
    }
   },
   {
    "id": "401873104",
    "kickoff": "2026-12-06T21:05Z",
    "state": "in",
-   "detail": "4:52 - 1st",
+   "detail": "0:59 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -46,14 +46,14 @@
    },
    "home": {
     "abbr": "ARI",
-    "score": 7
+    "score": 14
    }
   },
   {
    "id": "401873106",
    "kickoff": "2026-12-06T21:25Z",
    "state": "in",
-   "detail": "11:40 - 1st",
+   "detail": "6:58 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -68,14 +68,14 @@
    },
    "home": {
     "abbr": "MIN",
-    "score": 0
+    "score": 3
    }
   },
   {
    "id": "401873105",
    "kickoff": "2026-12-06T21:25Z",
    "state": "in",
-   "detail": "12:56 - 1st",
+   "detail": "10:25 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -86,11 +86,11 @@
    "venue": "Gillette Stadium, Foxborough, MA",
    "away": {
     "abbr": "BUF",
-    "score": 0
+    "score": 7
    },
    "home": {
     "abbr": "NE",
-    "score": 0
+    "score": 7
    }
   },
   {
