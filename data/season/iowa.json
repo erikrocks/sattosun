@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T18:50:21Z",
+ "updated": "2026-12-06T19:00:25Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -925,23 +925,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "1",
-       "YDS": "8",
-       "AVG": "8.0",
+       "REC": "2",
+       "YDS": "14",
+       "AVG": "7.0",
        "TD": "0",
        "LONG": "8",
-       "TGTS": "2"
+       "TGTS": "3"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "44",
-     "YDS": "529",
+     "REC": "45",
+     "YDS": "535",
      "TD": "4",
      "LONG": "47",
-     "TGTS": "66"
+     "TGTS": "67"
     },
     "rushing": {
      "CAR": "1",
@@ -2238,22 +2238,22 @@
      "live": true,
      "cats": {
       "punting": {
-       "NO": "3",
-       "YDS": "120",
-       "AVG": "40.0",
+       "NO": "4",
+       "YDS": "173",
+       "AVG": "43.3",
        "TB": "0",
-       "In 20": "1",
-       "LONG": "46"
+       "In 20": "2",
+       "LONG": "53"
       }
      }
     }
    ],
    "totals": {
     "punting": {
-     "NO": "34",
-     "YDS": "1603",
+     "NO": "35",
+     "YDS": "1656",
      "TB": "3",
-     "In 20": "14",
+     "In 20": "15",
      "LONG": "65"
     }
    },
@@ -5450,8 +5450,8 @@
      "key": "sam laporta",
      "name": "Sam LaPorta",
      "team": "DET",
-     "value": "529",
-     "line": "44 REC · 529 YDS · 4 TD"
+     "value": "535",
+     "line": "45 REC · 535 YDS · 4 TD"
     },
     {
      "key": "tj hockenson",
