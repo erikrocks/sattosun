@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-06T21:41:19Z",
+ "updated": "2026-12-06T21:51:21Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873103",
    "kickoff": "2026-12-06T21:05Z",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "12:51 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873104",
    "kickoff": "2026-12-06T21:05Z",
    "state": "in",
-   "detail": "0:59 - 1st",
+   "detail": "13:09 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -53,7 +53,7 @@
    "id": "401873106",
    "kickoff": "2026-12-06T21:25Z",
    "state": "in",
-   "detail": "6:58 - 1st",
+   "detail": "2:38 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -68,14 +68,14 @@
    },
    "home": {
     "abbr": "MIN",
-    "score": 3
+    "score": 10
    }
   },
   {
    "id": "401873105",
    "kickoff": "2026-12-06T21:25Z",
    "state": "in",
-   "detail": "10:25 - 1st",
+   "detail": "4:24 - 1st",
    "network": "CBS",
    "watch": [
     {

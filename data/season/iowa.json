@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T21:41:19Z",
+ "updated": "2026-12-06T21:51:21Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -1612,11 +1612,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-13",
+     "label": "Week 13",
+     "team": "BUF",
+     "opp": "NE",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "62",
+     "TOT": "63",
      "SOLO": "40",
      "SACKS": "0",
      "TFL": "1",
@@ -1630,7 +1650,7 @@
      "TD": "0"
     }
    },
-   "gp": 10
+   "gp": 11
   },
   "jay higgins": {
    "name": "Jay Higgins IV",
@@ -5672,8 +5692,8 @@
      "key": "amani hooker",
      "name": "Amani Hooker",
      "team": "BUF",
-     "value": "62",
-     "line": "62 TOT · 40 SOLO · 1 TFL"
+     "value": "63",
+     "line": "63 TOT · 40 SOLO · 1 TFL"
     },
     {
      "key": "cooper dejean",
