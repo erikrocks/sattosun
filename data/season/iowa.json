@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T22:31:29Z",
+ "updated": "2026-12-06T22:41:32Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -1623,10 +1623,10 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "2",
-       "SOLO": "1",
+       "TOT": "3",
+       "SOLO": "2",
        "SACKS": "0",
-       "TFL": "0",
+       "TFL": "1",
        "PD": "0",
        "QB HTS": "0",
        "TD": "0"
@@ -1636,10 +1636,10 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "64",
-     "SOLO": "41",
+     "TOT": "65",
+     "SOLO": "42",
      "SACKS": "0",
-     "TFL": "1",
+     "TFL": "2",
      "PD": "9",
      "QB HTS": "1",
      "TD": "0"
@@ -3348,23 +3348,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "1",
-       "YDS": "12",
-       "AVG": "12.0",
+       "REC": "2",
+       "YDS": "36",
+       "AVG": "18.0",
        "TD": "0",
-       "LONG": "12",
-       "TGTS": "1"
+       "LONG": "24",
+       "TGTS": "2"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "47",
-     "YDS": "468",
+     "REC": "48",
+     "YDS": "492",
      "TD": "4",
      "LONG": "25",
-     "TGTS": "58"
+     "TGTS": "59"
     },
     "defensive": {
      "TOT": "2",
@@ -5651,8 +5651,8 @@
      "key": "tj hockenson",
      "name": "T.J. Hockenson",
      "team": "MIN",
-     "value": "468",
-     "line": "47 REC · 468 YDS · 4 TD"
+     "value": "492",
+     "line": "48 REC · 492 YDS · 4 TD"
     },
     {
      "key": "noah fant",
@@ -5712,8 +5712,8 @@
      "key": "amani hooker",
      "name": "Amani Hooker",
      "team": "BUF",
-     "value": "64",
-     "line": "64 TOT · 41 SOLO · 1 TFL"
+     "value": "65",
+     "line": "65 TOT · 42 SOLO · 2 TFL"
     },
     {
      "key": "cooper dejean",
