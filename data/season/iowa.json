@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T21:11:10Z",
+ "updated": "2026-12-06T21:21:15Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -681,8 +681,8 @@
      "team": "NO",
      "opp": "GB",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "L 20-33",
+     "live": false,
      "cats": {
       "receiving": {
        "REC": "3",
@@ -690,7 +690,7 @@
        "AVG": "6.7",
        "TD": "1",
        "LONG": "10",
-       "TGTS": "3"
+       "TGTS": "4"
       }
      }
     }
@@ -701,7 +701,7 @@
      "YDS": "144",
      "TD": "4",
      "LONG": "16",
-     "TGTS": "31"
+     "TGTS": "32"
     },
     "defensive": {
      "TOT": "1",
@@ -940,8 +940,8 @@
      "team": "DET",
      "opp": "ATL",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "W 20-12",
+     "live": false,
      "cats": {
       "receiving": {
        "REC": "3",
@@ -2253,8 +2253,8 @@
      "team": "CHI",
      "opp": "JAX",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "W 27-9",
+     "live": false,
      "cats": {
       "punting": {
        "NO": "8",
@@ -2507,8 +2507,8 @@
      "team": "GB",
      "opp": "NO",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "W 33-20",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "5",
@@ -2644,8 +2644,8 @@
      "team": "GB",
      "opp": "NO",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "W 33-20",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "2",
@@ -2841,8 +2841,8 @@
      "team": "GB",
      "opp": "NO",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "W 33-20",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "2",
@@ -3066,8 +3066,8 @@
      "team": "GB",
      "opp": "NO",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "W 33-20",
+     "live": false,
      "cats": {
       "rushing": {
        "CAR": "5",
@@ -3810,12 +3810,32 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-13",
+     "label": "Week 13",
+     "team": "PHI",
+     "opp": "ARI",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "57",
-     "SOLO": "32",
+     "TOT": "58",
+     "SOLO": "33",
      "SACKS": "0",
      "TFL": "5",
      "PD": "6",
@@ -3834,7 +3854,7 @@
      "TD": "0"
     }
    },
-   "gp": 11
+   "gp": 12
   },
   "aj epenesa": {
    "name": "A.J. Epenesa",
@@ -4095,11 +4115,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-13",
+     "label": "Week 13",
+     "team": "ARI",
+     "opp": "PHI",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "10",
+     "TOT": "11",
      "SOLO": "5",
      "SACKS": "0",
      "TFL": "0",
@@ -4108,7 +4148,7 @@
      "TD": "0"
     }
    },
-   "gp": 8
+   "gp": 9
   },
   "chauncey golston": {
    "name": "Chauncey Golston",
@@ -5617,18 +5657,18 @@
      "line": "62 TOT · 40 SOLO · 1 TFL"
     },
     {
+     "key": "cooper dejean",
+     "name": "Cooper DeJean",
+     "team": "PHI",
+     "value": "58",
+     "line": "58 TOT · 33 SOLO · 5 TFL"
+    },
+    {
      "key": "jack campbell",
      "name": "Jack Campbell",
      "team": "DET",
      "value": "57",
      "line": "57 TOT · 29 SOLO · 1 TFL"
-    },
-    {
-     "key": "cooper dejean",
-     "name": "Cooper DeJean",
-     "team": "PHI",
-     "value": "57",
-     "line": "57 TOT · 32 SOLO · 5 TFL"
     },
     {
      "key": "lukas van ness",

@@ -1,11 +1,54 @@
 {
  "season": 2026,
  "week": 13,
- "updated": "2026-12-06T21:11:10Z",
+ "updated": "2026-12-06T21:21:15Z",
  "source": "ESPN game summaries",
  "games": {
-  "401873098": {
+  "401873097": {
    "final": false,
+   "players": {}
+  },
+  "401873103": {
+   "final": false,
+   "players": {}
+  },
+  "401873104": {
+   "final": false,
+   "players": {
+    "cooper dejean": {
+     "team": "PHI",
+     "id": "4682618",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    },
+    "karson sharar": {
+     "team": "ARI",
+     "id": "4709695",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873098": {
+   "final": true,
    "players": {
     "sam laporta": {
      "team": "DET",
@@ -24,7 +67,7 @@
    }
   },
   "401873100": {
-   "final": false,
+   "final": true,
    "players": {
     "tory taylor": {
      "team": "CHI",
@@ -42,12 +85,26 @@
     }
    }
   },
-  "401873097": {
-   "final": false,
-   "players": {}
+  "401873102": {
+   "final": true,
+   "players": {
+    "drew stevens": {
+     "team": "WAS",
+     "id": "5081335",
+     "cats": {
+      "kicking": {
+       "FG": "2/2",
+       "PCT": "100.0",
+       "LONG": "49",
+       "XP": "2/2",
+       "PTS": "8"
+      }
+     }
+    }
+   }
   },
   "401873099": {
-   "final": false,
+   "final": true,
    "players": {
     "kaleb johnson": {
      "team": "GB",
@@ -117,7 +174,7 @@
        "AVG": "6.7",
        "TD": "1",
        "LONG": "10",
-       "TGTS": "3"
+       "TGTS": "4"
       }
      }
     }
@@ -142,34 +199,8 @@
     }
    }
   },
-  "401873102": {
-   "final": true,
-   "players": {
-    "drew stevens": {
-     "team": "WAS",
-     "id": "5081335",
-     "cats": {
-      "kicking": {
-       "FG": "2/2",
-       "PCT": "100.0",
-       "LONG": "49",
-       "XP": "2/2",
-       "PTS": "8"
-      }
-     }
-    }
-   }
-  },
   "401873101": {
    "final": true,
-   "players": {}
-  },
-  "401873103": {
-   "final": false,
-   "players": {}
-  },
-  "401873104": {
-   "final": false,
    "players": {}
   },
   "401873096": {
