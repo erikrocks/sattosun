@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T18:20:11Z",
+ "updated": "2026-12-06T18:30:14Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -655,15 +655,34 @@
        "TGTS": "4"
       }
      }
+    },
+    {
+     "key": "2-13",
+     "label": "Week 13",
+     "team": "NO",
+     "opp": "GB",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "receiving": {
+       "REC": "1",
+       "YDS": "2",
+       "AVG": "2.0",
+       "TD": "0",
+       "LONG": "2",
+       "TGTS": "1"
+      }
+     }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "15",
-     "YDS": "124",
+     "REC": "16",
+     "YDS": "126",
      "TD": "3",
      "LONG": "16",
-     "TGTS": "28"
+     "TGTS": "29"
     },
     "defensive": {
      "TOT": "1",
@@ -675,7 +694,7 @@
      "TD": "0"
     }
    },
-   "gp": 9
+   "gp": 10
   },
   "sam laporta": {
    "name": "Sam LaPorta",
@@ -2219,9 +2238,9 @@
      "live": true,
      "cats": {
       "punting": {
-       "NO": "1",
-       "YDS": "46",
-       "AVG": "46.0",
+       "NO": "2",
+       "YDS": "74",
+       "AVG": "37.0",
        "TB": "0",
        "In 20": "0",
        "LONG": "46"
@@ -2231,8 +2250,8 @@
    ],
    "totals": {
     "punting": {
-     "NO": "32",
-     "YDS": "1529",
+     "NO": "33",
+     "YDS": "1557",
      "TB": "3",
      "In 20": "13",
      "LONG": "65"
@@ -2473,8 +2492,8 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "1",
-       "SOLO": "1",
+       "TOT": "2",
+       "SOLO": "2",
        "SACKS": "0",
        "TFL": "1",
        "PD": "0",
@@ -2486,8 +2505,8 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "42",
-     "SOLO": "24",
+     "TOT": "43",
+     "SOLO": "25",
      "SACKS": "6",
      "TFL": "8",
      "PD": "1",
@@ -5445,8 +5464,8 @@
      "key": "noah fant",
      "name": "Noah Fant",
      "team": "NO",
-     "value": "124",
-     "line": "15 REC · 124 YDS · 3 TD"
+     "value": "126",
+     "line": "16 REC · 126 YDS · 3 TD"
     },
     {
      "key": "erick all",
@@ -5520,8 +5539,8 @@
      "key": "lukas van ness",
      "name": "Lukas Van Ness",
      "team": "GB",
-     "value": "42",
-     "line": "42 TOT · 24 SOLO · 8 TFL"
+     "value": "43",
+     "line": "43 TOT · 25 SOLO · 8 TFL"
     }
    ]
   },

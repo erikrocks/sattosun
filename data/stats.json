@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "updated": "2026-12-06T18:20:11Z",
+ "updated": "2026-12-06T18:30:14Z",
  "source": "ESPN game summaries",
  "games": {
   "401873098": {
@@ -31,9 +31,9 @@
      "id": "4686889",
      "cats": {
       "punting": {
-       "NO": "1",
-       "YDS": "46",
-       "AVG": "46.0",
+       "NO": "2",
+       "YDS": "74",
+       "AVG": "37.0",
        "TB": "0",
        "In 20": "0",
        "LONG": "46"
@@ -58,13 +58,27 @@
      "id": "4686906",
      "cats": {
       "defensive": {
-       "TOT": "1",
-       "SOLO": "1",
+       "TOT": "2",
+       "SOLO": "2",
        "SACKS": "0",
        "TFL": "1",
        "PD": "0",
        "QB HTS": "0",
        "TD": "0"
+      }
+     }
+    },
+    "noah fant": {
+     "team": "NO",
+     "id": "4036131",
+     "cats": {
+      "receiving": {
+       "REC": "1",
+       "YDS": "2",
+       "AVG": "2.0",
+       "TD": "0",
+       "LONG": "2",
+       "TGTS": "1"
       }
      }
     }
