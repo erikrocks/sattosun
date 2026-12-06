@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T22:01:23Z",
+ "updated": "2026-12-06T22:11:25Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -1623,8 +1623,8 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "1",
-       "SOLO": "0",
+       "TOT": "2",
+       "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -1636,8 +1636,8 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "63",
-     "SOLO": "40",
+     "TOT": "64",
+     "SOLO": "41",
      "SACKS": "0",
      "TFL": "1",
      "PD": "9",
@@ -4489,8 +4489,8 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "1",
-       "SOLO": "0",
+       "TOT": "2",
+       "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -4502,8 +4502,8 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "36",
-     "SOLO": "22",
+     "TOT": "37",
+     "SOLO": "23",
      "SACKS": "0",
      "TFL": "0",
      "PD": "9",
@@ -5712,8 +5712,8 @@
      "key": "amani hooker",
      "name": "Amani Hooker",
      "team": "BUF",
-     "value": "63",
-     "line": "63 TOT · 40 SOLO · 1 TFL"
+     "value": "64",
+     "line": "64 TOT · 41 SOLO · 1 TFL"
     },
     {
      "key": "cooper dejean",
