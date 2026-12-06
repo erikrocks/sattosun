@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T01:56:05Z",
+ "updated": "2026-12-06T02:06:16Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13077,7 +13077,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-12-06T01:56:05Z",
+  "updated": "2026-12-06T02:06:16Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13113,7 +13113,7 @@
       "winner": "254",
       "pick": "254",
       "level": "seed",
-      "why": "Seeding only. Utah won: likeliest at BYU (46%)."
+      "why": "Seeding only. Utah won: likeliest at BYU (44%)."
      },
      {
       "id": "401858318",
@@ -13138,7 +13138,7 @@
       "winner": "154",
       "pick": "154",
       "level": "seed",
-      "why": "Seeding only. Wake Forest won: likeliest at BYU (46%)."
+      "why": "Seeding only. Wake Forest won: likeliest at BYU (44%)."
      },
      {
       "id": "401869545",
@@ -13163,13 +13163,13 @@
       "winner": "61",
       "pick": "61",
       "level": "seed",
-      "why": "Seeding only. Georgia won: likeliest at BYU (46%)."
+      "why": "Seeding only. Georgia won: likeliest at BYU (44%)."
      },
      {
       "id": "401869534",
       "kickoff": "2026-12-06T01:00Z",
       "state": "in",
-      "detail": "End of 1st",
+      "detail": "8:50 - 2nd",
       "network": "",
       "away": {
        "id": "26",
@@ -13273,21 +13273,21 @@
       "name": "Texas Tech",
       "rank": 9,
       "conf": "Big 12",
-      "chance": 0.961
+      "chance": 0.962
      },
      {
       "id": "84",
       "name": "Indiana",
       "rank": 11,
       "conf": "Big Ten",
-      "chance": 0.718
+      "chance": 0.821
      },
      {
       "id": "26",
       "name": "UCLA",
       "rank": 14,
       "conf": "Big Ten",
-      "chance": 0.284
+      "chance": 0.181
      },
      {
       "id": "30",
@@ -13368,7 +13368,7 @@
        "id": "252",
        "name": "BYU",
        "rank": 8,
-       "chance": 0.705,
+       "chance": 0.704,
        "in": 1.0,
        "me": false
       },
@@ -13377,7 +13377,7 @@
        "id": "2294",
        "name": "Iowa",
        "rank": 10,
-       "chance": 0.504,
+       "chance": 0.475,
        "in": 0.991,
        "me": true
       },
@@ -13386,8 +13386,8 @@
        "id": "84",
        "name": "Indiana",
        "rank": 11,
-       "chance": 0.26,
-       "in": 0.718,
+       "chance": 0.296,
+       "in": 0.821,
        "me": false
       },
       {
@@ -13395,8 +13395,8 @@
        "id": "2641",
        "name": "Texas Tech",
        "rank": 9,
-       "chance": 0.392,
-       "in": 0.961,
+       "chance": 0.448,
+       "in": 0.962,
        "me": false
       },
       {
@@ -13475,18 +13475,18 @@
       "date": "Jan. 25"
      },
      "myQF": {
-      "Peach Bowl": 0.493,
-      "Fiesta Bowl": 0.356,
-      "Cotton Bowl": 0.142
+      "Peach Bowl": 0.469,
+      "Fiesta Bowl": 0.359,
+      "Cotton Bowl": 0.163
      },
      "mySemi": {
-      "Sugar Bowl": 0.514,
-      "Orange Bowl": 0.477
+      "Orange Bowl": 0.507,
+      "Sugar Bowl": 0.484
      },
      "note": "Teams are placed by their average seed across the simulated seasons; the percentage is how often a team lands on exactly that seed. From 2026 the No. 1, 2 and 3 seeds choose their quarterfinal bowl in that order (No. 1 also chooses its semifinal site) and No. 4 gets the bowl left over; here each is assumed to pick the one nearest its campus, which is a guess. First-round games are on the higher seed's campus, Dec. 18 and 19. The bracket is fixed: No. 1 and No. 4's sides meet in one semifinal, No. 2 and No. 3's in the other."
     },
     "bracket": {
-     "home": 0.01,
+     "home": 0.0099,
      "bye": 0.0,
      "homeNote": "Iowa hosts a first-round game only as a No. 5 to 8 seed. It would be the No. 10 seed today, so 2 of the teams ahead of it would have to finish behind it in the final ranking. Title-game losers usually drop only a spot or two, and teams that don't play rarely move.",
      "matchups": [
@@ -13501,10 +13501,10 @@
        ],
        "seedText": "No. 9–11 seed",
        "text": "At BYU",
-       "chance": 0.4552,
+       "chance": 0.4349,
        "site": "LaVell Edwards Stadium, Provo, UT",
        "next": "Georgia",
-       "nextShare": 0.726
+       "nextShare": 0.717
       },
       {
        "opp": "2390",
@@ -13517,10 +13517,10 @@
        ],
        "seedText": "No. 9–11 seed",
        "text": "At Miami",
-       "chance": 0.3726,
+       "chance": 0.3725,
        "site": "Hard Rock Stadium, Miami Gardens, FL",
        "next": "Utah",
-       "nextShare": 0.586
+       "nextShare": 0.598
       },
       {
        "opp": "154",
@@ -13533,10 +13533,10 @@
        ],
        "seedText": "No. 9–11 seed",
        "text": "At Wake Forest",
-       "chance": 0.1321,
+       "chance": 0.1499,
        "site": "Allegacy Federal Credit Union Stadium, Winston-Salem, NC",
        "next": "Notre Dame",
-       "nextShare": 0.577
+       "nextShare": 0.582
       },
       {
        "opp": "2633",
@@ -13548,18 +13548,18 @@
        ],
        "seedText": "No. 10–11 seed",
        "text": "At Tennessee",
-       "chance": 0.0152,
+       "chance": 0.0173,
        "site": "Neyland Stadium, Knoxville, TN",
        "next": "Notre Dame",
-       "nextShare": 0.686
+       "nextShare": 0.685
       }
      ],
      "seeds": {
       "7": 0.0004,
-      "8": 0.0096,
-      "9": 0.5044,
-      "10": 0.3346,
-      "11": 0.142
+      "8": 0.0095,
+      "9": 0.475,
+      "10": 0.3435,
+      "11": 0.1627
      },
      "games": [
       {
@@ -13570,10 +13570,10 @@
         {
          "winner": "Utah",
          "id": "254",
-         "avgSeed": 9.61,
+         "avgSeed": 9.66,
          "share": 1.0,
          "text": "At BYU",
-         "chance": 0.459,
+         "chance": 0.439,
          "home": 0.01
         }
        ],
@@ -13588,10 +13588,10 @@
         {
          "winner": "Wake Forest",
          "id": "154",
-         "avgSeed": 9.61,
+         "avgSeed": 9.66,
          "share": 1.0,
          "text": "At BYU",
-         "chance": 0.459,
+         "chance": 0.439,
          "home": 0.01
         }
        ],
@@ -13606,10 +13606,10 @@
         {
          "winner": "Georgia",
          "id": "61",
-         "avgSeed": 9.61,
+         "avgSeed": 9.66,
          "share": 1.0,
          "text": "At BYU",
-         "chance": 0.459,
+         "chance": 0.439,
          "home": 0.01
         }
        ],
@@ -13625,19 +13625,19 @@
          "winner": "Indiana",
          "id": "84",
          "avgSeed": 9.75,
-         "share": 0.716,
+         "share": 0.819,
          "text": "At BYU",
-         "chance": 0.41,
+         "chance": 0.407,
          "home": 0.01
         },
         {
          "winner": "UCLA",
          "id": "26",
          "avgSeed": 9.27,
-         "share": 0.284,
+         "share": 0.181,
          "text": "At BYU",
-         "chance": 0.585,
-         "home": 0.01
+         "chance": 0.583,
+         "home": 0.008
         }
        ],
        "kickoff": "2026-12-06T01:00Z",
@@ -13646,7 +13646,7 @@
      ],
      "note": "First round Dec. 18 and 19 on the higher seed's campus; quarterfinals Dec. 30 and Jan. 1 at the Fiesta, Cotton, Rose and Peach Bowls. Seeds follow the final ranking: 5 hosts 12, 6 hosts 11, 7 hosts 10 and 8 hosts 9, and the winners meet the top four seeds."
     },
-    "pct": 0.991
+    "pct": 0.9911
    },
    "title": {
     "label": "Big Ten title",
