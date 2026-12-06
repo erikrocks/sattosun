@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-06T22:51:34Z",
+ "updated": "2026-12-06T22:54:32Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873103",
    "kickoff": "2026-12-06T21:05Z",
    "state": "in",
-   "detail": "12:32 - 3rd",
+   "detail": "12:17 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -24,14 +24,14 @@
    },
    "home": {
     "abbr": "DEN",
-    "score": 20
+    "score": 27
    }
   },
   {
    "id": "401873104",
    "kickoff": "2026-12-06T21:05Z",
    "state": "in",
-   "detail": "11:29 - 3rd",
+   "detail": "11:11 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -75,7 +75,7 @@
    "id": "401873105",
    "kickoff": "2026-12-06T21:25Z",
    "state": "in",
-   "detail": "0:43 - 2nd",
+   "detail": "0:30 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -86,7 +86,7 @@
    "venue": "Gillette Stadium, Foxborough, MA",
    "away": {
     "abbr": "BUF",
-    "score": 7
+    "score": 10
    },
    "home": {
     "abbr": "NE",

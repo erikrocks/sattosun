@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T19:16:32Z",
+ "updated": "2026-12-06T22:54:52Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -352,6 +352,43 @@
     "score": 7
    },
    "win": true
+  },
+  {
+   "id": "401874296",
+   "kickoff": "2026-12-19T17:00Z",
+   "state": "pre",
+   "title": "College Football Playoff First Round Game",
+   "detail": "",
+   "network": "ABC",
+   "watch": [
+    {
+     "name": "ABC",
+     "type": "TV"
+    },
+    {
+     "name": "ESPN",
+     "type": "TV"
+    }
+   ],
+   "venue": "Neyland Stadium, Knoxville, TN",
+   "where": "away",
+   "homeAway": "away",
+   "us": {
+    "id": "2294",
+    "abbr": "IOWA",
+    "name": "Iowa",
+    "rank": 11,
+    "score": null
+   },
+   "opp": {
+    "id": "2633",
+    "abbr": "TENN",
+    "name": "Tennessee",
+    "rank": 6,
+    "score": null
+   },
+   "win": null,
+   "post": true
   }
  ],
  "box": {
@@ -12932,16 +12969,76 @@
  ],
  "news": [
   {
-   "headline": "PROVE IT: Iowa Hawkeyes MAKE College Football Playoff, Kirk Ferentz Defies Expectations",
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOV1ZwNHBtbkFXXzBheXRiVTE4aWVoa3JCdEl0Z041NUhPNElCc2F5YjBya1ExSHJ1WldfR2FsWU5Hck9CaHhqNXFmc0hqWVg2LWl0UWZoZWFjaUVrQkpGRDVsRjVoQWhlUG51RF90V1Z2ZHd3Nm5Oc3N5M3Z5NzNuUkxsSWlsR3FLNnVKRU44SHVMQ016djhvNjJOdHBwelIzNFlkQkFaWnB0Y1BfM3hNbVVfUjRxWkRDNDRlZmxiYnJsOHZaNFpqRGt0aThfa0dfTHZSSnZTM0FPMHgtVmRtQWtYOW8wTXBLZTlsWGc2MXdMelAtY2V0ZWl2bHlkbVpBT3Rrc0pMUU1qNG83UXlOUzVIMVRVYWdQNWZ4NjdtQ1M1eHA1V0t1U1gzaUZ1dw?oc=5",
-   "published": "2026-12-06T18:38:00Z",
-   "source": "localmemphis.com"
+   "headline": "What to know about Iowa’s first round CFP opponent, Tennessee",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOd2F0U0RvOTVHMXNPRndQOVJnQ0VicUpOM2NnOW94a3NVdmItUXJUT0tsQVZwTFJhR1VWeWkxb2VCR1lzbkRVenA0anl2bDRMZ1NESmxYeFZ2RlNVbkhlQmJYSjFuUVF1cVd1cDAwdGtvY0E3TkFTdFhyMkhfT3ZiTDVsbDNxemNhV2sxTk42dzZPT1dvS3JIeFNOVW15NHM3VW9ZNW5zWGpEeVFQUTFvNFJrYl9uQWc2S3c4c1lOUENmbjEybTI4Z1RENUxIaVNWeVB3SEtDQnA4U3JnYWo1NVVvX2N4MUlwTElmd3BETHpIREJOUW1QOQ?oc=5",
+   "published": "2026-12-06T22:44:30Z",
+   "source": "The Gazette"
   },
   {
-   "headline": "What to know about Tennessee, Iowa's CFP first-round opponent",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOak8wcTEwS0tneWpwNTRBZ0pMbTdreUdFNW94LVFkOTVRYUdCWHhab3U3UmQ5UmVnNER2TWdjVXBlVG5sQk1pU0M4SXV4QVdvenJ4dHFUYjJOUUY0aFFKbXhnTEdZOFdpeEdBelpnZlBENW5DS0dpU041eVhfbVBrY1QxdGpvNURST2tSM1hOc3ZlX2EzSzZ6anVPUDF1WGVNMktqM2dxSlgzQnlxcmJpazNqcmIxRGVFSkU4MDJaekVqZmt0MS1id19Eb0VheG1IdG54MEFn?oc=5",
-   "published": "2026-12-06T18:27:00Z",
+   "headline": "Iowa’s Kirk Ferentz Makes Comments on Neyland Stadium That Will Fire Tennessee Fans up",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTFYcV9SaEtqamwtdEFyTGpfR0tRc05OS0ZRYVFTZ053cjNrVFpmSXpHX1hfS28xLVVOVWdOd1ZqV2dnMHJ6RmdpazNFSnlJWnF4S1VKTG5EZ3BiZVJMeEZRNVZGZ1dYZV81dHRORnFkYmFjSXdCaHpKangyRWlKcWFxZkduRFN4ZHRkdFVNTDI2MTdVUHlRQkVxZUxmQW8?oc=5",
+   "published": "2026-12-06T22:28:52Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "ESPN 'College GameDay' will be at Tennessee-Iowa football game",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbWc2LVJSV1kzNFUxS210Q3VVd1VTWmFQdlJ2Z2JNRUk0ZUtxLWVZRFFENk1waVgwTk9tZk1NTlhSV3AzOEJ4bGFCd3gwb0xOS3h2Vk5RdmNhdFRXSXNmVW8xU19sanJoQzVhNWlRNk05RjFZbDN2NXVSbDFTZTM4X2dzZkJkTVVRdm90QUFGVmV0N1h0UjBuYnBjLUNicHpEQmVZ?oc=5",
+   "published": "2026-12-06T22:27:15Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "Iowa Received Best Possible Draw For First College Football Playoff",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaXdZOExCQ3gwUVNxQ3FIQmxEQ2pDbmRwMWhPTTJzbU9LMnlmUVJUTVNPR3ZDcmpIWTdZQW5MczRFTXBJaldUVHdzaTZuZ0JSbV9GV00zTEdXbkZTNEJRblhiaGFvVVl1ZzZoVFM3aVhsbS1HWEVYNndTd3ZPbHUtSTZJV2w4dUR1NVhDelNqMldkRXNna0U1Qk1UclRqMVk?oc=5",
+   "published": "2026-12-06T22:24:50Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "Iowa Gets Historic News in College Football Playoff Bracket Reveal",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZnhiaWpRWU9Gd0FTZGpnS3luemNNWnFFT2JMc0xUSVc3Z1ctRndxUy13Z3lKVHhxQ242MzkzSmtSR0Z1cW51cGk1ak5sTmtxVmp4Z1AtTF9udGg2cEFaSkU1N2pYVGc0eENya2xhMy1RN290bDh3LW56QklVbGpITl95TDJDLWV1Y2w3MEkyV2hEY1VsTDVRQm5YclgtUQ?oc=5",
+   "published": "2026-12-06T20:41:30Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "Iowa vs Tennessee tickets for CFP game | Prices, how to buy",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUJUNi1wRGJSQ1ZBNUgxdjBEbFFrZ1ptYm1WOUw4dHRHYnhmSERVaFhHTThQbnFEd3VYTTN4NnlVVkpCMlNNSUhObXJidUFQc001NmdQTnRES2VTNjIwbHB6OFhkeHB2cGlmX0pFMXoyelVVN1RCdURxSGxlLURiOFZ3WE1Zdk9SZEtOMUlTX3R1OGdRMHYwemd2VjZRRUF4bDBTSFJhNWo1NGw0WHJTTzR1OVBxNG5OaTVkaDcyR3EydzV6WVZOVjZNcDF4QnNZZWZoRGl4OHNzV2M?oc=5",
+   "published": "2026-12-06T20:03:00Z",
    "source": "Hawk Central"
+  },
+  {
+   "headline": "Iowa football vs. Tennessee kickoff time, TV channel in CFP announced",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYVM0M19PLWFUX0FNTUpnVElDRWFhRHRkdjcya19BYjNOWmd0MXpla0VqcHVTNkpneUxnQmxqbExnY3F1VUU4ZlVaZ3I1MmVveS1NZW9uRWFXSHR2enVPWFJaR2Z2ckd4cy0xUVZLYXdtLWlDdEh4RUdFdE5jLS13UldpM0dtRnV1LTBrVXRRVmxnbUdrbTRfWjk0Q1kyNTl3RUd0RjMySXY1QnRYM3hXcktxT3NVN0N6d2xWYUlSNUx2OXhIMFlFekVMRFlqUHludzJXT1BabXkyQVpNOUo1cUxlWVVKVTg?oc=5",
+   "published": "2026-12-06T20:00:00Z",
+   "source": "Hawkeyes Wire"
+  },
+  {
+   "headline": "How to buy Iowa Hawkeyes College Football Playoff tickets",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNnR3YkR4bnFsNl90bHhWSW9LVVdyR0pXLWpfUDMwNDJ1X1hqX3VmY3BEd0VNQmpWbEVBN2RkZ3NWUHNjcFR2U2NmdmtsMExqRnVucEVKZkkxUVJLX0d5clJjUlVkckRNN29xaWs5Z3dWNTNmWnhTS2IybTBLS1N2cXhvTVp3U2NBVjRfTlJ5UUhfMXVqQmEzYTVWM3JBeWhlMmN4b3R6OVgyNGhXWjlYdFJ0dHRWNDRZUkdQVnhrRXZ0RU5kQkI0RERReHpJdGdGNHBTLVdRV0JMcGVnMnB0UVVaZHh0WWotaHVseW5SUQ?oc=5",
+   "published": "2026-12-06T19:58:00Z",
+   "source": "Hawkeyes Wire"
+  },
+  {
+   "headline": "Iowa vs. Tennessee CFP Kickoff Time Is Ideal for the Hawkeyes. Here's Why",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRkFGNE1NbFFKb3pQSjQ4TE9nZTlUQnJna1VoN1NRcUs0WGFHWUY5MHN2TzJXLW5uenpQNkxyNW96cG1Xa3A2OXRJZ0EtdURmZm80Z3JCSi1IMjg4Yk00djlGcFF3QktZLXFPS3Uzb2lfOUc4U2RZaU9RWmYwTk9FT085bjFQNVd5OGVNcjZlN0lwS2ZEcXc?oc=5",
+   "published": "2026-12-06T19:47:25Z",
+   "source": "Sports Illustrated"
+  },
+  {
+   "headline": "Iowa Is In: Hawkeyes Draw Tennessee in the First Round of the College Football Playoff",
+   "url": "https://www.blackheartgoldpants.com/football/73519/iowa-hawkeyes-football-cfp-first-round-tennessee-volunteers-neyland-stadium-bhgp",
+   "published": "2026-12-06T19:33:18Z",
+   "source": "Black Heart Gold Pants"
+  },
+  {
+   "headline": "Tennessee vs. Iowa’s Kickoff Date and Time Announced Ahead of College Football Playoff Showdown",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORTlMb09tVnM4TENEYWpOWUQ3b2prc3VTazFiZjBFem82eS14MnJJQU9VMmoxRmRMQmJOMEtIaVMxUzM2Z0dLaG1QcVRKaUp4MFgtQThEMXkxTHRDWWE5VzBpMmZ1Q01hVk9wYVFPY0R4QTdNZS12ZTl3Ny1LLVlDbDV6ZzRleFVUSlQ1anRVRmRyZFZ5Tjl5MGF0NW5NODFlbFg1YWFWRkVqRm5MZ2VZeDdPa3NjRXFaVFktRG5uckRIUlVMemJsd1JGbEVGdVlPTmNROXNkN1VITzdJTVJ3bjdFZnh1TVdu?oc=5",
+   "published": "2026-12-06T19:02:37Z",
+   "source": "Sports Illustrated"
+  },
+  {
+   "headline": "PROVE IT: Iowa Hawkeyes MAKE College Football Playoff, Kirk Ferentz Defies Expectations",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPcGhWXzdYc0dWM2N1YVZubksycGQ0ZjVpOFVRRjVSb0xFSG1pUjczcXdjRndQRzFfUFZtOUtTd2c0ZC13VUJEcUJoaVFtanNfeDRjazJVdGYtbmhOX2N5WEd3dXBQNkdrMEt0UUI2Zy1LS2pVUVh2WGdJYlJkc1kxc2RHVmxqeS0zV1dnRmlsTmQzWE9fRXkzNjQ1VVNTeHZxLVVMZjZac3ZYSi1LRll3a0RNUjQwRG1ydzN0OVN1cFd2TnNVNm5aYUw2cUZmOVFvVDFxVklfdkw1ajJkQnZwcDhTdGNqdUJvTGNZOUhBWmh5MzVUSUh6UkxkWXJLLXRJc19XQVpfRXgwMVVNME50QkZ2U2I4Snl5VmdVcGdIbnc5RklMdnlnekVQR2g?oc=5",
+   "published": "2026-12-06T18:44:41Z",
+   "source": "5newsonline.com"
   },
   {
    "headline": "Iowa vs. Tennessee CFP Odds: Hawkeyes Open as Underdogs, Total is Predictably Low",
@@ -12950,58 +13047,34 @@
    "source": "Sports Illustrated"
   },
   {
-   "headline": "3 thoughts on Iowa football's CFP draw vs. Tennessee",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQajlRMEt3bzNQWEJjNEVDcFBoZGpuUUFRaWhVWVRvYnRVZ05tUm9GeDZNSWRiazR0eVNudW1zQWI1Nmw1NXFfNjB6QWI5VmNhZVdPZ29kZmdZeTRKSFdKTnEwOFJxZzdvZWRobkhXMl8tMGJldXdYUnRVa2drcmQxU3JZWmJaWXJSbExKblotWDFRR1JoanVYa280VQ?oc=5",
-   "published": "2026-12-06T18:05:57Z",
-   "source": "Yahoo Sports"
-  },
-  {
-   "headline": "Iowa football fans react to Hawkeyes' CFP selection, Tennessee matchup",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRUhYYmZ5ZnBuUmNucHhscXI1RFU5bXR0OTlabWJxUFdGWFY0bmt6N29STjIxQVNGWnVPcGtLeFBZVVZra2JlbzViTXJrSVJfdmxFd1d5NEd1Nk41TTl1M0Z0MDRYTHZ1ZjJqcV9WZUlHOVFYblpUdU55aTFRdjdpVDVwdDRzSjlCQXppR1dybVJIdDNCeDNCeU1HNFBDckpB?oc=5",
-   "published": "2026-12-06T18:01:22Z",
-   "source": "Yahoo Sports"
-  },
-  {
-   "headline": "Tennessee football will host Iowa in CFP",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWEZPQ1pTSHpnLTVZdF9aNlVGR2UxZmRmN0VvUEZDMExTMXQwUUFZT2hYSWluOGRLbTdHU2tqV1luUWpqWThWQWxORVVJV0xaeWY5WmtTQ3U0R0FQVUcwZENKMUcyVi0waG9Gd21USzRPaTB4MkV6ZEZTVjI3SmZUZ1EwVXVfTnNuZ0RTb05pa2JFNkRRVXJrRWFOWXZzVm8?oc=5",
-   "published": "2026-12-06T18:00:18Z",
-   "source": "Yahoo Sports"
-  },
-  {
-   "headline": "How to buy Iowa Hawkeyes College Football Playoff tickets",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlloMk1VMVRmUFY3OHlVQ0tRNno2c080WkowZmp3bndsRlh5MDI0cUF2aXVmemJUUnpFMFppX1BHWk8yVWRjMHJMc3hKX2Zzek9DMDVwS3BCYS1CcTNtSjFKM3Vib0V0ODZORUJMRnhnd0NuX2R0U0RwVHhhSGptN2FGb0FUb2RZSHJlLUZBdklUNjlSdVVaVlBNaGZoVE80MVE?oc=5",
-   "published": "2026-12-06T17:57:26Z",
-   "source": "Yahoo Sports"
-  },
-  {
-   "headline": "Iowa vs Tennessee tickets for CFP game | Prices, how to buy",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUJUNi1wRGJSQ1ZBNUgxdjBEbFFrZ1ptYm1WOUw4dHRHYnhmSERVaFhHTThQbnFEd3VYTTN4NnlVVkpCMlNNSUhObXJidUFQc001NmdQTnRES2VTNjIwbHB6OFhkeHB2cGlmX0pFMXoyelVVN1RCdURxSGxlLURiOFZ3WE1Zdk9SZEtOMUlTX3R1OGdRMHYwemd2VjZRRUF4bDBTSFJhNWo1NGw0WHJTTzR1OVBxNG5OaTVkaDcyR3EydzV6WVZOVjZNcDF4QnNZZWZoRGl4OHNzV2M?oc=5",
-   "published": "2026-12-06T17:51:00Z",
-   "source": "Hawk Central"
-  },
-  {
-   "headline": "Iowa Football vs. Tennessee: Instant Reaction and First Thoughts on CFP Matchup",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUFFLRnAyRGU2QUFIeVNTbTFlWG8wM3gwUlhla2hzYnlGTllSWVFWTkJOY2pqQ1NHUFB4cEV2TE1zeE5vbHd1YmdHRTJPdXEzdjFZOUhFcUJZcTA1RjJRN2VJSV9JV0pRSHB6ZndjZVpVYkRod3ZXbVpsQk8xQmV5eFJsZFVxVUYySFFDenlIMmVzNEE4NjFzbg?oc=5",
-   "published": "2026-12-06T17:45:42Z",
-   "source": "Sports Illustrated"
-  },
-  {
-   "headline": "Iowa officially makes College Football Playoffs, face Tennessee in first round",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTWw3RkJORWVyM0VVUDJ3MTI1SEdESzdpNFBDd1pYZmdkdE50b0hoYXQ0aEVmNExtNVNiNlZuRWI5NG1NY0dWLTdVNnBtVHZGNjlUdno2TGl3SUlSRnRCcWxhSTJSb2pzeC1XcW9udzhWSDJyUUozTlFtT01BcGR6SkNXNzVxaG9IWEE3djZsYTJzTS03NjJuTnpUYkVGUjRXdldrS1FiSE9zS09RbUI0QUlBRFZ4b1hDVDVN?oc=5",
-   "published": "2026-12-06T17:41:11Z",
-   "source": "KGAN"
-  },
-  {
    "headline": "Iowa football clinches first College Football Playoff berth in program history",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbXFyTUUwWFY2SFZCcFZuNGlFV01maGY5WUJjQVNjNnQ2NzhjdTBwVHZLbzVIUzR6bFhXMDRtTUM1bU1PMHpyZUFjNGdHY29JelhNRkVKQ0xDRzNHdmp3YmxINWJsM21ZVjZKM29RcU9qOEE2dnZZNlBPaTRUbnRHMmlZcXhvOTcta1drRF9xZElSdWd0NktIT1JpRFFKbFNXeENleFNtWTFxRzB0X1R5aUZQZw?oc=5",
-   "published": "2026-12-06T17:37:34Z",
+   "published": "2026-12-06T18:21:46Z",
    "source": "The Daily Iowan"
   },
   {
    "headline": "College Football Playoff: Iowa earns No. 11 seed, will play at Tennessee in first round",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQVl5Tm9YQnZjQnZObG02cHZVNTk1WWh5ZnhKT053ek9mc3dRTnFZOWxzOVpNdE4xSDlpZ1hKMDF2MkJLeEt2czZ4VExBM24xcmVhMVlobThMWjBnc3l5akFpcFN6OXpobkhCOEF1cmJVX0RYM0cwQ0ltR3JrSHVDVjEtQ3I3VEV5YVplZVh6UTJoWV9U?oc=5",
-   "published": "2026-12-06T17:37:23Z",
+   "published": "2026-12-06T18:09:07Z",
    "source": "KCCI"
+  },
+  {
+   "headline": "3 thoughts on Iowa football's CFP draw vs. Tennessee",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSkdWbWRKalhfUm5JdFpuWDBXQ1F0eWdwVnEyWVRHYnAtR29oOXVtLTctZ1cxa2hTcXY2eVd0dFpBbjNub0lfR08wem5wRzkxNDd1NHBmVVBwVWRhTGRNeEZzZFNMbjlZX1RCTl84eEVfSURxZlQ5QUkyUG1zRVY1Z1lPTW5pR2MwQkZVYTF4QmN6S2F5QjE0dVZBQUtWVk5SY3VWVVk4Ti1kMEZGTHpVU3pReFZLcjlMSVJDNGtjTFhYMmVPSnBibExObmlWSklwUzB4aVZnWUpSdw?oc=5",
+   "published": "2026-12-06T18:05:00Z",
+   "source": "Hawkeyes Wire"
+  },
+  {
+   "headline": "Iowa football fans react to Hawkeyes' CFP selection, Tennessee matchup",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNemlFNzlYR1VMbEI4NGVMeDB4a3AyQ2V5SjdfenhoYnpwNWlodmtyWVZhU3ZNR2FramdtR0JuV3dra2RVeXJSc1k2RjV3QVkzQWNTeFN0VzV4MUVxQ3FSelh6elRWT1FMVkZQU1RXSEk3RTJVWFl0SWxlSmhjaXk4dS14UHRLcHpZby02UEdpZWlTUm1US2ZrYmMtSndhT0xWa3JtaXVHNEhMS3FDQnBKNVhCMUhfMm9PUEZVd3haQUZGY0dDcXpWcDFHMVJ4RXNkMWx4NEFJOXNVb0hHVlE?oc=5",
+   "published": "2026-12-06T18:01:00Z",
+   "source": "Hawkeyes Wire"
+  },
+  {
+   "headline": "Iowa officially makes College Football Playoffs, face Tennessee in first round",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTWw3RkJORWVyM0VVUDJ3MTI1SEdESzdpNFBDd1pYZmdkdE50b0hoYXQ0aEVmNExtNVNiNlZuRWI5NG1NY0dWLTdVNnBtVHZGNjlUdno2TGl3SUlSRnRCcWxhSTJSb2pzeC1XcW9udzhWSDJyUUozTlFtT01BcGR6SkNXNzVxaG9IWEE3djZsYTJzTS03NjJuTnpUYkVGUjRXdldrS1FiSE9zS09RbUI0QUlBRFZ4b1hDVDVN?oc=5",
+   "published": "2026-12-06T17:41:17Z",
+   "source": "KGAN"
   },
   {
    "headline": "Iowa Hawkeyes to face Tennessee in the College Football Playoffs",
@@ -13022,12 +13095,6 @@
    "source": "The Des Moines Register"
   },
   {
-   "headline": "Tennessee earns No. 6 seed in College Football Playoff, will host Iowa in first round",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWVMRHBDcUlPSjNHejk3eWxpenN3YnJDWFBHbEtRQlkzbFlXVEFrZHJCbTdMRzNuUlZrUWxSNldKdldJWE1Tb0RLckpyYTVibmxaWFJtcDltdDZIMUFrQ0dGWGQ4TVNyYnB3ZmQyaEozTUN0Nk5YaF9RRnN1aUxfc1c1bU5pRTA1dmtDSjBqZlV1RGMxMEVaamgtWE9IZl9KMU9JMDFEVkotNUlpVVN1U0tJXzJEcVQwelRhQVBpYWRaR0hFWmxya1BGZEh0ODA?oc=5",
-   "published": "2026-12-06T17:31:55Z",
-   "source": "247Sports"
-  },
-  {
    "headline": "Iowa makes College Football Playoff for first time, will play Tennessee in the opening round",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOHFKUHpGTjhzRGtBZFVOQ0F2ODVGZU56T2hoRmJhX1VNZjFLQjUxRVozV1FtbFBWZEtLZlJYbE1ZUW1yTUE1c3pXYnM0Mzhjbm5jeFVhZWJENVRxZDFZam4zTzNWRTlrWlhlTk4zcVpuNGRlT0w2UHVjUGIwMkZaVWI3M1ZETEdRck1kNVJVWjU1WVJJdVExQ1hWampwNDNvNFVrbS1BNlFiVmZxcTE2c2ZzU05UeFZvTEQyUFl5aEZVZVFybGZINXpEMNIB0AFBVV95cUxNTkN0d3UtLU9qbnFrZlgyNUxaOUZnVzl1RGZQOXBucWZlS1l4aFFjT3ZwS2JFTlVvTUZVeE1uMldBVW9vNkN1dlZQUU5tbktvOUJWM214X2VIQk0wQXItc1pYSExmSGZpNTBwSjdmQVlFcDZfWHlIdm0ybDJrbGpwZW42OTRIZkl4RlJ2Y0hyZ0RqMGJuQnFuQmFUaG9qMzRSVjB6ZjBuTlVlTm5UUUhOVjF0ZWdPN3FYOFpyeVZsLXZndVM5VUhwOXRPZlp0Skwy?oc=5",
    "published": "2026-12-06T17:31:04Z",
@@ -13041,43 +13108,13 @@
   },
   {
    "headline": "Iowa will face Tennessee in first round of College Football Playoff",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcU1fQWRhWXBwczFqbGxSNjNnbFlwNmc4YnpXazdORGdWQWc4Q0IxckZXcmNpTnVaUldZS3JSaG1WN2FTYnUySmlLRTNDenRWN2RvN28wVktKY0lwWUhndl9sQU5CUE53MWxCWE9zc3MtY2Z3dWM0SlZZQURCYkRta0IzSWJJUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcU1fQWRhWXBwczFqbGxSNjNnbFlwNmc4YnpXazdORGdWQWc4Q0IxckZXcmNpTnVaUldZS3JSaG1WN2FTYnUySmlLRTNDenRWN2RvN28wVktKY0lwWUhndl9sQU5CUE53MWxCWE9zc3MtY2Z3dWM0SlZZQURCYkRta0IzSWJJUdIBmgFBVV95cUxQczdKaFFLelcyTGRaSWd2dFVRNFc0NUJXcTR3T0p1eUNvODhqcjdRWC1RUE5VZ2pzU2xKX0xfTk5sOE9uM3pBWnNRWU5UMFlaOEFGTW9iSzdkZGNQWWlaX3k1cl9xQV9PcGNlUzhJeWl1dWtTNllPMFVfcEJ5ZUllcGhTRVQ0NFl2YndLWHFoekVQVlJuSFF2cEFB?oc=5",
    "published": "2026-12-06T12:00:00Z",
    "source": "KCRG"
-  },
-  {
-   "headline": "Iowa awaits College Football Playoff selection",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRkwxWDYwcDhxMkVHLUkzMTZRekJkclVtejhrRFEwcWo3ZDlTc3k2R0ZhM3hNeFdDNmYydV96MlBHMHZOYzd6WEZrYTVlY2RpazRVUTFDeGNBbWZ0bW1LWERtMHM0MVh4clpJWFVWN3RiTFhFNUs1aDJOSElJVzZnV3pBR1Jad0tmcnFwNUxR?oc=5",
-   "published": "2026-12-06T06:14:00Z",
-   "source": "WSAZ"
-  },
-  {
-   "headline": "Who should Iowa football fans root for in conference title games?",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNWlLcTlpVEZGRE8xWFB0OTZ2b25aaFFxVUhVeEpFZy0xVUdvMTNiNE1BXzE4TXZibnNCNUtPOF9uRFpLamptd3NaRW5CU3RXaFdWQWUwT1IxTGVVWEJ4X0NKTjVPb01mYmIzYkVTXy13UzRJaE5JZ2RsSEdMOVNaT0F2WEtJcDFaWHgwb2oybFJWdjdQMXJqWm83Z0FmZE1iLWJaOFU0dmVfT092MFoyVDMta3owc3NjSHVSNVMtZnVmc3dIU041eFJpUnEzRDMtN0xwU29wSUszdjA?oc=5",
-   "published": "2026-12-06T04:35:00Z",
-   "source": "Hawk Central"
-  },
-  {
-   "headline": "No. 8 Iowa Dominates No. 22 Nebraska in Big Ten Opener",
-   "url": "https://hawkeyesports.com/news/2026/12/05/no-8-iowa-dominates-no-22-nebraska-in-big-ten-opener",
-   "published": "2026-12-06T02:34:00Z",
-   "source": "Hawkeye Sports"
-  },
-  {
-   "headline": "Iowa football receives at-large bid to College Football Playoffs for first-ever appearance",
-   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQU2s4dVYxNjduYmlzalBhUkxYNEVYZ21aODNHSUJGdXpmNDh6c1dETHNKZUNqeG5zN01pM1I2Tlp2LUNNSkxVdG5IZnVtZmRzLWZTWDNyYWRKQ0NZSWZyQTlpNjR1VVgxLXRHRmczWFNIXzZzSU0taDJYeUpneDVENUEyXzFpMExVSjRmdGZiWVpPN3ZEb2JhZWE0X2hzUG1MVGl1ZzlteWdLMlJPbXlLQzdsNUtZOEZTNjFOWGg0c1dmU0xLb3FmV0dmSmFHcUM4cHFOTXFZenp6dWRHYXlOQXhmeks3eUZicno5cXpZbmZZTUJlM3NVMW1LdTJ1dTFPOS1ITHo4WEdZR2lvc1hCdDFCZmswYTc4ckQ2UmtzeHdmQVUzZVB2NHFaX2c?oc=5",
-   "published": "2026-12-05T21:43:00Z",
-   "source": "Southeast Iowa Union"
-  },
-  {
-   "headline": "Iowa Football CFP Bracket Predictions: Where Experts Project the Hawkeyes to Land",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUDMtZlRycnJHeG14Zk1ldGF2ZWxzMWZZQ2NCQ1FwRnJ4S3hPc2RYdTlua29zbGhISWplQWhmMjl5NXlONUx3YTJmYldYdDllMnQ1YXFxaGNzQ1FuZVFMQ0ZuQ0o0TUNHTFJRYkw2aWlQcmI3UW9hdGJ5TGt3LVpBYjFzS3lwNHFHMXMzVFFJaGNvUTRBY1EtZ3lZcXc?oc=5",
-   "published": "2026-12-05T15:15:00Z",
-   "source": "Sports Illustrated"
   }
  ],
  "rooting": {
-  "updated": "2026-12-06T19:16:32Z",
+  "updated": "2026-12-06T22:54:52Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13576,10 +13613,61 @@
     "quarters": [
      {
       "game": {
+       "id": "401874342",
+       "kickoff": "2027-01-01T21:00Z",
+       "state": "pre",
+       "detail": "1/1 - 4:00 PM EST",
+       "bowl": "Peach Bowl",
+       "site": "Mercedes-Benz Stadium, Atlanta, GA",
+       "teams": [
+        {
+         "id": "61",
+         "name": "Georgia",
+         "seed": 1,
+         "score": null,
+         "winner": false
+        },
+        {
+         "id": null,
+         "name": "TBD",
+         "seed": null,
+         "score": null,
+         "winner": false
+        }
+       ]
+      },
+      "top": 1,
+      "first": {
+       "id": "401874295",
+       "kickoff": "2026-12-19T01:00Z",
+       "state": "pre",
+       "detail": "12/18 - 8:00 PM EST",
+       "bowl": null,
+       "site": "LaVell Edwards Stadium, Provo, UT",
+       "teams": [
+        {
+         "id": "252",
+         "name": "BYU",
+         "seed": 8,
+         "score": null,
+         "winner": false
+        },
+        {
+         "id": "84",
+         "name": "Indiana",
+         "seed": 9,
+         "score": null,
+         "winner": false
+        }
+       ]
+      }
+     },
+     {
+      "game": {
        "id": "401874321",
        "kickoff": "2027-01-02T01:00Z",
        "state": "pre",
-       "detail": "TBD",
+       "detail": "1/1 - 8:00 PM EST",
        "bowl": "Rose Bowl",
        "site": "Rose Bowl, Pasadena, CA",
        "teams": [
@@ -13600,7 +13688,30 @@
        ]
       },
       "top": 4,
-      "first": null
+      "first": {
+       "id": "401874297",
+       "kickoff": "2026-12-19T20:30Z",
+       "state": "pre",
+       "detail": "12/19 - 3:30 PM EST",
+       "bowl": null,
+       "site": "DKR-Texas Memorial Stadium, Austin, TX",
+       "teams": [
+        {
+         "id": "251",
+         "name": "Texas",
+         "seed": 5,
+         "score": null,
+         "winner": false
+        },
+        {
+         "id": "68",
+         "name": "Boise State",
+         "seed": 12,
+         "score": null,
+         "winner": false
+        }
+       ]
+      }
      }
     ],
     "sites": [
@@ -13637,7 +13748,30 @@
        ]
       },
       "top": 2,
-      "first": null
+      "first": {
+       "id": "401874298",
+       "kickoff": "2026-12-20T00:30Z",
+       "state": "pre",
+       "detail": "12/19 - 7:30 PM EST",
+       "bowl": null,
+       "site": "Hard Rock Stadium, Miami Gardens, FL",
+       "teams": [
+        {
+         "id": "2390",
+         "name": "Miami",
+         "seed": 7,
+         "score": null,
+         "winner": false
+        },
+        {
+         "id": "2641",
+         "name": "Texas Tech",
+         "seed": 10,
+         "score": null,
+         "winner": false
+        }
+       ]
+      }
      },
      {
       "game": {
@@ -13665,7 +13799,30 @@
        ]
       },
       "top": 3,
-      "first": null
+      "first": {
+       "id": "401874296",
+       "kickoff": "2026-12-19T17:00Z",
+       "state": "pre",
+       "detail": "12/19 - 12:00 PM EST",
+       "bowl": null,
+       "site": "Neyland Stadium, Knoxville, TN",
+       "teams": [
+        {
+         "id": "2633",
+         "name": "Tennessee",
+         "seed": 6,
+         "score": null,
+         "winner": false
+        },
+        {
+         "id": "2294",
+         "name": "Iowa",
+         "seed": 11,
+         "score": null,
+         "winner": false
+        }
+       ]
+      }
      }
     ],
     "sites": [
@@ -13698,6 +13855,6 @@
     }
    ]
   },
-  "complete": false
+  "complete": true
  }
 }
