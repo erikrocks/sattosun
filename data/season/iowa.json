@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T18:30:14Z",
+ "updated": "2026-12-06T18:40:17Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -666,23 +666,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "1",
-       "YDS": "2",
-       "AVG": "2.0",
-       "TD": "0",
-       "LONG": "2",
-       "TGTS": "1"
+       "REC": "2",
+       "YDS": "10",
+       "AVG": "5.0",
+       "TD": "1",
+       "LONG": "8",
+       "TGTS": "2"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "16",
-     "YDS": "126",
-     "TD": "3",
+     "REC": "17",
+     "YDS": "134",
+     "TD": "4",
      "LONG": "16",
-     "TGTS": "29"
+     "TGTS": "30"
     },
     "defensive": {
      "TOT": "1",
@@ -2238,11 +2238,11 @@
      "live": true,
      "cats": {
       "punting": {
-       "NO": "2",
-       "YDS": "74",
-       "AVG": "37.0",
+       "NO": "3",
+       "YDS": "120",
+       "AVG": "40.0",
        "TB": "0",
-       "In 20": "0",
+       "In 20": "1",
        "LONG": "46"
       }
      }
@@ -2250,10 +2250,10 @@
    ],
    "totals": {
     "punting": {
-     "NO": "33",
-     "YDS": "1557",
+     "NO": "34",
+     "YDS": "1603",
      "TB": "3",
-     "In 20": "13",
+     "In 20": "14",
      "LONG": "65"
     }
    },
@@ -5464,8 +5464,8 @@
      "key": "noah fant",
      "name": "Noah Fant",
      "team": "NO",
-     "value": "126",
-     "line": "16 REC · 126 YDS · 3 TD"
+     "value": "134",
+     "line": "17 REC · 134 YDS · 4 TD"
     },
     {
      "key": "erick all",
