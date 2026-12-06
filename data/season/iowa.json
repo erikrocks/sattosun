@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T20:30:57Z",
+ "updated": "2026-12-06T20:41:00Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -2511,7 +2511,7 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "4",
+       "TOT": "5",
        "SOLO": "4",
        "SACKS": "0",
        "TFL": "3",
@@ -2524,7 +2524,7 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "45",
+     "TOT": "46",
      "SOLO": "27",
      "SACKS": "6",
      "TFL": "10",
@@ -2834,12 +2834,32 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-13",
+     "label": "Week 13",
+     "team": "GB",
+     "opp": "NO",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "16",
-     "SOLO": "10",
+     "TOT": "17",
+     "SOLO": "11",
      "SACKS": "0",
      "TFL": "0",
      "PD": "1",
@@ -2847,7 +2867,7 @@
      "TD": "0"
     }
    },
-   "gp": 8
+   "gp": 9
   },
   "kaleb johnson": {
    "name": "Kaleb Johnson",
@@ -5596,8 +5616,8 @@
      "key": "lukas van ness",
      "name": "Lukas Van Ness",
      "team": "GB",
-     "value": "45",
-     "line": "45 TOT · 27 SOLO · 10 TFL"
+     "value": "46",
+     "line": "46 TOT · 27 SOLO · 10 TFL"
     }
    ]
   },
