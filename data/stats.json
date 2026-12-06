@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "updated": "2026-12-06T19:40:44Z",
+ "updated": "2026-12-06T19:50:46Z",
  "source": "ESPN game summaries",
  "games": {
   "401873098": {
@@ -57,8 +57,8 @@
        "FG": "1/1",
        "PCT": "100.0",
        "LONG": "42",
-       "XP": "0/0",
-       "PTS": "3"
+       "XP": "1/1",
+       "PTS": "4"
       }
      }
     }
@@ -76,6 +76,21 @@
        "SOLO": "4",
        "SACKS": "0",
        "TFL": "3",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    },
+    "kristian welch": {
+     "team": "GB",
+     "id": "4036153",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
        "PD": "0",
        "QB HTS": "0",
        "TD": "0"
@@ -111,7 +126,7 @@
        "AVG": "4.0",
        "TD": "1",
        "LONG": "4",
-       "TGTS": "1"
+       "TGTS": "2"
       }
      }
     }

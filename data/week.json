@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-06T19:40:43Z",
+ "updated": "2026-12-06T19:50:45Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873098",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "14:55 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -53,7 +53,7 @@
    "id": "401873097",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "0:05 - 2nd",
+   "detail": "Halftime",
    "network": "CBS",
    "watch": [
     {
@@ -75,7 +75,7 @@
    "id": "401873102",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "8:36 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -86,7 +86,7 @@
    "venue": "Nissan Stadium, Nashville, TN",
    "away": {
     "abbr": "WAS",
-    "score": 3
+    "score": 10
    },
    "home": {
     "abbr": "TEN",
@@ -97,7 +97,7 @@
    "id": "401873099",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "11:17 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -108,7 +108,7 @@
    "venue": "Caesars Superdome, New Orleans, LA",
    "away": {
     "abbr": "GB",
-    "score": 10
+    "score": 13
    },
    "home": {
     "abbr": "NO",
@@ -119,7 +119,7 @@
    "id": "401873095",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "11:51 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -141,7 +141,7 @@
    "id": "401873101",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "9:23 - 3rd",
    "network": "CBS",
    "watch": [
     {

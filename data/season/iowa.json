@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T19:40:44Z",
+ "updated": "2026-12-06T19:50:46Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -245,7 +245,7 @@
        "AVG": "4.0",
        "TD": "1",
        "LONG": "4",
-       "TGTS": "1"
+       "TGTS": "2"
       }
      }
     }
@@ -256,7 +256,7 @@
      "YDS": "650",
      "TD": "9",
      "LONG": "56",
-     "TGTS": "74"
+     "TGTS": "75"
     },
     "defensive": {
      "TOT": "1",
@@ -2637,12 +2637,32 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-13",
+     "label": "Week 13",
+     "team": "GB",
+     "opp": "NO",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "6",
-     "SOLO": "3",
+     "TOT": "7",
+     "SOLO": "4",
      "SACKS": "0",
      "TFL": "0",
      "PD": "0",
@@ -2650,7 +2670,7 @@
      "TD": "0"
     }
    },
-   "gp": 5
+   "gp": 6
   },
   "nick niemann": {
    "name": "Nick Niemann",
@@ -3495,8 +3515,8 @@
        "FG": "1/1",
        "PCT": "100.0",
        "LONG": "42",
-       "XP": "0/0",
-       "PTS": "3"
+       "XP": "1/1",
+       "PTS": "4"
       }
      }
     }
@@ -3505,8 +3525,8 @@
     "kicking": {
      "FG": "25/29",
      "LONG": "57",
-     "XP": "19/22",
-     "PTS": "94"
+     "XP": "20/23",
+     "PTS": "95"
     }
    },
    "gp": 12
