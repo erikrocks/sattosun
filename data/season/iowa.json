@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T21:51:21Z",
+ "updated": "2026-12-06T22:01:23Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -5555,12 +5555,32 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-13",
+     "label": "Week 13",
+     "team": "ARI",
+     "opp": "PHI",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "1",
-     "SOLO": "0",
+     "TOT": "2",
+     "SOLO": "1",
      "SACKS": "0",
      "TFL": "0",
      "PD": "0",
@@ -5568,7 +5588,7 @@
      "TD": "0"
     }
    },
-   "gp": 1
+   "gp": 2
   },
   "geno stone": {
    "name": "Geno Stone",

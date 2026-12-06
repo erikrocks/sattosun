@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-06T21:51:21Z",
+ "updated": "2026-12-06T22:01:23Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873103",
    "kickoff": "2026-12-06T21:05Z",
    "state": "in",
-   "detail": "12:51 - 2nd",
+   "detail": "10:02 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -24,14 +24,14 @@
    },
    "home": {
     "abbr": "DEN",
-    "score": 6
+    "score": 13
    }
   },
   {
    "id": "401873104",
    "kickoff": "2026-12-06T21:05Z",
    "state": "in",
-   "detail": "13:09 - 2nd",
+   "detail": "8:50 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -42,7 +42,7 @@
    "venue": "State Farm Stadium, Glendale, AZ",
    "away": {
     "abbr": "PHI",
-    "score": 7
+    "score": 14
    },
    "home": {
     "abbr": "ARI",
@@ -53,7 +53,7 @@
    "id": "401873106",
    "kickoff": "2026-12-06T21:25Z",
    "state": "in",
-   "detail": "2:38 - 1st",
+   "detail": "0:41 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -75,7 +75,7 @@
    "id": "401873105",
    "kickoff": "2026-12-06T21:25Z",
    "state": "in",
-   "detail": "4:24 - 1st",
+   "detail": "1:16 - 1st",
    "network": "CBS",
    "watch": [
     {
