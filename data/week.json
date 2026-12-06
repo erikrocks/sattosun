@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-06T19:50:45Z",
+ "updated": "2026-12-06T20:00:48Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873098",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "14:55 - 3rd",
+   "detail": "12:07 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873100",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "13:43 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -46,14 +46,14 @@
    },
    "home": {
     "abbr": "CHI",
-    "score": 10
+    "score": 17
    }
   },
   {
    "id": "401873097",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "10:48 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -68,14 +68,14 @@
    },
    "home": {
     "abbr": "CLE",
-    "score": 14
+    "score": 20
    }
   },
   {
    "id": "401873102",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "8:36 - 3rd",
+   "detail": "4:33 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -97,7 +97,7 @@
    "id": "401873099",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "11:17 - 3rd",
+   "detail": "6:14 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -108,18 +108,18 @@
    "venue": "Caesars Superdome, New Orleans, LA",
    "away": {
     "abbr": "GB",
-    "score": 13
+    "score": 20
    },
    "home": {
     "abbr": "NO",
-    "score": 10
+    "score": 13
    }
   },
   {
    "id": "401873095",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "11:51 - 3rd",
+   "detail": "7:53 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -141,7 +141,7 @@
    "id": "401873101",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "9:23 - 3rd",
+   "detail": "4:09 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -152,7 +152,7 @@
    "venue": "Raymond James Stadium, Tampa, FL",
    "away": {
     "abbr": "LAC",
-    "score": 3
+    "score": 6
    },
    "home": {
     "abbr": "TB",
