@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T21:01:05Z",
+ "updated": "2026-12-06T21:11:10Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -236,8 +236,8 @@
      "team": "SF",
      "opp": "NYG",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "W 33-23",
+     "live": false,
      "cats": {
       "receiving": {
        "REC": "3",
@@ -3059,6 +3059,24 @@
        "TGTS": "2"
       }
      }
+    },
+    {
+     "key": "2-13",
+     "label": "Week 13",
+     "team": "GB",
+     "opp": "NO",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "rushing": {
+       "CAR": "5",
+       "YDS": "12",
+       "AVG": "2.4",
+       "TD": "0",
+       "LONG": "6"
+      }
+     }
     }
    ],
    "totals": {
@@ -3069,8 +3087,8 @@
      "TD": "0"
     },
     "rushing": {
-     "CAR": "60",
-     "YDS": "227",
+     "CAR": "65",
+     "YDS": "239",
      "TD": "1",
      "LONG": "34"
     },
@@ -3087,7 +3105,7 @@
      "TGTS": "5"
     }
    },
-   "gp": 9
+   "gp": 10
   },
   "tj hockenson": {
    "name": "T.J. Hockenson",
@@ -5561,8 +5579,8 @@
      "key": "kaleb johnson",
      "name": "Kaleb Johnson",
      "team": "GB",
-     "value": "227",
-     "line": "60 CAR · 227 YDS · 1 TD"
+     "value": "239",
+     "line": "65 CAR · 239 YDS · 1 TD"
     },
     {
      "key": "tyler goodson",

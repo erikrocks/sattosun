@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "updated": "2026-12-06T21:01:05Z",
+ "updated": "2026-12-06T21:11:10Z",
  "source": "ESPN game summaries",
  "games": {
   "401873098": {
@@ -49,6 +49,19 @@
   "401873099": {
    "final": false,
    "players": {
+    "kaleb johnson": {
+     "team": "GB",
+     "id": "4819231",
+     "cats": {
+      "rushing": {
+       "CAR": "5",
+       "YDS": "12",
+       "AVG": "2.4",
+       "TD": "0",
+       "LONG": "6"
+      }
+     }
+    },
     "lukas van ness": {
      "team": "GB",
      "id": "4686906",
@@ -111,7 +124,7 @@
    }
   },
   "401873095": {
-   "final": false,
+   "final": true,
    "players": {
     "george kittle": {
      "team": "SF",
@@ -149,6 +162,14 @@
   },
   "401873101": {
    "final": true,
+   "players": {}
+  },
+  "401873103": {
+   "final": false,
+   "players": {}
+  },
+  "401873104": {
+   "final": false,
    "players": {}
   },
   "401873096": {
