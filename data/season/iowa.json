@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T23:21:42Z",
+ "updated": "2026-12-06T23:31:45Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -3348,23 +3348,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "3",
-       "YDS": "47",
-       "AVG": "15.7",
+       "REC": "4",
+       "YDS": "68",
+       "AVG": "17.0",
        "TD": "0",
        "LONG": "24",
-       "TGTS": "3"
+       "TGTS": "4"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "49",
-     "YDS": "503",
+     "REC": "50",
+     "YDS": "524",
      "TD": "4",
      "LONG": "25",
-     "TGTS": "60"
+     "TGTS": "61"
     },
     "defensive": {
      "TOT": "2",
@@ -3860,7 +3860,7 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "5",
+       "TOT": "6",
        "SOLO": "3",
        "SACKS": "1",
        "TFL": "1",
@@ -3873,7 +3873,7 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "62",
+     "TOT": "63",
      "SOLO": "35",
      "SACKS": "1",
      "TFL": "6",
@@ -5651,8 +5651,8 @@
      "key": "tj hockenson",
      "name": "T.J. Hockenson",
      "team": "MIN",
-     "value": "503",
-     "line": "49 REC · 503 YDS · 4 TD"
+     "value": "524",
+     "line": "50 REC · 524 YDS · 4 TD"
     },
     {
      "key": "noah fant",
@@ -5719,8 +5719,8 @@
      "key": "cooper dejean",
      "name": "Cooper DeJean",
      "team": "PHI",
-     "value": "62",
-     "line": "62 TOT · 35 SOLO · 6 TFL"
+     "value": "63",
+     "line": "63 TOT · 35 SOLO · 6 TFL"
     },
     {
      "key": "jack campbell",
