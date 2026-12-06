@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T18:00:04Z",
+ "updated": "2026-12-06T18:10:07Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -895,6 +895,25 @@
        "TGTS": "5"
       }
      }
+    },
+    {
+     "key": "2-13",
+     "label": "Week 13",
+     "team": "DET",
+     "opp": "ATL",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "receiving": {
+       "REC": "0",
+       "YDS": "0",
+       "AVG": "0.0",
+       "TD": "0",
+       "LONG": "0",
+       "TGTS": "1"
+      }
+     }
     }
    ],
    "totals": {
@@ -903,7 +922,7 @@
      "YDS": "521",
      "TD": "4",
      "LONG": "47",
-     "TGTS": "64"
+     "TGTS": "65"
     },
     "rushing": {
      "CAR": "1",
@@ -912,7 +931,7 @@
      "LONG": "2"
     }
    },
-   "gp": 11
+   "gp": 12
   },
   "jack campbell": {
    "name": "Jack Campbell",
@@ -2189,18 +2208,37 @@
        "LONG": "46"
       }
      }
+    },
+    {
+     "key": "2-13",
+     "label": "Week 13",
+     "team": "CHI",
+     "opp": "JAX",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "punting": {
+       "NO": "1",
+       "YDS": "46",
+       "AVG": "46.0",
+       "TB": "0",
+       "In 20": "0",
+       "LONG": "46"
+      }
+     }
     }
    ],
    "totals": {
     "punting": {
-     "NO": "31",
-     "YDS": "1483",
+     "NO": "32",
+     "YDS": "1529",
      "TB": "3",
      "In 20": "13",
      "LONG": "65"
     }
    },
-   "gp": 10
+   "gp": 11
   },
   "lukas van ness": {
    "name": "Lukas Van Ness",
@@ -2424,20 +2462,40 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-13",
+     "label": "Week 13",
+     "team": "GB",
+     "opp": "NO",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "1",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "41",
-     "SOLO": "23",
+     "TOT": "42",
+     "SOLO": "24",
      "SACKS": "6",
-     "TFL": "7",
+     "TFL": "8",
      "PD": "1",
      "QB HTS": "13",
      "TD": "0"
     }
    },
-   "gp": 11
+   "gp": 12
   },
   "kristian welch": {
    "name": "Kristian Welch",
@@ -5462,8 +5520,8 @@
      "key": "lukas van ness",
      "name": "Lukas Van Ness",
      "team": "GB",
-     "value": "41",
-     "line": "41 TOT · 23 SOLO · 7 TFL"
+     "value": "42",
+     "line": "42 TOT · 24 SOLO · 8 TFL"
     }
    ]
   },

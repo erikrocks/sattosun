@@ -1,9 +1,83 @@
 {
  "season": 2026,
  "week": 13,
- "updated": "2026-12-06T18:00:04Z",
+ "updated": "2026-12-06T18:10:07Z",
  "source": "ESPN game summaries",
  "games": {
+  "401873098": {
+   "final": false,
+   "players": {
+    "sam laporta": {
+     "team": "DET",
+     "id": "4430027",
+     "cats": {
+      "receiving": {
+       "REC": "0",
+       "YDS": "0",
+       "AVG": "0.0",
+       "TD": "0",
+       "LONG": "0",
+       "TGTS": "1"
+      }
+     }
+    }
+   }
+  },
+  "401873100": {
+   "final": false,
+   "players": {
+    "tory taylor": {
+     "team": "CHI",
+     "id": "4686889",
+     "cats": {
+      "punting": {
+       "NO": "1",
+       "YDS": "46",
+       "AVG": "46.0",
+       "TB": "0",
+       "In 20": "0",
+       "LONG": "46"
+      }
+     }
+    }
+   }
+  },
+  "401873097": {
+   "final": false,
+   "players": {}
+  },
+  "401873102": {
+   "final": false,
+   "players": {}
+  },
+  "401873099": {
+   "final": false,
+   "players": {
+    "lukas van ness": {
+     "team": "GB",
+     "id": "4686906",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "1",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873095": {
+   "final": false,
+   "players": {}
+  },
+  "401873101": {
+   "final": false,
+   "players": {}
+  },
   "401873096": {
    "final": true,
    "players": {

@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-06T18:00:04Z",
+ "updated": "2026-12-06T18:10:06Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873098",
    "kickoff": "2026-12-06T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "12:25 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -30,8 +30,8 @@
   {
    "id": "401873100",
    "kickoff": "2026-12-06T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "11:30 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -52,8 +52,8 @@
   {
    "id": "401873097",
    "kickoff": "2026-12-06T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "13:10 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -68,14 +68,14 @@
    },
    "home": {
     "abbr": "CLE",
-    "score": 0
+    "score": 7
    }
   },
   {
    "id": "401873102",
    "kickoff": "2026-12-06T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "13:47 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -90,14 +90,14 @@
    },
    "home": {
     "abbr": "TEN",
-    "score": 0
+    "score": 7
    }
   },
   {
    "id": "401873099",
    "kickoff": "2026-12-06T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "13:59 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -118,8 +118,8 @@
   {
    "id": "401873095",
    "kickoff": "2026-12-06T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "11:58 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -134,14 +134,14 @@
    },
    "home": {
     "abbr": "NYG",
-    "score": 0
+    "score": 3
    }
   },
   {
    "id": "401873101",
    "kickoff": "2026-12-06T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "9:45 - 1st",
    "network": "CBS",
    "watch": [
     {
