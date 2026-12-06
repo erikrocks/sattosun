@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T20:41:00Z",
+ "updated": "2026-12-06T20:51:02Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -240,23 +240,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "1",
-       "YDS": "4",
-       "AVG": "4.0",
+       "REC": "3",
+       "YDS": "58",
+       "AVG": "19.3",
        "TD": "1",
-       "LONG": "4",
-       "TGTS": "3"
+       "LONG": "48",
+       "TGTS": "5"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "50",
-     "YDS": "650",
+     "REC": "52",
+     "YDS": "704",
      "TD": "9",
      "LONG": "56",
-     "TGTS": "76"
+     "TGTS": "78"
     },
     "defensive": {
      "TOT": "1",
@@ -949,7 +949,7 @@
        "AVG": "7.7",
        "TD": "0",
        "LONG": "9",
-       "TGTS": "6"
+       "TGTS": "7"
       }
      }
     }
@@ -960,7 +960,7 @@
      "YDS": "544",
      "TD": "4",
      "LONG": "47",
-     "TGTS": "70"
+     "TGTS": "71"
     },
     "rushing": {
      "CAR": "1",
@@ -2648,7 +2648,7 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "1",
+       "TOT": "2",
        "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
@@ -2661,7 +2661,7 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "7",
+     "TOT": "8",
      "SOLO": "4",
      "SACKS": "0",
      "TFL": "0",
@@ -2845,7 +2845,7 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "1",
+       "TOT": "2",
        "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
@@ -2858,7 +2858,7 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "17",
+     "TOT": "18",
      "SOLO": "11",
      "SACKS": "0",
      "TFL": "0",
@@ -3532,21 +3532,21 @@
      "live": true,
      "cats": {
       "kicking": {
-       "FG": "1/1",
+       "FG": "2/2",
        "PCT": "100.0",
-       "LONG": "42",
+       "LONG": "49",
        "XP": "2/2",
-       "PTS": "5"
+       "PTS": "8"
       }
      }
     }
    ],
    "totals": {
     "kicking": {
-     "FG": "25/29",
+     "FG": "26/30",
      "LONG": "57",
      "XP": "21/24",
-     "PTS": "96"
+     "PTS": "99"
     }
    },
    "gp": 12
@@ -5520,8 +5520,8 @@
      "key": "george kittle",
      "name": "George Kittle",
      "team": "SF",
-     "value": "650",
-     "line": "50 REC · 650 YDS · 9 TD"
+     "value": "704",
+     "line": "52 REC · 704 YDS · 9 TD"
     },
     {
      "key": "sam laporta",
