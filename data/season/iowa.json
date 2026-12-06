@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T21:21:15Z",
+ "updated": "2026-12-06T21:31:17Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -3317,15 +3317,34 @@
        "TGTS": "6"
       }
      }
+    },
+    {
+     "key": "2-13",
+     "label": "Week 13",
+     "team": "MIN",
+     "opp": "CAR",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "receiving": {
+       "REC": "1",
+       "YDS": "12",
+       "AVG": "12.0",
+       "TD": "0",
+       "LONG": "12",
+       "TGTS": "1"
+      }
+     }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "46",
-     "YDS": "456",
+     "REC": "47",
+     "YDS": "468",
      "TD": "4",
      "LONG": "25",
-     "TGTS": "57"
+     "TGTS": "58"
     },
     "defensive": {
      "TOT": "2",
@@ -3337,7 +3356,7 @@
      "TD": "0"
     }
    },
-   "gp": 10
+   "gp": 11
   },
   "drew stevens": {
    "name": "Drew Stevens",
@@ -3821,8 +3840,8 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "1",
-       "SOLO": "1",
+       "TOT": "3",
+       "SOLO": "2",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -3834,8 +3853,8 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "58",
-     "SOLO": "33",
+     "TOT": "60",
+     "SOLO": "34",
      "SACKS": "0",
      "TFL": "5",
      "PD": "6",
@@ -4115,31 +4134,11 @@
        "TD": "0"
       }
      }
-    },
-    {
-     "key": "2-13",
-     "label": "Week 13",
-     "team": "ARI",
-     "opp": "PHI",
-     "at": false,
-     "result": "",
-     "live": true,
-     "cats": {
-      "defensive": {
-       "TOT": "1",
-       "SOLO": "0",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "11",
+     "TOT": "10",
      "SOLO": "5",
      "SACKS": "0",
      "TFL": "0",
@@ -4148,7 +4147,7 @@
      "TD": "0"
     }
    },
-   "gp": 9
+   "gp": 8
   },
   "chauncey golston": {
    "name": "Chauncey Golston",
@@ -4459,11 +4458,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-13",
+     "label": "Week 13",
+     "team": "DEN",
+     "opp": "MIA",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "35",
+     "TOT": "36",
      "SOLO": "22",
      "SACKS": "0",
      "TFL": "0",
@@ -4482,7 +4501,7 @@
      "REC": "1"
     }
    },
-   "gp": 10
+   "gp": 11
   },
   "xavier nwankpa": {
    "name": "Xavier Nwankpa",
@@ -5592,8 +5611,8 @@
      "key": "tj hockenson",
      "name": "T.J. Hockenson",
      "team": "MIN",
-     "value": "456",
-     "line": "46 REC · 456 YDS · 4 TD"
+     "value": "468",
+     "line": "47 REC · 468 YDS · 4 TD"
     },
     {
      "key": "noah fant",
@@ -5660,8 +5679,8 @@
      "key": "cooper dejean",
      "name": "Cooper DeJean",
      "team": "PHI",
-     "value": "58",
-     "line": "58 TOT · 33 SOLO · 5 TFL"
+     "value": "60",
+     "line": "60 TOT · 34 SOLO · 5 TFL"
     },
     {
      "key": "jack campbell",

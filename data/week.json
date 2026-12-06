@@ -2,36 +2,14 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-06T21:21:13Z",
+ "updated": "2026-12-06T21:31:17Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873097",
-   "kickoff": "2026-12-06T18:00Z",
-   "state": "in",
-   "detail": "0:43 - 4th",
-   "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
-   "venue": "Huntington Bank Field, Cleveland, OH",
-   "away": {
-    "abbr": "CIN",
-    "score": 10
-   },
-   "home": {
-    "abbr": "CLE",
-    "score": 27
-   }
-  },
   {
    "id": "401873103",
    "kickoff": "2026-12-06T21:05Z",
    "state": "in",
-   "detail": "6:23 - 1st",
+   "detail": "2:06 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -42,7 +20,7 @@
    "venue": "Empower Field at Mile High, Denver, CO",
    "away": {
     "abbr": "MIA",
-    "score": 0
+    "score": 3
    },
    "home": {
     "abbr": "DEN",
@@ -53,7 +31,7 @@
    "id": "401873104",
    "kickoff": "2026-12-06T21:05Z",
    "state": "in",
-   "detail": "6:30 - 1st",
+   "detail": "4:52 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -64,11 +42,55 @@
    "venue": "State Farm Stadium, Glendale, AZ",
    "away": {
     "abbr": "PHI",
-    "score": 0
+    "score": 7
    },
    "home": {
     "abbr": "ARI",
     "score": 7
+   }
+  },
+  {
+   "id": "401873106",
+   "kickoff": "2026-12-06T21:25Z",
+   "state": "in",
+   "detail": "11:40 - 1st",
+   "network": "CBS",
+   "watch": [
+    {
+     "name": "CBS",
+     "type": "TV"
+    }
+   ],
+   "venue": "U.S. Bank Stadium, Minneapolis, MN",
+   "away": {
+    "abbr": "CAR",
+    "score": 0
+   },
+   "home": {
+    "abbr": "MIN",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873105",
+   "kickoff": "2026-12-06T21:25Z",
+   "state": "in",
+   "detail": "12:56 - 1st",
+   "network": "CBS",
+   "watch": [
+    {
+     "name": "CBS",
+     "type": "TV"
+    }
+   ],
+   "venue": "Gillette Stadium, Foxborough, MA",
+   "away": {
+    "abbr": "BUF",
+    "score": 0
+   },
+   "home": {
+    "abbr": "NE",
+    "score": 0
    }
   },
   {
@@ -102,6 +124,23 @@
    },
    "home": {
     "abbr": "CHI",
+    "score": 27
+   }
+  },
+  {
+   "id": "401873097",
+   "kickoff": "2026-12-06T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "CBS",
+   "watch": [],
+   "venue": "Huntington Bank Field, Cleveland, OH",
+   "away": {
+    "abbr": "CIN",
+    "score": 10
+   },
+   "home": {
+    "abbr": "CLE",
     "score": 27
    }
   },
@@ -171,50 +210,6 @@
    "home": {
     "abbr": "TB",
     "score": 20
-   }
-  },
-  {
-   "id": "401873106",
-   "kickoff": "2026-12-06T21:25Z",
-   "state": "pre",
-   "detail": "",
-   "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
-   "venue": "U.S. Bank Stadium, Minneapolis, MN",
-   "away": {
-    "abbr": "CAR",
-    "score": 0
-   },
-   "home": {
-    "abbr": "MIN",
-    "score": 0
-   }
-  },
-  {
-   "id": "401873105",
-   "kickoff": "2026-12-06T21:25Z",
-   "state": "pre",
-   "detail": "",
-   "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
-   "venue": "Gillette Stadium, Foxborough, MA",
-   "away": {
-    "abbr": "BUF",
-    "score": 0
-   },
-   "home": {
-    "abbr": "NE",
-    "score": 0
    }
   },
   {

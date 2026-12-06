@@ -1,38 +1,15 @@
 {
  "season": 2026,
  "week": 13,
- "updated": "2026-12-06T21:21:15Z",
+ "updated": "2026-12-06T21:31:17Z",
  "source": "ESPN game summaries",
  "games": {
-  "401873097": {
-   "final": false,
-   "players": {}
-  },
   "401873103": {
    "final": false,
-   "players": {}
-  },
-  "401873104": {
-   "final": false,
    "players": {
-    "cooper dejean": {
-     "team": "PHI",
-     "id": "4682618",
-     "cats": {
-      "defensive": {
-       "TOT": "1",
-       "SOLO": "1",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    },
-    "karson sharar": {
-     "team": "ARI",
-     "id": "4709695",
+    "riley moss": {
+     "team": "DEN",
+     "id": "4382401",
      "cats": {
       "defensive": {
        "TOT": "1",
@@ -46,6 +23,49 @@
      }
     }
    }
+  },
+  "401873104": {
+   "final": false,
+   "players": {
+    "cooper dejean": {
+     "team": "PHI",
+     "id": "4682618",
+     "cats": {
+      "defensive": {
+       "TOT": "3",
+       "SOLO": "2",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873106": {
+   "final": false,
+   "players": {
+    "tj hockenson": {
+     "team": "MIN",
+     "id": "4036133",
+     "cats": {
+      "receiving": {
+       "REC": "1",
+       "YDS": "12",
+       "AVG": "12.0",
+       "TD": "0",
+       "LONG": "12",
+       "TGTS": "1"
+      }
+     }
+    }
+   }
+  },
+  "401873105": {
+   "final": false,
+   "players": {}
   },
   "401873098": {
    "final": true,
@@ -84,6 +104,10 @@
      }
     }
    }
+  },
+  "401873097": {
+   "final": true,
+   "players": {}
   },
   "401873102": {
    "final": true,
