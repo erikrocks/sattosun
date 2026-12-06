@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "updated": "2026-12-06T20:51:02Z",
+ "updated": "2026-12-06T21:01:05Z",
  "source": "ESPN game summaries",
  "games": {
   "401873098": {
@@ -45,24 +45,6 @@
   "401873097": {
    "final": false,
    "players": {}
-  },
-  "401873102": {
-   "final": false,
-   "players": {
-    "drew stevens": {
-     "team": "WAS",
-     "id": "5081335",
-     "cats": {
-      "kicking": {
-       "FG": "2/2",
-       "PCT": "100.0",
-       "LONG": "49",
-       "XP": "2/2",
-       "PTS": "8"
-      }
-     }
-    }
-   }
   },
   "401873099": {
    "final": false,
@@ -147,8 +129,26 @@
     }
    }
   },
+  "401873102": {
+   "final": true,
+   "players": {
+    "drew stevens": {
+     "team": "WAS",
+     "id": "5081335",
+     "cats": {
+      "kicking": {
+       "FG": "2/2",
+       "PCT": "100.0",
+       "LONG": "49",
+       "XP": "2/2",
+       "PTS": "8"
+      }
+     }
+    }
+   }
+  },
   "401873101": {
-   "final": false,
+   "final": true,
    "players": {}
   },
   "401873096": {

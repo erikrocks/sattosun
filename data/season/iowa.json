@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T20:51:02Z",
+ "updated": "2026-12-06T21:01:05Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -3528,8 +3528,8 @@
      "team": "WAS",
      "opp": "TEN",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "L 20-27",
+     "live": false,
      "cats": {
       "kicking": {
        "FG": "2/2",
