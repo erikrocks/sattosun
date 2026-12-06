@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T19:16:21Z",
+ "updated": "2026-12-06T19:20:39Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -2238,9 +2238,9 @@
      "live": true,
      "cats": {
       "punting": {
-       "NO": "5",
-       "YDS": "222",
-       "AVG": "44.4",
+       "NO": "6",
+       "YDS": "272",
+       "AVG": "45.3",
        "TB": "0",
        "In 20": "3",
        "LONG": "53"
@@ -2250,8 +2250,8 @@
    ],
    "totals": {
     "punting": {
-     "NO": "36",
-     "YDS": "1705",
+     "NO": "37",
+     "YDS": "1755",
      "TB": "3",
      "In 20": "16",
      "LONG": "65"
@@ -2492,10 +2492,10 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "3",
-       "SOLO": "3",
+       "TOT": "4",
+       "SOLO": "4",
        "SACKS": "0",
-       "TFL": "2",
+       "TFL": "3",
        "PD": "0",
        "QB HTS": "0",
        "TD": "0"
@@ -2505,10 +2505,10 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "44",
-     "SOLO": "26",
+     "TOT": "45",
+     "SOLO": "27",
      "SACKS": "6",
-     "TFL": "9",
+     "TFL": "10",
      "PD": "1",
      "QB HTS": "13",
      "TD": "0"
@@ -5539,8 +5539,8 @@
      "key": "lukas van ness",
      "name": "Lukas Van Ness",
      "team": "GB",
-     "value": "44",
-     "line": "44 TOT · 26 SOLO · 9 TFL"
+     "value": "45",
+     "line": "45 TOT · 27 SOLO · 10 TFL"
     }
    ]
   },
