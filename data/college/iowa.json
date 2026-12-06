@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T00:34:35Z",
+ "updated": "2026-12-06T00:44:45Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -13077,7 +13077,7 @@
   }
  ],
  "rooting": {
-  "updated": "2026-12-06T00:34:35Z",
+  "updated": "2026-12-06T00:44:45Z",
   "default": "playoff",
   "views": {
    "playoff": {
@@ -13144,7 +13144,7 @@
       "id": "401869545",
       "kickoff": "2026-12-05T21:00Z",
       "state": "in",
-      "detail": "2:00 - 4th",
+      "detail": "1:14 - 4th",
       "network": "",
       "away": {
        "id": "251",
@@ -13158,7 +13158,7 @@
        "abbr": "UGA",
        "name": "Georgia",
        "rank": 1,
-       "score": 27
+       "score": 34
       },
       "winner": null,
       "pick": "251",
