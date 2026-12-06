@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T18:10:07Z",
+ "updated": "2026-12-06T18:20:11Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -906,23 +906,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "0",
-       "YDS": "0",
-       "AVG": "0.0",
+       "REC": "1",
+       "YDS": "8",
+       "AVG": "8.0",
        "TD": "0",
-       "LONG": "0",
-       "TGTS": "1"
+       "LONG": "8",
+       "TGTS": "2"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "43",
-     "YDS": "521",
+     "REC": "44",
+     "YDS": "529",
      "TD": "4",
      "LONG": "47",
-     "TGTS": "65"
+     "TGTS": "66"
     },
     "rushing": {
      "CAR": "1",
@@ -5431,8 +5431,8 @@
      "key": "sam laporta",
      "name": "Sam LaPorta",
      "team": "DET",
-     "value": "521",
-     "line": "43 REC · 521 YDS · 4 TD"
+     "value": "529",
+     "line": "44 REC · 529 YDS · 4 TD"
     },
     {
      "key": "tj hockenson",
