@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-06T19:20:38Z",
+ "updated": "2026-12-06T19:30:41Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873098",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "3:42 - 2nd",
+   "detail": "0:34 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873100",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "2:55 - 2nd",
+   "detail": "0:28 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -46,14 +46,14 @@
    },
    "home": {
     "abbr": "CHI",
-    "score": 0
+    "score": 7
    }
   },
   {
    "id": "401873097",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "3:32 - 2nd",
+   "detail": "0:44 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -75,7 +75,7 @@
    "id": "401873102",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "1:08 - 2nd",
+   "detail": "Halftime",
    "network": "CBS",
    "watch": [
     {
@@ -86,7 +86,7 @@
    "venue": "Nissan Stadium, Nashville, TN",
    "away": {
     "abbr": "WAS",
-    "score": 0
+    "score": 3
    },
    "home": {
     "abbr": "TEN",
@@ -97,7 +97,7 @@
    "id": "401873099",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "1:01 - 2nd",
+   "detail": "Halftime",
    "network": "Fox",
    "watch": [
     {
@@ -119,7 +119,7 @@
    "id": "401873095",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "1:18 - 2nd",
+   "detail": "0:03 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -130,7 +130,7 @@
    "venue": "MetLife Stadium, East Rutherford, NJ",
    "away": {
     "abbr": "SF",
-    "score": 13
+    "score": 20
    },
    "home": {
     "abbr": "NYG",
@@ -141,7 +141,7 @@
    "id": "401873101",
    "kickoff": "2026-12-06T18:00Z",
    "state": "in",
-   "detail": "0:35 - 2nd",
+   "detail": "Halftime",
    "network": "CBS",
    "watch": [
     {

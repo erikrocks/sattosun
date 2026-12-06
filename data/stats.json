@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "updated": "2026-12-06T19:20:39Z",
+ "updated": "2026-12-06T19:30:41Z",
  "source": "ESPN game summaries",
  "games": {
   "401873098": {
@@ -12,12 +12,12 @@
      "id": "4430027",
      "cats": {
       "receiving": {
-       "REC": "2",
-       "YDS": "14",
-       "AVG": "7.0",
+       "REC": "3",
+       "YDS": "23",
+       "AVG": "7.7",
        "TD": "0",
-       "LONG": "8",
-       "TGTS": "3"
+       "LONG": "9",
+       "TGTS": "5"
       }
      }
     }
@@ -48,7 +48,21 @@
   },
   "401873102": {
    "final": false,
-   "players": {}
+   "players": {
+    "drew stevens": {
+     "team": "WAS",
+     "id": "5081335",
+     "cats": {
+      "kicking": {
+       "FG": "1/1",
+       "PCT": "100.0",
+       "LONG": "42",
+       "XP": "0/0",
+       "PTS": "3"
+      }
+     }
+    }
+   }
   },
   "401873099": {
    "final": false,
@@ -86,7 +100,22 @@
   },
   "401873095": {
    "final": false,
-   "players": {}
+   "players": {
+    "george kittle": {
+     "team": "SF",
+     "id": "3040151",
+     "cats": {
+      "receiving": {
+       "REC": "1",
+       "YDS": "4",
+       "AVG": "4.0",
+       "TD": "1",
+       "LONG": "4",
+       "TGTS": "1"
+      }
+     }
+    }
+   }
   },
   "401873101": {
    "final": false,

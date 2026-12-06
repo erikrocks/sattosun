@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-06T19:20:39Z",
+ "updated": "2026-12-06T19:30:41Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -229,15 +229,34 @@
        "TGTS": "8"
       }
      }
+    },
+    {
+     "key": "2-13",
+     "label": "Week 13",
+     "team": "SF",
+     "opp": "NYG",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "receiving": {
+       "REC": "1",
+       "YDS": "4",
+       "AVG": "4.0",
+       "TD": "1",
+       "LONG": "4",
+       "TGTS": "1"
+      }
+     }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "49",
-     "YDS": "646",
-     "TD": "8",
+     "REC": "50",
+     "YDS": "650",
+     "TD": "9",
      "LONG": "56",
-     "TGTS": "73"
+     "TGTS": "74"
     },
     "defensive": {
      "TOT": "1",
@@ -254,7 +273,7 @@
      "REC": "0"
     }
    },
-   "gp": 11
+   "gp": 12
   },
   "anthony nelson": {
    "name": "Anthony Nelson",
@@ -925,23 +944,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "2",
-       "YDS": "14",
-       "AVG": "7.0",
+       "REC": "3",
+       "YDS": "23",
+       "AVG": "7.7",
        "TD": "0",
-       "LONG": "8",
-       "TGTS": "3"
+       "LONG": "9",
+       "TGTS": "5"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "45",
-     "YDS": "535",
+     "REC": "46",
+     "YDS": "544",
      "TD": "4",
      "LONG": "47",
-     "TGTS": "67"
+     "TGTS": "69"
     },
     "rushing": {
      "CAR": "1",
@@ -3462,17 +3481,35 @@
        "PTS": "9"
       }
      }
+    },
+    {
+     "key": "2-13",
+     "label": "Week 13",
+     "team": "WAS",
+     "opp": "TEN",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "kicking": {
+       "FG": "1/1",
+       "PCT": "100.0",
+       "LONG": "42",
+       "XP": "0/0",
+       "PTS": "3"
+      }
+     }
     }
    ],
    "totals": {
     "kicking": {
-     "FG": "24/28",
+     "FG": "25/29",
      "LONG": "57",
      "XP": "19/22",
-     "PTS": "91"
+     "PTS": "94"
     }
    },
-   "gp": 11
+   "gp": 12
   },
   "cooper dejean": {
    "name": "Cooper DeJean",
@@ -5443,15 +5480,15 @@
      "key": "george kittle",
      "name": "George Kittle",
      "team": "SF",
-     "value": "646",
-     "line": "49 REC · 646 YDS · 8 TD"
+     "value": "650",
+     "line": "50 REC · 650 YDS · 9 TD"
     },
     {
      "key": "sam laporta",
      "name": "Sam LaPorta",
      "team": "DET",
-     "value": "535",
-     "line": "45 REC · 535 YDS · 4 TD"
+     "value": "544",
+     "line": "46 REC · 544 YDS · 4 TD"
     },
     {
      "key": "tj hockenson",
