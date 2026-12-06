@@ -2,26 +2,9 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-05T19:14:45Z",
+ "updated": "2026-12-06T17:40:00Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873096",
-   "kickoff": "2026-12-04T01:15Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Prime Video",
-   "watch": [],
-   "venue": "SoFi Stadium, Inglewood, CA",
-   "away": {
-    "abbr": "KC",
-    "score": 17
-   },
-   "home": {
-    "abbr": "LAR",
-    "score": 10
-   }
-  },
   {
    "id": "401873098",
    "kickoff": "2026-12-06T18:00Z",
@@ -284,6 +267,23 @@
    "home": {
     "abbr": "PIT",
     "score": 0
+   }
+  },
+  {
+   "id": "401873096",
+   "kickoff": "2026-12-04T01:15Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Prime Video",
+   "watch": [],
+   "venue": "SoFi Stadium, Inglewood, CA",
+   "away": {
+    "abbr": "KC",
+    "score": 17
+   },
+   "home": {
+    "abbr": "LAR",
+    "score": 10
    }
   },
   {
