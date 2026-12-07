@@ -2,43 +2,9 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-07T00:42:08Z",
+ "updated": "2026-12-07T01:00:00Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873106",
-   "kickoff": "2026-12-06T21:25Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "CBS",
-   "watch": [],
-   "venue": "U.S. Bank Stadium, Minneapolis, MN",
-   "away": {
-    "abbr": "CAR",
-    "score": 17
-   },
-   "home": {
-    "abbr": "MIN",
-    "score": 30
-   }
-  },
-  {
-   "id": "401873105",
-   "kickoff": "2026-12-06T21:25Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "CBS",
-   "watch": [],
-   "venue": "Gillette Stadium, Foxborough, MA",
-   "away": {
-    "abbr": "BUF",
-    "score": 24
-   },
-   "home": {
-    "abbr": "NE",
-    "score": 26
-   }
-  },
   {
    "id": "401873098",
    "kickoff": "2026-12-06T18:00Z",
@@ -190,6 +156,40 @@
    "home": {
     "abbr": "ARI",
     "score": 39
+   }
+  },
+  {
+   "id": "401873106",
+   "kickoff": "2026-12-06T21:25Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "CBS",
+   "watch": [],
+   "venue": "U.S. Bank Stadium, Minneapolis, MN",
+   "away": {
+    "abbr": "CAR",
+    "score": 17
+   },
+   "home": {
+    "abbr": "MIN",
+    "score": 30
+   }
+  },
+  {
+   "id": "401873105",
+   "kickoff": "2026-12-06T21:25Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "CBS",
+   "watch": [],
+   "venue": "Gillette Stadium, Foxborough, MA",
+   "away": {
+    "abbr": "BUF",
+    "score": 24
+   },
+   "home": {
+    "abbr": "NE",
+    "score": 26
    }
   },
   {

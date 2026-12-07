@@ -1,48 +1,9 @@
 {
  "season": 2026,
  "week": 13,
- "updated": "2026-12-07T00:42:08Z",
+ "updated": "2026-12-07T01:00:00Z",
  "source": "ESPN game summaries",
  "games": {
-  "401873106": {
-   "final": true,
-   "players": {
-    "tj hockenson": {
-     "team": "MIN",
-     "id": "4036133",
-     "cats": {
-      "receiving": {
-       "REC": "4",
-       "YDS": "68",
-       "AVG": "17.0",
-       "TD": "0",
-       "LONG": "24",
-       "TGTS": "4"
-      }
-     }
-    }
-   }
-  },
-  "401873105": {
-   "final": true,
-   "players": {
-    "amani hooker": {
-     "team": "BUF",
-     "id": "4036134",
-     "cats": {
-      "defensive": {
-       "TOT": "4",
-       "SOLO": "3",
-       "SACKS": "0",
-       "TFL": "1",
-       "PD": "1",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
   "401873098": {
    "final": true,
    "players": {
@@ -251,6 +212,45 @@
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873106": {
+   "final": true,
+   "players": {
+    "tj hockenson": {
+     "team": "MIN",
+     "id": "4036133",
+     "cats": {
+      "receiving": {
+       "REC": "4",
+       "YDS": "68",
+       "AVG": "17.0",
+       "TD": "0",
+       "LONG": "24",
+       "TGTS": "4"
+      }
+     }
+    }
+   }
+  },
+  "401873105": {
+   "final": true,
+   "players": {
+    "amani hooker": {
+     "team": "BUF",
+     "id": "4036134",
+     "cats": {
+      "defensive": {
+       "TOT": "4",
+       "SOLO": "3",
+       "SACKS": "0",
+       "TFL": "1",
+       "PD": "1",
        "QB HTS": "0",
        "TD": "0"
       }
