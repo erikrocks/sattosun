@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-07T03:10:26Z",
+ "updated": "2026-12-07T03:20:28Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873107",
    "kickoff": "2026-12-07T01:20Z",
    "state": "in",
-   "detail": "8:46 - 3rd",
+   "detail": "2:11 - 3rd",
    "network": "NBC",
    "watch": [
     {
@@ -24,7 +24,7 @@
    },
    "home": {
     "abbr": "PIT",
-    "score": 7
+    "score": 10
    }
   },
   {
