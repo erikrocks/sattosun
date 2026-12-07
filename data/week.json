@@ -2,9 +2,31 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-07T01:30:06Z",
+ "updated": "2026-12-07T01:40:08Z",
  "source": "ESPN scoreboard",
  "games": [
+  {
+   "id": "401873107",
+   "kickoff": "2026-12-07T01:20Z",
+   "state": "in",
+   "detail": "8:06 - 1st",
+   "network": "NBC",
+   "watch": [
+    {
+     "name": "NBC",
+     "type": "TV"
+    }
+   ],
+   "venue": "Acrisure Stadium, Pittsburgh, PA",
+   "away": {
+    "abbr": "HOU",
+    "score": 0
+   },
+   "home": {
+    "abbr": "PIT",
+    "score": 0
+   }
+  },
   {
    "id": "401873098",
    "kickoff": "2026-12-06T18:00Z",
@@ -190,28 +212,6 @@
    "home": {
     "abbr": "NE",
     "score": 26
-   }
-  },
-  {
-   "id": "401873107",
-   "kickoff": "2026-12-07T01:20Z",
-   "state": "in",
-   "detail": "11:01 - 1st",
-   "network": "NBC",
-   "watch": [
-    {
-     "name": "NBC",
-     "type": "TV"
-    }
-   ],
-   "venue": "Acrisure Stadium, Pittsburgh, PA",
-   "away": {
-    "abbr": "HOU",
-    "score": 0
-   },
-   "home": {
-    "abbr": "PIT",
-    "score": 0
    }
   },
   {
