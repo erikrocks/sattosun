@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "updated": "2026-12-07T00:21:55Z",
+ "updated": "2026-12-07T00:31:57Z",
  "source": "ESPN game summaries",
  "games": {
   "401873106": {
@@ -24,7 +24,7 @@
    }
   },
   "401873105": {
-   "final": false,
+   "final": true,
    "players": {
     "amani hooker": {
      "team": "BUF",
