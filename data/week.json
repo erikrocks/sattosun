@@ -2,48 +2,14 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-07T00:11:53Z",
+ "updated": "2026-12-07T00:21:55Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873103",
-   "kickoff": "2026-12-06T21:05Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Fox",
-   "watch": [],
-   "venue": "Empower Field at Mile High, Denver, CO",
-   "away": {
-    "abbr": "MIA",
-    "score": 10
-   },
-   "home": {
-    "abbr": "DEN",
-    "score": 41
-   }
-  },
-  {
-   "id": "401873104",
-   "kickoff": "2026-12-06T21:05Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Fox",
-   "watch": [],
-   "venue": "State Farm Stadium, Glendale, AZ",
-   "away": {
-    "abbr": "PHI",
-    "score": 38
-   },
-   "home": {
-    "abbr": "ARI",
-    "score": 39
-   }
-  },
   {
    "id": "401873106",
    "kickoff": "2026-12-06T21:25Z",
    "state": "in",
-   "detail": "6:34 - 4th",
+   "detail": "3:20 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -65,7 +31,7 @@
    "id": "401873105",
    "kickoff": "2026-12-06T21:25Z",
    "state": "in",
-   "detail": "6:44 - 4th",
+   "detail": "2:00 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -200,6 +166,40 @@
    "home": {
     "abbr": "TB",
     "score": 20
+   }
+  },
+  {
+   "id": "401873103",
+   "kickoff": "2026-12-06T21:05Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "Empower Field at Mile High, Denver, CO",
+   "away": {
+    "abbr": "MIA",
+    "score": 10
+   },
+   "home": {
+    "abbr": "DEN",
+    "score": 41
+   }
+  },
+  {
+   "id": "401873104",
+   "kickoff": "2026-12-06T21:05Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "State Farm Stadium, Glendale, AZ",
+   "away": {
+    "abbr": "PHI",
+    "score": 38
+   },
+   "home": {
+    "abbr": "ARI",
+    "score": 39
    }
   },
   {
