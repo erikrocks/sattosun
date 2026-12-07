@@ -2,21 +2,16 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-06T23:51:49Z",
+ "updated": "2026-12-07T00:01:51Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873103",
    "kickoff": "2026-12-06T21:05Z",
-   "state": "in",
-   "detail": "2:35 - 4th",
+   "state": "post",
+   "detail": "Final",
    "network": "Fox",
-   "watch": [
-    {
-     "name": "Fox",
-     "type": "TV"
-    }
-   ],
+   "watch": [],
    "venue": "Empower Field at Mile High, Denver, CO",
    "away": {
     "abbr": "MIA",
@@ -31,7 +26,7 @@
    "id": "401873104",
    "kickoff": "2026-12-06T21:05Z",
    "state": "in",
-   "detail": "3:43 - 4th",
+   "detail": "2:00 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -46,14 +41,14 @@
    },
    "home": {
     "abbr": "ARI",
-    "score": 30
+    "score": 36
    }
   },
   {
    "id": "401873106",
    "kickoff": "2026-12-06T21:25Z",
    "state": "in",
-   "detail": "13:29 - 4th",
+   "detail": "9:14 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -68,14 +63,14 @@
    },
    "home": {
     "abbr": "MIN",
-    "score": 27
+    "score": 30
    }
   },
   {
    "id": "401873105",
    "kickoff": "2026-12-06T21:25Z",
    "state": "in",
-   "detail": "14:00 - 4th",
+   "detail": "10:17 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -86,7 +81,7 @@
    "venue": "Gillette Stadium, Foxborough, MA",
    "away": {
     "abbr": "BUF",
-    "score": 17
+    "score": 24
    },
    "home": {
     "abbr": "NE",
