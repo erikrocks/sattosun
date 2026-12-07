@@ -2,21 +2,16 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-07T00:31:57Z",
+ "updated": "2026-12-07T00:42:08Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873106",
    "kickoff": "2026-12-06T21:25Z",
-   "state": "in",
-   "detail": "0:38 - 4th",
+   "state": "post",
+   "detail": "Final",
    "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
+   "watch": [],
    "venue": "U.S. Bank Stadium, Minneapolis, MN",
    "away": {
     "abbr": "CAR",
