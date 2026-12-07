@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-07T00:01:51Z",
+ "updated": "2026-12-07T00:11:53Z",
  "through": "Week 13",
  "players": {
   "george kittle": {
@@ -3856,8 +3856,8 @@
      "team": "PHI",
      "opp": "ARI",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "L 38-39",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "10",
@@ -5562,8 +5562,8 @@
      "team": "ARI",
      "opp": "PHI",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "W 39-38",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "1",
