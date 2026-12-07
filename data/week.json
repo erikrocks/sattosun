@@ -2,21 +2,16 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-07T04:00:37Z",
+ "updated": "2026-12-07T04:10:39Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873107",
    "kickoff": "2026-12-07T01:20Z",
-   "state": "in",
-   "detail": "2:00 - 4th",
+   "state": "post",
+   "detail": "Final",
    "network": "NBC",
-   "watch": [
-    {
-     "name": "NBC",
-     "type": "TV"
-    }
-   ],
+   "watch": [],
    "venue": "Acrisure Stadium, Pittsburgh, PA",
    "away": {
     "abbr": "HOU",
@@ -24,7 +19,7 @@
    },
    "home": {
     "abbr": "PIT",
-    "score": 10
+    "score": 13
    }
   },
   {
