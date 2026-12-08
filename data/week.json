@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-08T02:05:14Z",
+ "updated": "2026-12-08T02:15:16Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873108",
    "kickoff": "2026-12-08T01:15Z",
    "state": "in",
-   "detail": "10:56 - 2nd",
+   "detail": "7:56 - 2nd",
    "network": "ESPN",
    "watch": [
     {
@@ -28,7 +28,7 @@
    },
    "home": {
     "abbr": "SEA",
-    "score": 14
+    "score": 21
    }
   },
   {
