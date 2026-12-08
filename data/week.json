@@ -2,26 +2,9 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-08T04:15:47Z",
+ "updated": "2026-12-08T22:23:46Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873108",
-   "kickoff": "2026-12-08T01:15Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "ESPN",
-   "watch": [],
-   "venue": "Lumen Field, Seattle, WA",
-   "away": {
-    "abbr": "DAL",
-    "score": 10
-   },
-   "home": {
-    "abbr": "SEA",
-    "score": 36
-   }
-  },
   {
    "id": "401873096",
    "kickoff": "2026-12-04T01:15Z",
@@ -241,6 +224,23 @@
    "home": {
     "abbr": "PIT",
     "score": 13
+   }
+  },
+  {
+   "id": "401873108",
+   "kickoff": "2026-12-08T01:15Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "ESPN",
+   "watch": [],
+   "venue": "Lumen Field, Seattle, WA",
+   "away": {
+    "abbr": "DAL",
+    "score": 10
+   },
+   "home": {
+    "abbr": "SEA",
+    "score": 36
    }
   }
  ],
