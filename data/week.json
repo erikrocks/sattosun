@@ -2,24 +2,50 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-07T04:10:39Z",
+ "updated": "2026-12-08T00:30:52Z",
  "source": "ESPN scoreboard",
  "games": [
   {
-   "id": "401873107",
-   "kickoff": "2026-12-07T01:20Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "NBC",
-   "watch": [],
-   "venue": "Acrisure Stadium, Pittsburgh, PA",
+   "id": "401873108",
+   "kickoff": "2026-12-08T01:15Z",
+   "state": "pre",
+   "detail": "",
+   "network": "ESPN",
+   "watch": [
+    {
+     "name": "ESPN",
+     "type": "TV"
+    },
+    {
+     "name": "ABC",
+     "type": "TV"
+    }
+   ],
+   "venue": "Lumen Field, Seattle, WA",
    "away": {
-    "abbr": "HOU",
-    "score": 10
+    "abbr": "DAL",
+    "score": 0
    },
    "home": {
-    "abbr": "PIT",
-    "score": 13
+    "abbr": "SEA",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873096",
+   "kickoff": "2026-12-04T01:15Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Prime Video",
+   "watch": [],
+   "venue": "SoFi Stadium, Inglewood, CA",
+   "away": {
+    "abbr": "KC",
+    "score": 17
+   },
+   "home": {
+    "abbr": "LAR",
+    "score": 10
    }
   },
   {
@@ -210,46 +236,20 @@
    }
   },
   {
-   "id": "401873096",
-   "kickoff": "2026-12-04T01:15Z",
+   "id": "401873107",
+   "kickoff": "2026-12-07T01:20Z",
    "state": "post",
    "detail": "Final",
-   "network": "Prime Video",
+   "network": "NBC",
    "watch": [],
-   "venue": "SoFi Stadium, Inglewood, CA",
+   "venue": "Acrisure Stadium, Pittsburgh, PA",
    "away": {
-    "abbr": "KC",
-    "score": 17
-   },
-   "home": {
-    "abbr": "LAR",
+    "abbr": "HOU",
     "score": 10
-   }
-  },
-  {
-   "id": "401873108",
-   "kickoff": "2026-12-08T01:15Z",
-   "state": "pre",
-   "detail": "",
-   "network": "ESPN",
-   "watch": [
-    {
-     "name": "ESPN",
-     "type": "TV"
-    },
-    {
-     "name": "ABC",
-     "type": "TV"
-    }
-   ],
-   "venue": "Lumen Field, Seattle, WA",
-   "away": {
-    "abbr": "DAL",
-    "score": 0
    },
    "home": {
-    "abbr": "SEA",
-    "score": 0
+    "abbr": "PIT",
+    "score": 13
    }
   }
  ],
