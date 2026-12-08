@@ -2,25 +2,16 @@
  "season": 2026,
  "week": 13,
  "seasonType": "regular",
- "updated": "2026-12-08T04:05:46Z",
+ "updated": "2026-12-08T04:15:47Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873108",
    "kickoff": "2026-12-08T01:15Z",
-   "state": "in",
-   "detail": "0:42 - 4th",
+   "state": "post",
+   "detail": "Final",
    "network": "ESPN",
-   "watch": [
-    {
-     "name": "ESPN",
-     "type": "TV"
-    },
-    {
-     "name": "ABC",
-     "type": "TV"
-    }
-   ],
+   "watch": [],
    "venue": "Lumen Field, Seattle, WA",
    "away": {
     "abbr": "DAL",
