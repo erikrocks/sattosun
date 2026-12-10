@@ -1,7 +1,23 @@
 {
  "school": "iowa",
- "updated": "2026-12-06T19:16:21Z",
+ "updated": "2026-12-10T01:30:19Z",
  "moves": [
+  {
+   "date": "2026-12-10",
+   "name": "Ihmir Smith-Marsette",
+   "team": "BAL",
+   "pos": "WR",
+   "type": "added",
+   "text": "Joined BAL (practice squad)"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Max Llewellyn",
+   "team": "MIA",
+   "pos": "DE",
+   "type": "status",
+   "text": "Promoted from the practice squad"
+  },
   {
    "date": "2026-12-06",
    "name": "Gennings Dunker",

@@ -1,6 +1,6 @@
 {
  "school": "iowa",
- "updated": "2026-12-08T22:23:55Z",
+ "updated": "2026-12-10T01:30:19Z",
  "source": "Sleeper API + ESPN rosters",
  "players": [
   {
@@ -35,6 +35,25 @@
    "draftChecked": true,
    "entered": 2026,
    "lastCollege": 2025
+  },
+  {
+   "name": "Ihmir Smith-Marsette",
+   "team": "BAL",
+   "pos": "WR",
+   "num": 86,
+   "status": "Practice Squad",
+   "injury": null,
+   "college": "Iowa",
+   "espn_id": "4240573",
+   "draft": {
+    "year": 2021,
+    "round": 5,
+    "pick": 157,
+    "team": "MIN"
+   },
+   "draftChecked": true,
+   "entered": 2021,
+   "lastCollege": 2020
   },
   {
    "name": "Jay Higgins IV",
@@ -269,7 +288,7 @@
    "pos": "DL",
    "num": 90,
    "status": "Active",
-   "injury": null,
+   "injury": "Questionable",
    "college": "Iowa",
    "espn_id": "4686906",
    "draft": {
@@ -307,7 +326,7 @@
    "pos": "DB",
    "num": 26,
    "status": "Active",
-   "injury": "Out",
+   "injury": "Questionable",
    "college": "Iowa",
    "espn_id": "4360502",
    "draft": null,
@@ -367,7 +386,7 @@
    "team": "MIA",
    "pos": "DE",
    "num": 57,
-   "status": "Practice Squad",
+   "status": "Active",
    "injury": null,
    "college": "Iowa",
    "espn_id": "4683101",
@@ -496,7 +515,7 @@
    "pos": "DE",
    "num": 57,
    "status": "Active",
-   "injury": "Out",
+   "injury": null,
    "college": "Iowa",
    "espn_id": "4240585",
    "draft": {
@@ -567,7 +586,7 @@
    "pos": "WR",
    "num": 10,
    "status": "Active",
-   "injury": "Out",
+   "injury": null,
    "college": "Iowa",
    "espn_id": "5081338",
    "draft": {

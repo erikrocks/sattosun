@@ -1,253 +1,343 @@
 {
  "season": 2026,
- "week": 13,
+ "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-08T22:23:46Z",
+ "updated": "2026-12-10T01:30:11Z",
  "source": "ESPN scoreboard",
  "games": [
   {
-   "id": "401873096",
-   "kickoff": "2026-12-04T01:15Z",
-   "state": "post",
-   "detail": "Final",
+   "id": "401873109",
+   "kickoff": "2026-12-11T01:15Z",
+   "state": "pre",
+   "detail": "",
    "network": "Prime Video",
-   "watch": [],
-   "venue": "SoFi Stadium, Inglewood, CA",
-   "away": {
-    "abbr": "KC",
-    "score": 17
-   },
-   "home": {
-    "abbr": "LAR",
-    "score": 10
-   }
-  },
-  {
-   "id": "401873098",
-   "kickoff": "2026-12-06T18:00Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "CBS",
-   "watch": [],
-   "venue": "Mercedes-Benz Stadium, Atlanta, GA",
-   "away": {
-    "abbr": "DET",
-    "score": 20
-   },
-   "home": {
-    "abbr": "ATL",
-    "score": 12
-   }
-  },
-  {
-   "id": "401873100",
-   "kickoff": "2026-12-06T18:00Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Fox",
-   "watch": [],
-   "venue": "Soldier Field, Chicago, IL",
-   "away": {
-    "abbr": "JAX",
-    "score": 9
-   },
-   "home": {
-    "abbr": "CHI",
-    "score": 27
-   }
-  },
-  {
-   "id": "401873097",
-   "kickoff": "2026-12-06T18:00Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "CBS",
-   "watch": [],
-   "venue": "Huntington Bank Field, Cleveland, OH",
-   "away": {
-    "abbr": "CIN",
-    "score": 10
-   },
-   "home": {
-    "abbr": "CLE",
-    "score": 27
-   }
-  },
-  {
-   "id": "401873102",
-   "kickoff": "2026-12-06T18:00Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "CBS",
-   "watch": [],
-   "venue": "Nissan Stadium, Nashville, TN",
-   "away": {
-    "abbr": "WAS",
-    "score": 20
-   },
-   "home": {
-    "abbr": "TEN",
-    "score": 27
-   }
-  },
-  {
-   "id": "401873099",
-   "kickoff": "2026-12-06T18:00Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Fox",
-   "watch": [],
-   "venue": "Caesars Superdome, New Orleans, LA",
-   "away": {
-    "abbr": "GB",
-    "score": 33
-   },
-   "home": {
-    "abbr": "NO",
-    "score": 20
-   }
-  },
-  {
-   "id": "401873095",
-   "kickoff": "2026-12-06T18:00Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Fox",
-   "watch": [],
-   "venue": "MetLife Stadium, East Rutherford, NJ",
-   "away": {
-    "abbr": "SF",
-    "score": 33
-   },
-   "home": {
-    "abbr": "NYG",
-    "score": 23
-   }
-  },
-  {
-   "id": "401873101",
-   "kickoff": "2026-12-06T18:00Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "CBS",
-   "watch": [],
-   "venue": "Raymond James Stadium, Tampa, FL",
-   "away": {
-    "abbr": "LAC",
-    "score": 12
-   },
-   "home": {
-    "abbr": "TB",
-    "score": 20
-   }
-  },
-  {
-   "id": "401873103",
-   "kickoff": "2026-12-06T21:05Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Fox",
-   "watch": [],
-   "venue": "Empower Field at Mile High, Denver, CO",
-   "away": {
-    "abbr": "MIA",
-    "score": 10
-   },
-   "home": {
-    "abbr": "DEN",
-    "score": 41
-   }
-  },
-  {
-   "id": "401873104",
-   "kickoff": "2026-12-06T21:05Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Fox",
-   "watch": [],
-   "venue": "State Farm Stadium, Glendale, AZ",
-   "away": {
-    "abbr": "PHI",
-    "score": 38
-   },
-   "home": {
-    "abbr": "ARI",
-    "score": 39
-   }
-  },
-  {
-   "id": "401873106",
-   "kickoff": "2026-12-06T21:25Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "CBS",
-   "watch": [],
-   "venue": "U.S. Bank Stadium, Minneapolis, MN",
-   "away": {
-    "abbr": "CAR",
-    "score": 17
-   },
-   "home": {
-    "abbr": "MIN",
-    "score": 30
-   }
-  },
-  {
-   "id": "401873105",
-   "kickoff": "2026-12-06T21:25Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "CBS",
-   "watch": [],
+   "watch": [
+    {
+     "name": "Prime Video",
+     "type": "Streaming"
+    }
+   ],
    "venue": "Gillette Stadium, Foxborough, MA",
    "away": {
-    "abbr": "BUF",
-    "score": 24
+    "abbr": "MIN",
+    "score": 0
    },
    "home": {
     "abbr": "NE",
-    "score": 26
+    "score": 0
    }
   },
   {
-   "id": "401873107",
-   "kickoff": "2026-12-07T01:20Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "NBC",
-   "watch": [],
-   "venue": "Acrisure Stadium, Pittsburgh, PA",
+   "id": "401873119",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "pre",
+   "detail": "",
+   "network": "Fox",
+   "watch": [
+    {
+     "name": "Fox",
+     "type": "TV"
+    }
+   ],
+   "venue": "Paycor Stadium, Cincinnati, OH",
    "away": {
-    "abbr": "HOU",
-    "score": 10
+    "abbr": "KC",
+    "score": 0
    },
    "home": {
-    "abbr": "PIT",
-    "score": 13
+    "abbr": "CIN",
+    "score": 0
    }
   },
   {
-   "id": "401873108",
-   "kickoff": "2026-12-08T01:15Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "ESPN",
-   "watch": [],
+   "id": "401873110",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "pre",
+   "detail": "",
+   "network": "CBS",
+   "watch": [
+    {
+     "name": "CBS",
+     "type": "TV"
+    }
+   ],
+   "venue": "Huntington Bank Field, Cleveland, OH",
+   "away": {
+    "abbr": "ATL",
+    "score": 0
+   },
+   "home": {
+    "abbr": "CLE",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873117",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "pre",
+   "detail": "",
+   "network": "Fox",
+   "watch": [
+    {
+     "name": "Fox",
+     "type": "TV"
+    }
+   ],
+   "venue": "Ford Field, Detroit, MI",
+   "away": {
+    "abbr": "TEN",
+    "score": 0
+   },
+   "home": {
+    "abbr": "DET",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873111",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "pre",
+   "detail": "",
+   "network": "CBS",
+   "watch": [
+    {
+     "name": "CBS",
+     "type": "TV"
+    }
+   ],
+   "venue": "Hard Rock Stadium, Miami Gardens, FL",
+   "away": {
+    "abbr": "CHI",
+    "score": 0
+   },
+   "home": {
+    "abbr": "MIA",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873112",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "pre",
+   "detail": "",
+   "network": "CBS",
+   "watch": [
+    {
+     "name": "CBS",
+     "type": "TV"
+    }
+   ],
+   "venue": "MetLife Stadium, East Rutherford, NJ",
+   "away": {
+    "abbr": "DEN",
+    "score": 0
+   },
+   "home": {
+    "abbr": "NYJ",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873114",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "pre",
+   "detail": "",
+   "network": "Fox",
+   "watch": [
+    {
+     "name": "Fox",
+     "type": "TV"
+    }
+   ],
+   "venue": "Lincoln Financial Field, Philadelphia, PA",
+   "away": {
+    "abbr": "IND",
+    "score": 0
+   },
+   "home": {
+    "abbr": "PHI",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873113",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "pre",
+   "detail": "",
+   "network": "CBS",
+   "watch": [
+    {
+     "name": "CBS",
+     "type": "TV"
+    }
+   ],
+   "venue": "Northwest Stadium, Landover, MD",
+   "away": {
+    "abbr": "HOU",
+    "score": 0
+   },
+   "home": {
+    "abbr": "WAS",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873115",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "pre",
+   "detail": "",
+   "network": "CBS",
+   "watch": [
+    {
+     "name": "CBS",
+     "type": "TV"
+    }
+   ],
+   "venue": "Bank of America Stadium, Charlotte, NC",
+   "away": {
+    "abbr": "NO",
+    "score": 0
+   },
+   "home": {
+    "abbr": "CAR",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873116",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "pre",
+   "detail": "",
+   "network": "Fox",
+   "watch": [
+    {
+     "name": "Fox",
+     "type": "TV"
+    }
+   ],
+   "venue": "M&T Bank Stadium, Baltimore, MD",
+   "away": {
+    "abbr": "TB",
+    "score": 0
+   },
+   "home": {
+    "abbr": "BAL",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873118",
+   "kickoff": "2026-12-13T21:05Z",
+   "state": "pre",
+   "detail": "",
+   "network": "CBS",
+   "watch": [
+    {
+     "name": "CBS",
+     "type": "TV"
+    }
+   ],
+   "venue": "Allegiant Stadium, Las Vegas, NV",
+   "away": {
+    "abbr": "LAC",
+    "score": 0
+   },
+   "home": {
+    "abbr": "LV",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873120",
+   "kickoff": "2026-12-13T21:25Z",
+   "state": "pre",
+   "detail": "",
+   "network": "Fox",
+   "watch": [
+    {
+     "name": "Fox",
+     "type": "TV"
+    }
+   ],
+   "venue": "Levi's Stadium, Santa Clara, CA",
+   "away": {
+    "abbr": "LAR",
+    "score": 0
+   },
+   "home": {
+    "abbr": "SF",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873121",
+   "kickoff": "2026-12-13T21:25Z",
+   "state": "pre",
+   "detail": "",
+   "network": "Fox",
+   "watch": [
+    {
+     "name": "Fox",
+     "type": "TV"
+    }
+   ],
    "venue": "Lumen Field, Seattle, WA",
    "away": {
-    "abbr": "DAL",
-    "score": 10
+    "abbr": "NYG",
+    "score": 0
    },
    "home": {
     "abbr": "SEA",
-    "score": 36
+    "score": 0
+   }
+  },
+  {
+   "id": "401873122",
+   "kickoff": "2026-12-14T01:20Z",
+   "state": "pre",
+   "detail": "",
+   "network": "NBC",
+   "watch": [
+    {
+     "name": "NBC",
+     "type": "TV"
+    }
+   ],
+   "venue": "Lambeau Field, Green Bay, WI",
+   "away": {
+    "abbr": "BUF",
+    "score": 0
+   },
+   "home": {
+    "abbr": "GB",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873123",
+   "kickoff": "2026-12-15T01:15Z",
+   "state": "pre",
+   "detail": "",
+   "network": "ESPN",
+   "watch": [
+    {
+     "name": "ESPN",
+     "type": "TV"
+    }
+   ],
+   "venue": "EverBank Stadium, Jacksonville, FL",
+   "away": {
+    "abbr": "PIT",
+    "score": 0
+   },
+   "home": {
+    "abbr": "JAX",
+    "score": 0
    }
   }
  ],
  "byes": [
-  "BAL",
-  "IND",
-  "LV",
-  "NYJ"
+  "ARI",
+  "DAL"
  ]
 }
