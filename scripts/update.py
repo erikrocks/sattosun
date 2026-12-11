@@ -848,8 +848,16 @@ def update_college(key, school, full):
     record = next((i.get("summary") for i in (team.get("record") or {}).get("items", []) if i.get("type") == "total"), None)
     ranked = [g["us"]["rank"] for g in games if g["state"] != "post"] or [g["us"]["rank"] for g in games[-1:]]
     polls = poll_ranks(team_id) if full else (old.get("team") or {}).get("polls", [])
+    cfp = real_bracket(season)
+    def in_field(b):                                     # the bracket is set and this team is in it
+        for semi in (b or {}).get("semis", []):
+            for q in semi.get("quarters", []):
+                for g in (q.get("game"), q.get("first")):
+                    if any(t.get("id") == str(team_id) for t in (g or {}).get("teams", [])):
+                        return True
+        return False
     try:
-        rooting = rooting_guide(school, team_id, school.get("name") or team.get("location") or "The team", old.get("rooting"))
+        rooting = None if in_field(cfp) else rooting_guide(school, team_id, school.get("name") or team.get("location") or "The team", old.get("rooting"))
     except Exception as e:                               # an extra, never worth losing the page over; keep the last one
         print(f"warning: rooting guide for {key} failed: {e}", file=sys.stderr)
         rooting = old.get("rooting")
@@ -864,7 +872,7 @@ def update_college(key, school, full):
                  "rank": polls[0]["rank"] if polls else (ranked[0] if ranked else None), "polls": polls},
         "games": games, "box": box, "leaders": season_leaders(box), "news": news, "rooting": rooting,
         "bowlMedia": read_json(f"data/college/{key}-media.json"),   # hand-kept: what outlets project, with links
-        "cfp": real_bracket(season),                               # the actual playoff bracket, once it's set
+        "cfp": cfp,                               # the actual playoff bracket, once it's set
     })
     print(f"college {key}: {len(games)} games, {len(box)} box scores, {len(news)} news items")
 
