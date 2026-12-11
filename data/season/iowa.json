@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-11T03:15:38Z",
+ "updated": "2026-12-11T03:25:40Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -3372,7 +3372,7 @@
        "AVG": "9.6",
        "TD": "0",
        "LONG": "28",
-       "TGTS": "7"
+       "TGTS": "8"
       },
       "defensive": {
        "TOT": "1",
@@ -3392,7 +3392,7 @@
      "YDS": "572",
      "TD": "4",
      "LONG": "28",
-     "TGTS": "68"
+     "TGTS": "69"
     },
     "defensive": {
      "TOT": "3",

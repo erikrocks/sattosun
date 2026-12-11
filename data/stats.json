@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "updated": "2026-12-11T03:15:38Z",
+ "updated": "2026-12-11T03:25:40Z",
  "source": "ESPN game summaries",
  "games": {
   "401873109": {
@@ -17,7 +17,7 @@
        "AVG": "9.6",
        "TD": "0",
        "LONG": "28",
-       "TGTS": "7"
+       "TGTS": "8"
       },
       "defensive": {
        "TOT": "1",
