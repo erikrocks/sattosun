@@ -1,11 +1,11 @@
 {
  "season": 2026,
  "week": 14,
- "updated": "2026-12-11T04:15:50Z",
+ "updated": "2026-12-11T04:24:09Z",
  "source": "ESPN game summaries",
  "games": {
   "401873109": {
-   "final": false,
+   "final": true,
    "players": {
     "tj hockenson": {
      "team": "MIN",

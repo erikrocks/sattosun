@@ -2,21 +2,16 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-11T04:15:50Z",
+ "updated": "2026-12-11T04:24:03Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873109",
    "kickoff": "2026-12-11T01:15Z",
-   "state": "in",
-   "detail": "1:30 - 4th",
+   "state": "post",
+   "detail": "Final",
    "network": "Prime Video",
-   "watch": [
-    {
-     "name": "Prime Video",
-     "type": "Streaming"
-    }
-   ],
+   "watch": [],
    "venue": "Gillette Stadium, Foxborough, MA",
    "away": {
     "abbr": "MIN",
