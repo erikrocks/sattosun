@@ -2,14 +2,36 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-13T21:11:13Z",
+ "updated": "2026-12-13T21:21:17Z",
  "source": "ESPN scoreboard",
  "games": [
   {
-   "id": "401873119",
+   "id": "401873112",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "0:02 - 4th",
+   "detail": "0:24 - 4th",
+   "network": "CBS",
+   "watch": [
+    {
+     "name": "CBS",
+     "type": "TV"
+    }
+   ],
+   "venue": "MetLife Stadium, East Rutherford, NJ",
+   "away": {
+    "abbr": "DEN",
+    "score": 21
+   },
+   "home": {
+    "abbr": "NYJ",
+    "score": 22
+   }
+  },
+  {
+   "id": "401873116",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "in",
+   "detail": "0:07 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -17,6 +39,45 @@
      "type": "TV"
     }
    ],
+   "venue": "M&T Bank Stadium, Baltimore, MD",
+   "away": {
+    "abbr": "TB",
+    "score": 27
+   },
+   "home": {
+    "abbr": "BAL",
+    "score": 32
+   }
+  },
+  {
+   "id": "401873118",
+   "kickoff": "2026-12-13T21:05Z",
+   "state": "in",
+   "detail": "7:32 - 1st",
+   "network": "CBS",
+   "watch": [
+    {
+     "name": "CBS",
+     "type": "TV"
+    }
+   ],
+   "venue": "Allegiant Stadium, Las Vegas, NV",
+   "away": {
+    "abbr": "LAC",
+    "score": 7
+   },
+   "home": {
+    "abbr": "LV",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873119",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
    "venue": "Paycor Stadium, Cincinnati, OH",
    "away": {
     "abbr": "KC",
@@ -64,15 +125,10 @@
   {
    "id": "401873111",
    "kickoff": "2026-12-13T18:00Z",
-   "state": "in",
-   "detail": "1:13 - 4th",
+   "state": "post",
+   "detail": "Final",
    "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
+   "watch": [],
    "venue": "Hard Rock Stadium, Miami Gardens, FL",
    "away": {
     "abbr": "CHI",
@@ -84,25 +140,20 @@
    }
   },
   {
-   "id": "401873112",
+   "id": "401873114",
    "kickoff": "2026-12-13T18:00Z",
-   "state": "in",
-   "detail": "1:45 - 4th",
-   "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
-   "venue": "MetLife Stadium, East Rutherford, NJ",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "Lincoln Financial Field, Philadelphia, PA",
    "away": {
-    "abbr": "DEN",
-    "score": 21
+    "abbr": "IND",
+    "score": 27
    },
    "home": {
-    "abbr": "NYJ",
-    "score": 15
+    "abbr": "PHI",
+    "score": 0
    }
   },
   {
@@ -125,15 +176,10 @@
   {
    "id": "401873115",
    "kickoff": "2026-12-13T18:00Z",
-   "state": "in",
-   "detail": "2:00 - 4th",
+   "state": "post",
+   "detail": "Final",
    "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
+   "watch": [],
    "venue": "Bank of America Stadium, Charlotte, NC",
    "away": {
     "abbr": "NO",
@@ -142,67 +188,6 @@
    "home": {
     "abbr": "CAR",
     "score": 52
-   }
-  },
-  {
-   "id": "401873116",
-   "kickoff": "2026-12-13T18:00Z",
-   "state": "in",
-   "detail": "1:59 - 4th",
-   "network": "Fox",
-   "watch": [
-    {
-     "name": "Fox",
-     "type": "TV"
-    }
-   ],
-   "venue": "M&T Bank Stadium, Baltimore, MD",
-   "away": {
-    "abbr": "TB",
-    "score": 27
-   },
-   "home": {
-    "abbr": "BAL",
-    "score": 32
-   }
-  },
-  {
-   "id": "401873114",
-   "kickoff": "2026-12-13T18:00Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Fox",
-   "watch": [],
-   "venue": "Lincoln Financial Field, Philadelphia, PA",
-   "away": {
-    "abbr": "IND",
-    "score": 27
-   },
-   "home": {
-    "abbr": "PHI",
-    "score": 0
-   }
-  },
-  {
-   "id": "401873118",
-   "kickoff": "2026-12-13T21:05Z",
-   "state": "in",
-   "detail": "12:45 - 1st",
-   "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
-   "venue": "Allegiant Stadium, Las Vegas, NV",
-   "away": {
-    "abbr": "LAC",
-    "score": 0
-   },
-   "home": {
-    "abbr": "LV",
-    "score": 0
    }
   },
   {

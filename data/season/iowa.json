@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-13T21:11:15Z",
+ "updated": "2026-12-13T21:21:18Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -2331,8 +2331,8 @@
      "team": "CHI",
      "opp": "MIA",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "W 29-23",
+     "live": false,
      "cats": {
       "punting": {
        "NO": "2",
@@ -4742,8 +4742,8 @@
      "team": "KC",
      "opp": "CIN",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "L 20-30",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "1",
