@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "updated": "2026-12-13T20:20:56Z",
+ "updated": "2026-12-13T20:30:59Z",
  "source": "ESPN game summaries",
  "games": {
   "401873119": {
@@ -37,7 +37,7 @@
        "AVG": "9.3",
        "TD": "0",
        "LONG": "17",
-       "TGTS": "3"
+       "TGTS": "4"
       }
      }
     }
@@ -45,7 +45,22 @@
   },
   "401873111": {
    "final": false,
-   "players": {}
+   "players": {
+    "tory taylor": {
+     "team": "CHI",
+     "id": "4686889",
+     "cats": {
+      "punting": {
+       "NO": "1",
+       "YDS": "28",
+       "AVG": "28.0",
+       "TB": "0",
+       "In 20": "1",
+       "LONG": "28"
+      }
+     }
+    }
+   }
   },
   "401873112": {
    "final": false,
@@ -70,8 +85,8 @@
      "id": "4426686",
      "cats": {
       "defensive": {
-       "TOT": "3",
-       "SOLO": "0",
+       "TOT": "5",
+       "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -94,7 +109,7 @@
        "SOLO": "4",
        "SACKS": "0",
        "TFL": "0",
-       "PD": "0",
+       "PD": "1",
        "QB HTS": "0",
        "TD": "0"
       }

@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-13T20:20:56Z",
+ "updated": "2026-12-13T20:30:59Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -968,7 +968,7 @@
        "AVG": "9.3",
        "TD": "0",
        "LONG": "17",
-       "TGTS": "3"
+       "TGTS": "4"
       }
      }
     }
@@ -979,7 +979,7 @@
      "YDS": "572",
      "TD": "4",
      "LONG": "47",
-     "TGTS": "74"
+     "TGTS": "75"
     },
     "rushing": {
      "CAR": "1",
@@ -1410,8 +1410,8 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "3",
-       "SOLO": "0",
+       "TOT": "5",
+       "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -1423,8 +1423,8 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "98",
-     "SOLO": "46",
+     "TOT": "100",
+     "SOLO": "47",
      "SACKS": "1",
      "TFL": "2",
      "PD": "5",
@@ -2324,18 +2324,37 @@
        "LONG": "54"
       }
      }
+    },
+    {
+     "key": "2-14",
+     "label": "Week 14",
+     "team": "CHI",
+     "opp": "MIA",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "punting": {
+       "NO": "1",
+       "YDS": "28",
+       "AVG": "28.0",
+       "TB": "0",
+       "In 20": "1",
+       "LONG": "28"
+      }
+     }
     }
    ],
    "totals": {
     "punting": {
-     "NO": "39",
-     "YDS": "1845",
+     "NO": "40",
+     "YDS": "1873",
      "TB": "3",
-     "In 20": "17",
+     "In 20": "18",
      "LONG": "65"
     }
    },
-   "gp": 11
+   "gp": 12
   },
   "lukas van ness": {
    "name": "Lukas Van Ness",
@@ -3987,7 +4006,7 @@
        "SOLO": "4",
        "SACKS": "0",
        "TFL": "0",
-       "PD": "0",
+       "PD": "1",
        "QB HTS": "0",
        "TD": "0"
       }
@@ -4000,7 +4019,7 @@
      "SOLO": "41",
      "SACKS": "1",
      "TFL": "6",
-     "PD": "6",
+     "PD": "7",
      "QB HTS": "2",
      "TD": "0"
     },
@@ -5791,8 +5810,8 @@
      "key": "dane belton",
      "name": "Dane Belton",
      "team": "NYJ",
-     "value": "98",
-     "line": "98 TOT · 46 SOLO · 2 TFL"
+     "value": "100",
+     "line": "100 TOT · 47 SOLO · 2 TFL"
     },
     {
      "key": "cooper dejean",
@@ -5887,8 +5906,8 @@
      "key": "cooper dejean",
      "name": "Cooper DeJean",
      "team": "PHI",
-     "value": "6",
-     "line": "6 PD"
+     "value": "7",
+     "line": "7 PD"
     },
     {
      "key": "dane belton",
