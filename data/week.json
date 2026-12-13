@@ -2,36 +2,14 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-13T18:00:05Z",
+ "updated": "2026-12-13T18:10:07Z",
  "source": "ESPN scoreboard",
  "games": [
   {
-   "id": "401873119",
-   "kickoff": "2026-12-13T18:00Z",
-   "state": "pre",
-   "detail": "",
-   "network": "Fox",
-   "watch": [
-    {
-     "name": "Fox",
-     "type": "TV"
-    }
-   ],
-   "venue": "Paycor Stadium, Cincinnati, OH",
-   "away": {
-    "abbr": "KC",
-    "score": 0
-   },
-   "home": {
-    "abbr": "CIN",
-    "score": 0
-   }
-  },
-  {
    "id": "401873110",
    "kickoff": "2026-12-13T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "10:07 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -52,8 +30,8 @@
   {
    "id": "401873117",
    "kickoff": "2026-12-13T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "13:08 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -72,32 +50,10 @@
    }
   },
   {
-   "id": "401873111",
-   "kickoff": "2026-12-13T18:00Z",
-   "state": "pre",
-   "detail": "",
-   "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
-   "venue": "Hard Rock Stadium, Miami Gardens, FL",
-   "away": {
-    "abbr": "CHI",
-    "score": 0
-   },
-   "home": {
-    "abbr": "MIA",
-    "score": 0
-   }
-  },
-  {
    "id": "401873112",
    "kickoff": "2026-12-13T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "12:25 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -118,8 +74,8 @@
   {
    "id": "401873114",
    "kickoff": "2026-12-13T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "11:21 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -140,8 +96,8 @@
   {
    "id": "401873113",
    "kickoff": "2026-12-13T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "9:27 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -162,8 +118,8 @@
   {
    "id": "401873115",
    "kickoff": "2026-12-13T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "11:26 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -182,10 +138,54 @@
    }
   },
   {
+   "id": "401873119",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "in",
+   "detail": "10:21 - 1st",
+   "network": "Fox",
+   "watch": [
+    {
+     "name": "Fox",
+     "type": "TV"
+    }
+   ],
+   "venue": "Paycor Stadium, Cincinnati, OH",
+   "away": {
+    "abbr": "KC",
+    "score": 0
+   },
+   "home": {
+    "abbr": "CIN",
+    "score": 3
+   }
+  },
+  {
+   "id": "401873111",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "in",
+   "detail": "12:07 - 1st",
+   "network": "CBS",
+   "watch": [
+    {
+     "name": "CBS",
+     "type": "TV"
+    }
+   ],
+   "venue": "Hard Rock Stadium, Miami Gardens, FL",
+   "away": {
+    "abbr": "CHI",
+    "score": 3
+   },
+   "home": {
+    "abbr": "MIA",
+    "score": 0
+   }
+  },
+  {
    "id": "401873116",
    "kickoff": "2026-12-13T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "13:14 - 1st",
    "network": "Fox",
    "watch": [
     {

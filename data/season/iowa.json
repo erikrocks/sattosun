@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-13T18:00:05Z",
+ "updated": "2026-12-13T18:10:07Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -1380,11 +1380,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-14",
+     "label": "Week 14",
+     "team": "NYJ",
+     "opp": "DEN",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "95",
+     "TOT": "96",
      "SOLO": "46",
      "SACKS": "1",
      "TFL": "2",
@@ -1393,7 +1413,7 @@
      "TD": "0"
     }
    },
-   "gp": 12
+   "gp": 13
   },
   "amani hooker": {
    "name": "Amani Hooker",
@@ -5656,8 +5676,8 @@
      "key": "dane belton",
      "name": "Dane Belton",
      "team": "NYJ",
-     "value": "95",
-     "line": "95 TOT · 46 SOLO · 2 TFL"
+     "value": "96",
+     "line": "96 TOT · 46 SOLO · 2 TFL"
     },
     {
      "key": "cooper dejean",
