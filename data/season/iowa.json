@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-13T19:40:43Z",
+ "updated": "2026-12-13T19:50:46Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -3983,7 +3983,7 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "4",
+       "TOT": "5",
        "SOLO": "4",
        "SACKS": "0",
        "TFL": "0",
@@ -3996,7 +3996,7 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "71",
+     "TOT": "72",
      "SOLO": "41",
      "SACKS": "1",
      "TFL": "6",
@@ -5778,8 +5778,8 @@
      "key": "cooper dejean",
      "name": "Cooper DeJean",
      "team": "PHI",
-     "value": "71",
-     "line": "71 TOT · 41 SOLO · 6 TFL"
+     "value": "72",
+     "line": "72 TOT · 41 SOLO · 6 TFL"
     },
     {
      "key": "amani hooker",
