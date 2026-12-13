@@ -2,48 +2,14 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-13T21:31:20Z",
+ "updated": "2026-12-13T21:41:23Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873112",
-   "kickoff": "2026-12-13T18:00Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "CBS",
-   "watch": [],
-   "venue": "MetLife Stadium, East Rutherford, NJ",
-   "away": {
-    "abbr": "DEN",
-    "score": 24
-   },
-   "home": {
-    "abbr": "NYJ",
-    "score": 22
-   }
-  },
-  {
-   "id": "401873116",
-   "kickoff": "2026-12-13T18:00Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Fox",
-   "watch": [],
-   "venue": "M&T Bank Stadium, Baltimore, MD",
-   "away": {
-    "abbr": "TB",
-    "score": 33
-   },
-   "home": {
-    "abbr": "BAL",
-    "score": 32
-   }
-  },
   {
    "id": "401873118",
    "kickoff": "2026-12-13T21:05Z",
    "state": "in",
-   "detail": "2:34 - 1st",
+   "detail": "0:11 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -54,11 +20,55 @@
    "venue": "Allegiant Stadium, Las Vegas, NV",
    "away": {
     "abbr": "LAC",
-    "score": 13
+    "score": 14
    },
    "home": {
     "abbr": "LV",
     "score": 3
+   }
+  },
+  {
+   "id": "401873120",
+   "kickoff": "2026-12-13T21:25Z",
+   "state": "in",
+   "detail": "7:35 - 1st",
+   "network": "Fox",
+   "watch": [
+    {
+     "name": "Fox",
+     "type": "TV"
+    }
+   ],
+   "venue": "Levi's Stadium, Santa Clara, CA",
+   "away": {
+    "abbr": "LAR",
+    "score": 3
+   },
+   "home": {
+    "abbr": "SF",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873121",
+   "kickoff": "2026-12-13T21:25Z",
+   "state": "in",
+   "detail": "8:06 - 1st",
+   "network": "Fox",
+   "watch": [
+    {
+     "name": "Fox",
+     "type": "TV"
+    }
+   ],
+   "venue": "Lumen Field, Seattle, WA",
+   "away": {
+    "abbr": "NYG",
+    "score": 0
+   },
+   "home": {
+    "abbr": "SEA",
+    "score": 7
    }
   },
   {
@@ -130,6 +140,23 @@
    }
   },
   {
+   "id": "401873112",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "CBS",
+   "watch": [],
+   "venue": "MetLife Stadium, East Rutherford, NJ",
+   "away": {
+    "abbr": "DEN",
+    "score": 24
+   },
+   "home": {
+    "abbr": "NYJ",
+    "score": 22
+   }
+  },
+  {
    "id": "401873114",
    "kickoff": "2026-12-13T18:00Z",
    "state": "post",
@@ -181,47 +208,20 @@
    }
   },
   {
-   "id": "401873120",
-   "kickoff": "2026-12-13T21:25Z",
-   "state": "in",
-   "detail": "12:05 - 1st",
+   "id": "401873116",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "post",
+   "detail": "Final",
    "network": "Fox",
-   "watch": [
-    {
-     "name": "Fox",
-     "type": "TV"
-    }
-   ],
-   "venue": "Levi's Stadium, Santa Clara, CA",
+   "watch": [],
+   "venue": "M&T Bank Stadium, Baltimore, MD",
    "away": {
-    "abbr": "LAR",
-    "score": 0
+    "abbr": "TB",
+    "score": 33
    },
    "home": {
-    "abbr": "SF",
-    "score": 0
-   }
-  },
-  {
-   "id": "401873121",
-   "kickoff": "2026-12-13T21:25Z",
-   "state": "in",
-   "detail": "11:44 - 1st",
-   "network": "Fox",
-   "watch": [
-    {
-     "name": "Fox",
-     "type": "TV"
-    }
-   ],
-   "venue": "Lumen Field, Seattle, WA",
-   "away": {
-    "abbr": "NYG",
-    "score": 0
-   },
-   "home": {
-    "abbr": "SEA",
-    "score": 0
+    "abbr": "BAL",
+    "score": 32
    }
   },
   {
