@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-13T20:00:48Z",
+ "updated": "2026-12-13T20:10:51Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873119",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "5:53 - 3rd",
+   "detail": "1:39 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -24,14 +24,14 @@
    },
    "home": {
     "abbr": "CIN",
-    "score": 13
+    "score": 20
    }
   },
   {
    "id": "401873110",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "4:19 - 3rd",
+   "detail": "15:00 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -53,7 +53,7 @@
    "id": "401873117",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "9:37 - 3rd",
+   "detail": "6:39 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -75,7 +75,7 @@
    "id": "401873111",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "12:37 - 3rd",
+   "detail": "8:46 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -90,14 +90,14 @@
    },
    "home": {
     "abbr": "MIA",
-    "score": 13
+    "score": 20
    }
   },
   {
    "id": "401873112",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "9:35 - 3rd",
+   "detail": "7:51 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -112,14 +112,14 @@
    },
    "home": {
     "abbr": "NYJ",
-    "score": 9
+    "score": 12
    }
   },
   {
    "id": "401873114",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "6:47 - 3rd",
+   "detail": "2:10 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -141,7 +141,7 @@
    "id": "401873113",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "15:00 - 4th",
+   "detail": "11:51 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -163,7 +163,7 @@
    "id": "401873115",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "11:42 - 3rd",
+   "detail": "6:04 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -185,7 +185,7 @@
    "id": "401873116",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "4:55 - 3rd",
+   "detail": "2:48 - 3rd",
    "network": "Fox",
    "watch": [
     {
