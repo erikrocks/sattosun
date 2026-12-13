@@ -1,12 +1,28 @@
 {
  "season": 2026,
  "week": 14,
- "updated": "2026-12-13T19:50:46Z",
+ "updated": "2026-12-13T20:00:49Z",
  "source": "ESPN game summaries",
  "games": {
   "401873119": {
    "final": false,
-   "players": {}
+   "players": {
+    "xavier nwankpa": {
+     "team": "KC",
+     "id": "4685491",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
   },
   "401873117": {
    "final": false,
@@ -16,12 +32,12 @@
      "id": "4430027",
      "cats": {
       "receiving": {
-       "REC": "1",
-       "YDS": "4",
-       "AVG": "4.0",
+       "REC": "2",
+       "YDS": "21",
+       "AVG": "10.5",
        "TD": "0",
-       "LONG": "4",
-       "TGTS": "1"
+       "LONG": "17",
+       "TGTS": "2"
       }
      }
     }
@@ -74,7 +90,7 @@
      "id": "4682618",
      "cats": {
       "defensive": {
-       "TOT": "5",
+       "TOT": "6",
        "SOLO": "4",
        "SACKS": "0",
        "TFL": "0",

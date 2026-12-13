@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-13T19:50:46Z",
+ "updated": "2026-12-13T20:00:49Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -963,23 +963,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "1",
-       "YDS": "4",
-       "AVG": "4.0",
+       "REC": "2",
+       "YDS": "21",
+       "AVG": "10.5",
        "TD": "0",
-       "LONG": "4",
-       "TGTS": "1"
+       "LONG": "17",
+       "TGTS": "2"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "47",
-     "YDS": "548",
+     "REC": "48",
+     "YDS": "565",
      "TD": "4",
      "LONG": "47",
-     "TGTS": "72"
+     "TGTS": "73"
     },
     "rushing": {
      "CAR": "1",
@@ -3983,7 +3983,7 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "5",
+       "TOT": "6",
        "SOLO": "4",
        "SACKS": "0",
        "TFL": "0",
@@ -3996,7 +3996,7 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "72",
+     "TOT": "73",
      "SOLO": "41",
      "SACKS": "1",
      "TFL": "6",
@@ -4716,12 +4716,32 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-14",
+     "label": "Week 14",
+     "team": "KC",
+     "opp": "CIN",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "15",
-     "SOLO": "7",
+     "TOT": "16",
+     "SOLO": "8",
      "SACKS": "0.5",
      "TFL": "0",
      "PD": "1",
@@ -4734,7 +4754,7 @@
      "TD": "0"
     }
    },
-   "gp": 7
+   "gp": 8
   },
   "erick all": {
    "name": "Erick All Jr.",
@@ -5717,8 +5737,8 @@
      "key": "sam laporta",
      "name": "Sam LaPorta",
      "team": "DET",
-     "value": "548",
-     "line": "47 REC · 548 YDS · 4 TD"
+     "value": "565",
+     "line": "48 REC · 565 YDS · 4 TD"
     },
     {
      "key": "noah fant",
@@ -5778,8 +5798,8 @@
      "key": "cooper dejean",
      "name": "Cooper DeJean",
      "team": "PHI",
-     "value": "72",
-     "line": "72 TOT · 41 SOLO · 6 TFL"
+     "value": "73",
+     "line": "73 TOT · 41 SOLO · 6 TFL"
     },
     {
      "key": "amani hooker",
