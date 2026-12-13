@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-13T21:51:25Z",
+ "updated": "2026-12-13T22:01:28Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873118",
    "kickoff": "2026-12-13T21:05Z",
    "state": "in",
-   "detail": "13:07 - 2nd",
+   "detail": "9:48 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873120",
    "kickoff": "2026-12-13T21:25Z",
    "state": "in",
-   "detail": "4:15 - 1st",
+   "detail": "15:00 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -53,7 +53,7 @@
    "id": "401873121",
    "kickoff": "2026-12-13T21:25Z",
    "state": "in",
-   "detail": "4:17 - 1st",
+   "detail": "15:00 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -64,7 +64,7 @@
    "venue": "Lumen Field, Seattle, WA",
    "away": {
     "abbr": "NYG",
-    "score": 0
+    "score": 7
    },
    "home": {
     "abbr": "SEA",
