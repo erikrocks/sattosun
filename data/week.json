@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-13T18:20:09Z",
+ "updated": "2026-12-13T18:30:11Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873119",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "6:19 - 1st",
+   "detail": "2:24 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873110",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "7:41 - 1st",
+   "detail": "15:00 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -53,7 +53,7 @@
    "id": "401873117",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "9:15 - 1st",
+   "detail": "3:58 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -75,7 +75,7 @@
    "id": "401873111",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "7:24 - 1st",
+   "detail": "4:36 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -86,18 +86,18 @@
    "venue": "Hard Rock Stadium, Miami Gardens, FL",
    "away": {
     "abbr": "CHI",
-    "score": 3
+    "score": 10
    },
    "home": {
     "abbr": "MIA",
-    "score": 0
+    "score": 3
    }
   },
   {
    "id": "401873112",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "10:04 - 1st",
+   "detail": "5:23 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -112,14 +112,14 @@
    },
    "home": {
     "abbr": "NYJ",
-    "score": 0
+    "score": 3
    }
   },
   {
    "id": "401873114",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "8:30 - 1st",
+   "detail": "2:04 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -130,7 +130,7 @@
    "venue": "Lincoln Financial Field, Philadelphia, PA",
    "away": {
     "abbr": "IND",
-    "score": 0
+    "score": 3
    },
    "home": {
     "abbr": "PHI",
@@ -141,7 +141,7 @@
    "id": "401873113",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "6:19 - 1st",
+   "detail": "1:07 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -156,14 +156,14 @@
    },
    "home": {
     "abbr": "WAS",
-    "score": 0
+    "score": 3
    }
   },
   {
    "id": "401873115",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "8:15 - 1st",
+   "detail": "4:21 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -174,18 +174,18 @@
    "venue": "Bank of America Stadium, Charlotte, NC",
    "away": {
     "abbr": "NO",
-    "score": 0
+    "score": 6
    },
    "home": {
     "abbr": "CAR",
-    "score": 7
+    "score": 14
    }
   },
   {
    "id": "401873116",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "8:42 - 1st",
+   "detail": "7:49 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -200,7 +200,7 @@
    },
    "home": {
     "abbr": "BAL",
-    "score": 0
+    "score": 6
    }
   },
   {

@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "updated": "2026-12-13T18:20:09Z",
+ "updated": "2026-12-13T18:30:12Z",
  "source": "ESPN game summaries",
  "games": {
   "401873119": {
@@ -38,11 +38,41 @@
   },
   "401873114": {
    "final": false,
-   "players": {}
+   "players": {
+    "cooper dejean": {
+     "team": "PHI",
+     "id": "4682618",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
   },
   "401873113": {
    "final": false,
-   "players": {}
+   "players": {
+    "drew stevens": {
+     "team": "WAS",
+     "id": "5081335",
+     "cats": {
+      "kicking": {
+       "FG": "1/1",
+       "PCT": "100.0",
+       "LONG": "28",
+       "XP": "0/0",
+       "PTS": "3"
+      }
+     }
+    }
+   }
   },
   "401873115": {
    "final": false,

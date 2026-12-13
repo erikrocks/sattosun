@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-13T18:20:09Z",
+ "updated": "2026-12-13T18:30:12Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -3644,17 +3644,35 @@
        "PTS": "8"
       }
      }
+    },
+    {
+     "key": "2-14",
+     "label": "Week 14",
+     "team": "WAS",
+     "opp": "HOU",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "kicking": {
+       "FG": "1/1",
+       "PCT": "100.0",
+       "LONG": "28",
+       "XP": "0/0",
+       "PTS": "3"
+      }
+     }
     }
    ],
    "totals": {
     "kicking": {
-     "FG": "26/30",
+     "FG": "27/31",
      "LONG": "57",
      "XP": "21/24",
-     "PTS": "99"
+     "PTS": "102"
     }
    },
-   "gp": 12
+   "gp": 13
   },
   "cooper dejean": {
    "name": "Cooper DeJean",
@@ -3917,12 +3935,32 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-14",
+     "label": "Week 14",
+     "team": "PHI",
+     "opp": "IND",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "67",
-     "SOLO": "37",
+     "TOT": "68",
+     "SOLO": "38",
      "SACKS": "1",
      "TFL": "6",
      "PD": "6",
@@ -3941,7 +3979,7 @@
      "TD": "0"
     }
    },
-   "gp": 12
+   "gp": 13
   },
   "karson sharar": {
    "name": "Karson Sharar",
@@ -5683,8 +5721,8 @@
      "key": "cooper dejean",
      "name": "Cooper DeJean",
      "team": "PHI",
-     "value": "67",
-     "line": "67 TOT · 37 SOLO · 6 TFL"
+     "value": "68",
+     "line": "68 TOT · 38 SOLO · 6 TFL"
     },
     {
      "key": "amani hooker",
