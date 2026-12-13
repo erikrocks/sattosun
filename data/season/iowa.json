@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-13T21:01:11Z",
+ "updated": "2026-12-13T21:11:15Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -959,8 +959,8 @@
      "team": "DET",
      "opp": "TEN",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "W 31-24",
+     "live": false,
      "cats": {
       "receiving": {
        "REC": "3",
@@ -1410,7 +1410,7 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "6",
+       "TOT": "8",
        "SOLO": "2",
        "SACKS": "0",
        "TFL": "0",
@@ -1423,7 +1423,7 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "101",
+     "TOT": "103",
      "SOLO": "48",
      "SACKS": "1",
      "TFL": "2",
@@ -3689,8 +3689,8 @@
      "team": "WAS",
      "opp": "HOU",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "W 22-19",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "1",
@@ -3702,21 +3702,21 @@
        "TD": "0"
       },
       "kicking": {
-       "FG": "2/2",
+       "FG": "3/3",
        "PCT": "100.0",
-       "LONG": "28",
+       "LONG": "35",
        "XP": "1/2",
-       "PTS": "7"
+       "PTS": "10"
       }
      }
     }
    ],
    "totals": {
     "kicking": {
-     "FG": "28/32",
+     "FG": "29/33",
      "LONG": "57",
      "XP": "22/26",
-     "PTS": "106"
+     "PTS": "109"
     },
     "defensive": {
      "TOT": "1",
@@ -5810,8 +5810,8 @@
      "key": "dane belton",
      "name": "Dane Belton",
      "team": "NYJ",
-     "value": "101",
-     "line": "101 TOT · 48 SOLO · 2 TFL"
+     "value": "103",
+     "line": "103 TOT · 48 SOLO · 2 TFL"
     },
     {
      "key": "cooper dejean",

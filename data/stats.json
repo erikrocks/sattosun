@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "updated": "2026-12-13T21:01:11Z",
+ "updated": "2026-12-13T21:11:15Z",
  "source": "ESPN game summaries",
  "games": {
   "401873119": {
@@ -25,7 +25,7 @@
    }
   },
   "401873117": {
-   "final": false,
+   "final": true,
    "players": {
     "sam laporta": {
      "team": "DET",
@@ -85,7 +85,7 @@
      "id": "4426686",
      "cats": {
       "defensive": {
-       "TOT": "6",
+       "TOT": "8",
        "SOLO": "2",
        "SACKS": "0",
        "TFL": "0",
@@ -96,6 +96,41 @@
      }
     }
    }
+  },
+  "401873113": {
+   "final": true,
+   "players": {
+    "drew stevens": {
+     "team": "WAS",
+     "id": "5081335",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      },
+      "kicking": {
+       "FG": "3/3",
+       "PCT": "100.0",
+       "LONG": "35",
+       "XP": "1/2",
+       "PTS": "10"
+      }
+     }
+    }
+   }
+  },
+  "401873115": {
+   "final": false,
+   "players": {}
+  },
+  "401873116": {
+   "final": false,
+   "players": {}
   },
   "401873114": {
    "final": true,
@@ -117,38 +152,7 @@
     }
    }
   },
-  "401873113": {
-   "final": false,
-   "players": {
-    "drew stevens": {
-     "team": "WAS",
-     "id": "5081335",
-     "cats": {
-      "defensive": {
-       "TOT": "1",
-       "SOLO": "1",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      },
-      "kicking": {
-       "FG": "2/2",
-       "PCT": "100.0",
-       "LONG": "28",
-       "XP": "1/2",
-       "PTS": "7"
-      }
-     }
-    }
-   }
-  },
-  "401873115": {
-   "final": false,
-   "players": {}
-  },
-  "401873116": {
+  "401873118": {
    "final": false,
    "players": {}
   },
