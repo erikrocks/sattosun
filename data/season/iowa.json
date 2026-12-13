@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-13T18:40:14Z",
+ "updated": "2026-12-13T18:50:26Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -952,15 +952,34 @@
        "TGTS": "7"
       }
      }
+    },
+    {
+     "key": "2-14",
+     "label": "Week 14",
+     "team": "DET",
+     "opp": "TEN",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "receiving": {
+       "REC": "1",
+       "YDS": "4",
+       "AVG": "4.0",
+       "TD": "0",
+       "LONG": "4",
+       "TGTS": "1"
+      }
+     }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "46",
-     "YDS": "544",
+     "REC": "47",
+     "YDS": "548",
      "TD": "4",
      "LONG": "47",
-     "TGTS": "71"
+     "TGTS": "72"
     },
     "rushing": {
      "CAR": "1",
@@ -969,7 +988,7 @@
      "LONG": "2"
     }
    },
-   "gp": 12
+   "gp": 13
   },
   "jack campbell": {
    "name": "Jack Campbell",
@@ -3964,8 +3983,8 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "3",
-       "SOLO": "3",
+       "TOT": "4",
+       "SOLO": "4",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -3977,8 +3996,8 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "70",
-     "SOLO": "40",
+     "TOT": "71",
+     "SOLO": "41",
      "SACKS": "1",
      "TFL": "6",
      "PD": "6",
@@ -4505,11 +4524,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-14",
+     "label": "Week 14",
+     "team": "DEN",
+     "opp": "NYJ",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "39",
+     "TOT": "40",
      "SOLO": "25",
      "SACKS": "0",
      "TFL": "0",
@@ -4528,7 +4567,7 @@
      "REC": "1"
     }
    },
-   "gp": 11
+   "gp": 12
   },
   "xavier nwankpa": {
    "name": "Xavier Nwankpa",
@@ -5678,8 +5717,8 @@
      "key": "sam laporta",
      "name": "Sam LaPorta",
      "team": "DET",
-     "value": "544",
-     "line": "46 REC · 544 YDS · 4 TD"
+     "value": "548",
+     "line": "47 REC · 548 YDS · 4 TD"
     },
     {
      "key": "noah fant",
@@ -5739,8 +5778,8 @@
      "key": "cooper dejean",
      "name": "Cooper DeJean",
      "team": "PHI",
-     "value": "70",
-     "line": "70 TOT · 40 SOLO · 6 TFL"
+     "value": "71",
+     "line": "71 TOT · 41 SOLO · 6 TFL"
     },
     {
      "key": "amani hooker",

@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-13T18:40:13Z",
+ "updated": "2026-12-13T18:50:24Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873119",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "15:00 - 2nd",
+   "detail": "10:06 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -24,14 +24,14 @@
    },
    "home": {
     "abbr": "CIN",
-    "score": 3
+    "score": 10
    }
   },
   {
    "id": "401873110",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "12:22 - 2nd",
+   "detail": "7:25 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -53,7 +53,7 @@
    "id": "401873117",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "2:13 - 1st",
+   "detail": "13:39 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -75,7 +75,7 @@
    "id": "401873111",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "0:57 - 1st",
+   "detail": "12:30 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -86,7 +86,7 @@
    "venue": "Hard Rock Stadium, Miami Gardens, FL",
    "away": {
     "abbr": "CHI",
-    "score": 10
+    "score": 16
    },
    "home": {
     "abbr": "MIA",
@@ -97,7 +97,7 @@
    "id": "401873112",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "1:27 - 1st",
+   "detail": "13:57 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -112,14 +112,14 @@
    },
    "home": {
     "abbr": "NYJ",
-    "score": 3
+    "score": 6
    }
   },
   {
    "id": "401873114",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "13:19 - 2nd",
+   "detail": "10:15 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -141,7 +141,7 @@
    "id": "401873113",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "12:50 - 2nd",
+   "detail": "6:09 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -163,7 +163,7 @@
    "id": "401873115",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "15:00 - 2nd",
+   "detail": "13:45 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -178,14 +178,14 @@
    },
    "home": {
     "abbr": "CAR",
-    "score": 14
+    "score": 21
    }
   },
   {
    "id": "401873116",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "3:15 - 1st",
+   "detail": "12:05 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -196,7 +196,7 @@
    "venue": "M&T Bank Stadium, Baltimore, MD",
    "away": {
     "abbr": "TB",
-    "score": 0
+    "score": 7
    },
    "home": {
     "abbr": "BAL",
