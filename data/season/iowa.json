@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-13T20:51:07Z",
+ "updated": "2026-12-13T21:01:11Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -1410,8 +1410,8 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "5",
-       "SOLO": "1",
+       "TOT": "6",
+       "SOLO": "2",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -1423,8 +1423,8 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "100",
-     "SOLO": "47",
+     "TOT": "101",
+     "SOLO": "48",
      "SACKS": "1",
      "TFL": "2",
      "PD": "5",
@@ -3998,8 +3998,8 @@
      "team": "PHI",
      "opp": "IND",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "L 0-27",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "7",
@@ -4558,7 +4558,7 @@
        "SOLO": "0",
        "SACKS": "0",
        "TFL": "0",
-       "PD": "0",
+       "PD": "1",
        "QB HTS": "0",
        "TD": "0"
       }
@@ -4571,7 +4571,7 @@
      "SOLO": "25",
      "SACKS": "0",
      "TFL": "0",
-     "PD": "10",
+     "PD": "11",
      "QB HTS": "0",
      "TD": "0"
     },
@@ -5810,8 +5810,8 @@
      "key": "dane belton",
      "name": "Dane Belton",
      "team": "NYJ",
-     "value": "100",
-     "line": "100 TOT · 47 SOLO · 2 TFL"
+     "value": "101",
+     "line": "101 TOT · 48 SOLO · 2 TFL"
     },
     {
      "key": "cooper dejean",
@@ -5889,16 +5889,16 @@
    "by": "PD",
    "players": [
     {
-     "key": "amani hooker",
-     "name": "Amani Hooker",
-     "team": "BUF",
-     "value": "10",
-     "line": "10 PD"
-    },
-    {
      "key": "riley moss",
      "name": "Riley Moss",
      "team": "DEN",
+     "value": "11",
+     "line": "11 PD"
+    },
+    {
+     "key": "amani hooker",
+     "name": "Amani Hooker",
+     "team": "BUF",
      "value": "10",
      "line": "10 PD"
     },
