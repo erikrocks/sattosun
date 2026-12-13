@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-13T23:41:53Z",
+ "updated": "2026-12-13T23:51:56Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -5311,12 +5311,32 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-14",
+     "label": "Week 14",
+     "team": "LAR",
+     "opp": "SF",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "1",
-     "SOLO": "1",
+     "TOT": "2",
+     "SOLO": "2",
      "SACKS": "0",
      "TFL": "0",
      "PD": "0",
@@ -5324,7 +5344,7 @@
      "TD": "0"
     }
    },
-   "gp": 1
+   "gp": 2
   },
   "kaevon merriweather": {
    "name": "Kaevon Merriweather",
