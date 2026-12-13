@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-13T21:21:18Z",
+ "updated": "2026-12-13T21:31:21Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -1406,8 +1406,8 @@
      "team": "NYJ",
      "opp": "DEN",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "L 22-24",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "8",
@@ -4550,8 +4550,8 @@
      "team": "DEN",
      "opp": "NYJ",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "W 24-22",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "2",
