@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-13T20:30:59Z",
+ "updated": "2026-12-13T20:41:03Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -2335,22 +2335,22 @@
      "live": true,
      "cats": {
       "punting": {
-       "NO": "1",
-       "YDS": "28",
-       "AVG": "28.0",
+       "NO": "2",
+       "YDS": "71",
+       "AVG": "35.5",
        "TB": "0",
-       "In 20": "1",
-       "LONG": "28"
+       "In 20": "2",
+       "LONG": "43"
       }
      }
     }
    ],
    "totals": {
     "punting": {
-     "NO": "40",
-     "YDS": "1873",
+     "NO": "41",
+     "YDS": "1916",
      "TB": "3",
-     "In 20": "18",
+     "In 20": "19",
      "LONG": "65"
     }
    },
@@ -3705,7 +3705,7 @@
        "FG": "2/2",
        "PCT": "100.0",
        "LONG": "28",
-       "XP": "1/1",
+       "XP": "1/2",
        "PTS": "7"
       }
      }
@@ -3715,7 +3715,7 @@
     "kicking": {
      "FG": "28/32",
      "LONG": "57",
-     "XP": "22/25",
+     "XP": "22/26",
      "PTS": "106"
     },
     "defensive": {
@@ -4002,8 +4002,8 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "6",
-       "SOLO": "4",
+       "TOT": "7",
+       "SOLO": "5",
        "SACKS": "0",
        "TFL": "0",
        "PD": "1",
@@ -4015,8 +4015,8 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "73",
-     "SOLO": "41",
+     "TOT": "74",
+     "SOLO": "42",
      "SACKS": "1",
      "TFL": "6",
      "PD": "7",
@@ -5817,8 +5817,8 @@
      "key": "cooper dejean",
      "name": "Cooper DeJean",
      "team": "PHI",
-     "value": "73",
-     "line": "73 TOT · 41 SOLO · 6 TFL"
+     "value": "74",
+     "line": "74 TOT · 42 SOLO · 6 TFL"
     },
     {
      "key": "amani hooker",
