@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-13T19:10:31Z",
+ "updated": "2026-12-13T19:20:34Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873119",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "4:25 - 2nd",
+   "detail": "1:53 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -24,14 +24,14 @@
    },
    "home": {
     "abbr": "CIN",
-    "score": 10
+    "score": 13
    }
   },
   {
    "id": "401873110",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "0:45 - 2nd",
+   "detail": "0:19 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -42,7 +42,7 @@
    "venue": "Huntington Bank Field, Cleveland, OH",
    "away": {
     "abbr": "ATL",
-    "score": 0
+    "score": 6
    },
    "home": {
     "abbr": "CLE",
@@ -53,7 +53,7 @@
    "id": "401873117",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "7:13 - 2nd",
+   "detail": "2:19 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -64,7 +64,7 @@
    "venue": "Ford Field, Detroit, MI",
    "away": {
     "abbr": "TEN",
-    "score": 0
+    "score": 7
    },
    "home": {
     "abbr": "DET",
@@ -75,7 +75,7 @@
    "id": "401873111",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "3:43 - 2nd",
+   "detail": "2:00 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -97,7 +97,7 @@
    "id": "401873112",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "4:41 - 2nd",
+   "detail": "2:31 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -108,7 +108,7 @@
    "venue": "MetLife Stadium, East Rutherford, NJ",
    "away": {
     "abbr": "DEN",
-    "score": 7
+    "score": 10
    },
    "home": {
     "abbr": "NYJ",
@@ -119,7 +119,7 @@
    "id": "401873114",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "2:00 - 2nd",
+   "detail": "0:47 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -130,7 +130,7 @@
    "venue": "Lincoln Financial Field, Philadelphia, PA",
    "away": {
     "abbr": "IND",
-    "score": 10
+    "score": 17
    },
    "home": {
     "abbr": "PHI",
@@ -141,7 +141,7 @@
    "id": "401873113",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "0:30 - 2nd",
+   "detail": "Halftime",
    "network": "CBS",
    "watch": [
     {
@@ -152,7 +152,7 @@
    "venue": "Northwest Stadium, Landover, MD",
    "away": {
     "abbr": "HOU",
-    "score": 10
+    "score": 13
    },
    "home": {
     "abbr": "WAS",
@@ -163,7 +163,7 @@
    "id": "401873115",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "8:31 - 2nd",
+   "detail": "5:17 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -178,14 +178,14 @@
    },
    "home": {
     "abbr": "CAR",
-    "score": 21
+    "score": 28
    }
   },
   {
    "id": "401873116",
    "kickoff": "2026-12-13T18:00Z",
    "state": "in",
-   "detail": "4:43 - 2nd",
+   "detail": "1:13 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -200,7 +200,7 @@
    },
    "home": {
     "abbr": "BAL",
-    "score": 9
+    "score": 16
    }
   },
   {
