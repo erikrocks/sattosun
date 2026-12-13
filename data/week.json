@@ -2,26 +2,9 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-13T02:52:13Z",
+ "updated": "2026-12-13T17:40:00Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873109",
-   "kickoff": "2026-12-11T01:15Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Prime Video",
-   "watch": [],
-   "venue": "Gillette Stadium, Foxborough, MA",
-   "away": {
-    "abbr": "MIN",
-    "score": 10
-   },
-   "home": {
-    "abbr": "NE",
-    "score": 9
-   }
-  },
   {
    "id": "401873119",
    "kickoff": "2026-12-13T18:00Z",
@@ -306,6 +289,23 @@
    "home": {
     "abbr": "GB",
     "score": 0
+   }
+  },
+  {
+   "id": "401873109",
+   "kickoff": "2026-12-11T01:15Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Prime Video",
+   "watch": [],
+   "venue": "Gillette Stadium, Foxborough, MA",
+   "away": {
+    "abbr": "MIN",
+    "score": 10
+   },
+   "home": {
+    "abbr": "NE",
+    "score": 9
    }
   },
   {
