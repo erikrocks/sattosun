@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "updated": "2026-12-14T01:20:04Z",
+ "updated": "2026-12-14T01:30:06Z",
  "source": "ESPN game summaries",
  "games": {
   "401873119": {
@@ -193,6 +193,26 @@
   "401873121": {
    "final": true,
    "players": {}
+  },
+  "401873122": {
+   "final": false,
+   "players": {
+    "amani hooker": {
+     "team": "BUF",
+     "id": "4036134",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
   },
   "401873109": {
    "final": true,
