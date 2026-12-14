@@ -1,9 +1,37 @@
 {
  "season": 2026,
  "week": 14,
- "updated": "2026-12-14T04:50:47Z",
+ "updated": "2026-12-14T06:44:13Z",
  "source": "ESPN game summaries",
  "games": {
+  "401873109": {
+   "final": true,
+   "players": {
+    "tj hockenson": {
+     "team": "MIN",
+     "id": "4036133",
+     "cats": {
+      "receiving": {
+       "REC": "5",
+       "YDS": "48",
+       "AVG": "9.6",
+       "TD": "0",
+       "LONG": "28",
+       "TGTS": "8"
+      },
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
   "401873119": {
    "final": true,
    "players": {
@@ -234,34 +262,6 @@
       "defensive": {
        "TOT": "1",
        "SOLO": "0",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
-  "401873109": {
-   "final": true,
-   "players": {
-    "tj hockenson": {
-     "team": "MIN",
-     "id": "4036133",
-     "cats": {
-      "receiving": {
-       "REC": "5",
-       "YDS": "48",
-       "AVG": "9.6",
-       "TD": "0",
-       "LONG": "28",
-       "TGTS": "8"
-      },
-      "defensive": {
-       "TOT": "1",
-       "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
