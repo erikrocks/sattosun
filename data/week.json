@@ -2,43 +2,9 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-14T00:32:15Z",
+ "updated": "2026-12-14T01:00:00Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873120",
-   "kickoff": "2026-12-13T21:25Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Fox",
-   "watch": [],
-   "venue": "Levi's Stadium, Santa Clara, CA",
-   "away": {
-    "abbr": "LAR",
-    "score": 12
-   },
-   "home": {
-    "abbr": "SF",
-    "score": 27
-   }
-  },
-  {
-   "id": "401873121",
-   "kickoff": "2026-12-13T21:25Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Fox",
-   "watch": [],
-   "venue": "Lumen Field, Seattle, WA",
-   "away": {
-    "abbr": "NYG",
-    "score": 10
-   },
-   "home": {
-    "abbr": "SEA",
-    "score": 38
-   }
-  },
   {
    "id": "401873119",
    "kickoff": "2026-12-13T18:00Z",
@@ -207,6 +173,40 @@
    "home": {
     "abbr": "LV",
     "score": 18
+   }
+  },
+  {
+   "id": "401873120",
+   "kickoff": "2026-12-13T21:25Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "Levi's Stadium, Santa Clara, CA",
+   "away": {
+    "abbr": "LAR",
+    "score": 12
+   },
+   "home": {
+    "abbr": "SF",
+    "score": 27
+   }
+  },
+  {
+   "id": "401873121",
+   "kickoff": "2026-12-13T21:25Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "Lumen Field, Seattle, WA",
+   "away": {
+    "abbr": "NYG",
+    "score": 10
+   },
+   "home": {
+    "abbr": "SEA",
+    "score": 38
    }
   },
   {
