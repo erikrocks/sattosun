@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-14T02:40:20Z",
+ "updated": "2026-12-14T02:50:22Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873122",
    "kickoff": "2026-12-14T01:20Z",
    "state": "in",
-   "detail": "4:29 - 2nd",
+   "detail": "2:00 - 2nd",
    "network": "NBC",
    "watch": [
     {
@@ -24,7 +24,7 @@
    },
    "home": {
     "abbr": "GB",
-    "score": 17
+    "score": 23
    }
   },
   {
