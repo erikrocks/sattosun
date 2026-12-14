@@ -2,21 +2,16 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-14T00:01:57Z",
+ "updated": "2026-12-14T00:12:00Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873118",
    "kickoff": "2026-12-13T21:05Z",
-   "state": "in",
-   "detail": "2:36 - 4th",
+   "state": "post",
+   "detail": "Final",
    "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
+   "watch": [],
    "venue": "Allegiant Stadium, Las Vegas, NV",
    "away": {
     "abbr": "LAC",
@@ -31,7 +26,7 @@
    "id": "401873120",
    "kickoff": "2026-12-13T21:25Z",
    "state": "in",
-   "detail": "3:46 - 4th",
+   "detail": "1:54 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -42,7 +37,7 @@
    "venue": "Levi's Stadium, Santa Clara, CA",
    "away": {
     "abbr": "LAR",
-    "score": 9
+    "score": 12
    },
    "home": {
     "abbr": "SF",
@@ -53,7 +48,7 @@
    "id": "401873121",
    "kickoff": "2026-12-13T21:25Z",
    "state": "in",
-   "detail": "12:45 - 4th",
+   "detail": "8:28 - 4th",
    "network": "Fox",
    "watch": [
     {
