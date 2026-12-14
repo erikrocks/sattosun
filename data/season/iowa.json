@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-14T02:00:12Z",
+ "updated": "2026-12-14T02:10:14Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -1701,7 +1701,7 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "3",
+       "TOT": "4",
        "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
@@ -1714,7 +1714,7 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "69",
+     "TOT": "70",
      "SOLO": "44",
      "SACKS": "0",
      "TFL": "2",
@@ -2991,11 +2991,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-14",
+     "label": "Week 14",
+     "team": "GB",
+     "opp": "BUF",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "18",
+     "TOT": "19",
      "SOLO": "11",
      "SACKS": "0",
      "TFL": "0",
@@ -3004,7 +3024,7 @@
      "TD": "0"
     }
    },
-   "gp": 9
+   "gp": 10
   },
   "kaleb johnson": {
    "name": "Kaleb Johnson",
@@ -5903,8 +5923,8 @@
      "key": "amani hooker",
      "name": "Amani Hooker",
      "team": "BUF",
-     "value": "69",
-     "line": "69 TOT · 44 SOLO · 2 TFL"
+     "value": "70",
+     "line": "70 TOT · 44 SOLO · 2 TFL"
     },
     {
      "key": "jack campbell",
