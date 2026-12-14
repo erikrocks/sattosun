@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-14T04:00:36Z",
+ "updated": "2026-12-14T04:10:38Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -1702,7 +1702,7 @@
      "cats": {
       "defensive": {
        "TOT": "6",
-       "SOLO": "2",
+       "SOLO": "3",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -1715,7 +1715,7 @@
    "totals": {
     "defensive": {
      "TOT": "72",
-     "SOLO": "45",
+     "SOLO": "46",
      "SACKS": "0",
      "TFL": "2",
      "PD": "10",
@@ -2648,8 +2648,8 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "2",
-       "SOLO": "1",
+       "TOT": "3",
+       "SOLO": "2",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -2661,8 +2661,8 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "48",
-     "SOLO": "28",
+     "TOT": "49",
+     "SOLO": "29",
      "SACKS": "6",
      "TFL": "10",
      "PD": "1",
@@ -5924,7 +5924,7 @@
      "name": "Amani Hooker",
      "team": "BUF",
      "value": "72",
-     "line": "72 TOT · 45 SOLO · 2 TFL"
+     "line": "72 TOT · 46 SOLO · 2 TFL"
     },
     {
      "key": "jack campbell",
@@ -5937,8 +5937,8 @@
      "key": "lukas van ness",
      "name": "Lukas Van Ness",
      "team": "GB",
-     "value": "48",
-     "line": "48 TOT · 28 SOLO · 10 TFL"
+     "value": "49",
+     "line": "49 TOT · 29 SOLO · 10 TFL"
     }
    ]
   },
