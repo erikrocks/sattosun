@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-14T01:30:06Z",
+ "updated": "2026-12-14T01:40:08Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -1701,7 +1701,7 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "1",
+       "TOT": "2",
        "SOLO": "0",
        "SACKS": "0",
        "TFL": "0",
@@ -1714,7 +1714,7 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "67",
+     "TOT": "68",
      "SOLO": "43",
      "SACKS": "0",
      "TFL": "2",
@@ -2637,20 +2637,40 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-14",
+     "label": "Week 14",
+     "team": "GB",
+     "opp": "BUF",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "1",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "46",
+     "TOT": "47",
      "SOLO": "27",
      "SACKS": "6",
      "TFL": "10",
      "PD": "1",
-     "QB HTS": "13",
+     "QB HTS": "14",
      "TD": "0"
     }
    },
-   "gp": 12
+   "gp": 13
   },
   "kristian welch": {
    "name": "Kristian Welch",
@@ -5883,8 +5903,8 @@
      "key": "amani hooker",
      "name": "Amani Hooker",
      "team": "BUF",
-     "value": "67",
-     "line": "67 TOT · 43 SOLO · 2 TFL"
+     "value": "68",
+     "line": "68 TOT · 43 SOLO · 2 TFL"
     },
     {
      "key": "jack campbell",
@@ -5897,8 +5917,8 @@
      "key": "lukas van ness",
      "name": "Lukas Van Ness",
      "team": "GB",
-     "value": "46",
-     "line": "46 TOT · 27 SOLO · 10 TFL"
+     "value": "47",
+     "line": "47 TOT · 27 SOLO · 10 TFL"
     }
    ]
   },
