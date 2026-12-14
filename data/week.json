@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-14T02:50:22Z",
+ "updated": "2026-12-14T03:00:24Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873122",
    "kickoff": "2026-12-14T01:20Z",
    "state": "in",
-   "detail": "2:00 - 2nd",
+   "detail": "0:08 - 2nd",
    "network": "NBC",
    "watch": [
     {
@@ -20,7 +20,7 @@
    "venue": "Lambeau Field, Green Bay, WI",
    "away": {
     "abbr": "BUF",
-    "score": 7
+    "score": 13
    },
    "home": {
     "abbr": "GB",

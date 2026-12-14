@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-14T02:50:22Z",
+ "updated": "2026-12-14T03:00:24Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -2648,8 +2648,8 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "1",
-       "SOLO": "0",
+       "TOT": "2",
+       "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -2661,8 +2661,8 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "47",
-     "SOLO": "27",
+     "TOT": "48",
+     "SOLO": "28",
      "SACKS": "6",
      "TFL": "10",
      "PD": "1",
@@ -5937,8 +5937,8 @@
      "key": "lukas van ness",
      "name": "Lukas Van Ness",
      "team": "GB",
-     "value": "47",
-     "line": "47 TOT · 27 SOLO · 10 TFL"
+     "value": "48",
+     "line": "48 TOT · 28 SOLO · 10 TFL"
     }
    ]
   },
