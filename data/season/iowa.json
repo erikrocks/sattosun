@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-14T04:30:42Z",
+ "updated": "2026-12-14T04:40:44Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -1705,7 +1705,7 @@
        "SOLO": "3",
        "SACKS": "0",
        "TFL": "0",
-       "PD": "0",
+       "PD": "1",
        "QB HTS": "0",
        "TD": "0"
       }
@@ -1718,7 +1718,7 @@
      "SOLO": "46",
      "SACKS": "0",
      "TFL": "2",
-     "PD": "10",
+     "PD": "11",
      "QB HTS": "1",
      "TD": "0"
     },
@@ -2648,8 +2648,8 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "3",
-       "SOLO": "2",
+       "TOT": "4",
+       "SOLO": "3",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -2661,8 +2661,8 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "49",
-     "SOLO": "29",
+     "TOT": "50",
+     "SOLO": "30",
      "SACKS": "6",
      "TFL": "10",
      "PD": "1",
@@ -5937,8 +5937,8 @@
      "key": "lukas van ness",
      "name": "Lukas Van Ness",
      "team": "GB",
-     "value": "49",
-     "line": "49 TOT · 29 SOLO · 10 TFL"
+     "value": "50",
+     "line": "50 TOT · 30 SOLO · 10 TFL"
     }
    ]
   },
@@ -5988,18 +5988,18 @@
    "by": "PD",
    "players": [
     {
+     "key": "amani hooker",
+     "name": "Amani Hooker",
+     "team": "BUF",
+     "value": "11",
+     "line": "11 PD"
+    },
+    {
      "key": "riley moss",
      "name": "Riley Moss",
      "team": "DEN",
      "value": "11",
      "line": "11 PD"
-    },
-    {
-     "key": "amani hooker",
-     "name": "Amani Hooker",
-     "team": "BUF",
-     "value": "10",
-     "line": "10 PD"
     },
     {
      "key": "cooper dejean",
