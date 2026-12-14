@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-14T00:12:01Z",
+ "updated": "2026-12-14T00:22:13Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -255,8 +255,8 @@
      "team": "SF",
      "opp": "LAR",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "W 27-12",
+     "live": false,
      "cats": {
       "receiving": {
        "REC": "3",
@@ -5318,8 +5318,8 @@
      "team": "LAR",
      "opp": "SF",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "L 12-27",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "1",
