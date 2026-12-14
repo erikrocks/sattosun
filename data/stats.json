@@ -1,59 +1,9 @@
 {
  "season": 2026,
  "week": 14,
- "updated": "2026-12-14T04:40:44Z",
+ "updated": "2026-12-14T04:50:47Z",
  "source": "ESPN game summaries",
  "games": {
-  "401873122": {
-   "final": false,
-   "players": {
-    "amani hooker": {
-     "team": "BUF",
-     "id": "4036134",
-     "cats": {
-      "defensive": {
-       "TOT": "6",
-       "SOLO": "3",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "1",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    },
-    "lukas van ness": {
-     "team": "GB",
-     "id": "4686906",
-     "cats": {
-      "defensive": {
-       "TOT": "4",
-       "SOLO": "3",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "1",
-       "TD": "0"
-      }
-     }
-    },
-    "nick niemann": {
-     "team": "GB",
-     "id": "4036141",
-     "cats": {
-      "defensive": {
-       "TOT": "1",
-       "SOLO": "0",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
   "401873119": {
    "final": true,
    "players": {
@@ -243,6 +193,56 @@
   "401873121": {
    "final": true,
    "players": {}
+  },
+  "401873122": {
+   "final": true,
+   "players": {
+    "amani hooker": {
+     "team": "BUF",
+     "id": "4036134",
+     "cats": {
+      "defensive": {
+       "TOT": "6",
+       "SOLO": "3",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "1",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    },
+    "lukas van ness": {
+     "team": "GB",
+     "id": "4686906",
+     "cats": {
+      "defensive": {
+       "TOT": "4",
+       "SOLO": "3",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "1",
+       "TD": "0"
+      }
+     }
+    },
+    "nick niemann": {
+     "team": "GB",
+     "id": "4036141",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
   },
   "401873109": {
    "final": true,

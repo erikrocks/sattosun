@@ -2,31 +2,9 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-14T04:40:44Z",
+ "updated": "2026-12-14T04:50:47Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873122",
-   "kickoff": "2026-12-14T01:20Z",
-   "state": "in",
-   "detail": "0:14 - 4th",
-   "network": "NBC",
-   "watch": [
-    {
-     "name": "NBC",
-     "type": "TV"
-    }
-   ],
-   "venue": "Lambeau Field, Green Bay, WI",
-   "away": {
-    "abbr": "BUF",
-    "score": 40
-   },
-   "home": {
-    "abbr": "GB",
-    "score": 37
-   }
-  },
   {
    "id": "401873119",
    "kickoff": "2026-12-13T18:00Z",
@@ -229,6 +207,23 @@
    "home": {
     "abbr": "SEA",
     "score": 38
+   }
+  },
+  {
+   "id": "401873122",
+   "kickoff": "2026-12-14T01:20Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "NBC",
+   "watch": [],
+   "venue": "Lambeau Field, Green Bay, WI",
+   "away": {
+    "abbr": "BUF",
+    "score": 40
+   },
+   "home": {
+    "abbr": "GB",
+    "score": 37
    }
   },
   {
