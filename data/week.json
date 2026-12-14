@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-14T00:22:13Z",
+ "updated": "2026-12-14T00:32:15Z",
  "source": "ESPN scoreboard",
  "games": [
   {
@@ -25,15 +25,10 @@
   {
    "id": "401873121",
    "kickoff": "2026-12-13T21:25Z",
-   "state": "in",
-   "detail": "3:15 - 4th",
+   "state": "post",
+   "detail": "Final",
    "network": "Fox",
-   "watch": [
-    {
-     "name": "Fox",
-     "type": "TV"
-    }
-   ],
+   "watch": [],
    "venue": "Lumen Field, Seattle, WA",
    "away": {
     "abbr": "NYG",
