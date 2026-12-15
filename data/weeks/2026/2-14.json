@@ -1,0 +1,565 @@
+{
+ "season": 2026,
+ "week": 14,
+ "seasonType": "regular",
+ "updated": "2026-12-15T08:38:56Z",
+ "source": "ESPN scoreboard",
+ "games": [
+  {
+   "id": "401873109",
+   "kickoff": "2026-12-11T01:15Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Prime Video",
+   "watch": [],
+   "venue": "Gillette Stadium, Foxborough, MA",
+   "away": {
+    "abbr": "MIN",
+    "score": 10
+   },
+   "home": {
+    "abbr": "NE",
+    "score": 9
+   }
+  },
+  {
+   "id": "401873119",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "Paycor Stadium, Cincinnati, OH",
+   "away": {
+    "abbr": "KC",
+    "score": 20
+   },
+   "home": {
+    "abbr": "CIN",
+    "score": 30
+   }
+  },
+  {
+   "id": "401873110",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "CBS",
+   "watch": [],
+   "venue": "Huntington Bank Field, Cleveland, OH",
+   "away": {
+    "abbr": "ATL",
+    "score": 13
+   },
+   "home": {
+    "abbr": "CLE",
+    "score": 27
+   }
+  },
+  {
+   "id": "401873117",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "Ford Field, Detroit, MI",
+   "away": {
+    "abbr": "TEN",
+    "score": 24
+   },
+   "home": {
+    "abbr": "DET",
+    "score": 31
+   }
+  },
+  {
+   "id": "401873111",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "CBS",
+   "watch": [],
+   "venue": "Hard Rock Stadium, Miami Gardens, FL",
+   "away": {
+    "abbr": "CHI",
+    "score": 29
+   },
+   "home": {
+    "abbr": "MIA",
+    "score": 23
+   }
+  },
+  {
+   "id": "401873112",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "CBS",
+   "watch": [],
+   "venue": "MetLife Stadium, East Rutherford, NJ",
+   "away": {
+    "abbr": "DEN",
+    "score": 24
+   },
+   "home": {
+    "abbr": "NYJ",
+    "score": 22
+   }
+  },
+  {
+   "id": "401873114",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "Lincoln Financial Field, Philadelphia, PA",
+   "away": {
+    "abbr": "IND",
+    "score": 27
+   },
+   "home": {
+    "abbr": "PHI",
+    "score": 0
+   }
+  },
+  {
+   "id": "401873113",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "post",
+   "detail": "Final/OT",
+   "network": "CBS",
+   "watch": [],
+   "venue": "Northwest Stadium, Landover, MD",
+   "away": {
+    "abbr": "HOU",
+    "score": 19
+   },
+   "home": {
+    "abbr": "WAS",
+    "score": 22
+   }
+  },
+  {
+   "id": "401873115",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "CBS",
+   "watch": [],
+   "venue": "Bank of America Stadium, Charlotte, NC",
+   "away": {
+    "abbr": "NO",
+    "score": 35
+   },
+   "home": {
+    "abbr": "CAR",
+    "score": 52
+   }
+  },
+  {
+   "id": "401873116",
+   "kickoff": "2026-12-13T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "M&T Bank Stadium, Baltimore, MD",
+   "away": {
+    "abbr": "TB",
+    "score": 33
+   },
+   "home": {
+    "abbr": "BAL",
+    "score": 32
+   }
+  },
+  {
+   "id": "401873118",
+   "kickoff": "2026-12-13T21:05Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "CBS",
+   "watch": [],
+   "venue": "Allegiant Stadium, Las Vegas, NV",
+   "away": {
+    "abbr": "LAC",
+    "score": 41
+   },
+   "home": {
+    "abbr": "LV",
+    "score": 18
+   }
+  },
+  {
+   "id": "401873120",
+   "kickoff": "2026-12-13T21:25Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "Levi's Stadium, Santa Clara, CA",
+   "away": {
+    "abbr": "LAR",
+    "score": 12
+   },
+   "home": {
+    "abbr": "SF",
+    "score": 27
+   }
+  },
+  {
+   "id": "401873121",
+   "kickoff": "2026-12-13T21:25Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "Lumen Field, Seattle, WA",
+   "away": {
+    "abbr": "NYG",
+    "score": 10
+   },
+   "home": {
+    "abbr": "SEA",
+    "score": 38
+   }
+  },
+  {
+   "id": "401873122",
+   "kickoff": "2026-12-14T01:20Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "NBC",
+   "watch": [],
+   "venue": "Lambeau Field, Green Bay, WI",
+   "away": {
+    "abbr": "BUF",
+    "score": 40
+   },
+   "home": {
+    "abbr": "GB",
+    "score": 37
+   }
+  },
+  {
+   "id": "401873123",
+   "kickoff": "2026-12-15T01:15Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "ESPN",
+   "watch": [],
+   "venue": "EverBank Stadium, Jacksonville, FL",
+   "away": {
+    "abbr": "PIT",
+    "score": 9
+   },
+   "home": {
+    "abbr": "JAX",
+    "score": 27
+   }
+  }
+ ],
+ "byes": [
+  "ARI",
+  "DAL"
+ ],
+ "key": "2-14",
+ "label": "Week 14",
+ "complete": true,
+ "stats": {
+  "401873109": {
+   "final": true,
+   "players": {
+    "tj hockenson": {
+     "team": "MIN",
+     "id": "4036133",
+     "cats": {
+      "receiving": {
+       "REC": "5",
+       "YDS": "48",
+       "AVG": "9.6",
+       "TD": "0",
+       "LONG": "28",
+       "TGTS": "8"
+      },
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873119": {
+   "final": true,
+   "players": {
+    "xavier nwankpa": {
+     "team": "KC",
+     "id": "4685491",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873110": {
+   "final": true,
+   "players": {}
+  },
+  "401873117": {
+   "final": true,
+   "players": {
+    "sam laporta": {
+     "team": "DET",
+     "id": "4430027",
+     "cats": {
+      "receiving": {
+       "REC": "3",
+       "YDS": "28",
+       "AVG": "9.3",
+       "TD": "0",
+       "LONG": "17",
+       "TGTS": "4"
+      }
+     }
+    }
+   }
+  },
+  "401873111": {
+   "final": true,
+   "players": {
+    "tory taylor": {
+     "team": "CHI",
+     "id": "4686889",
+     "cats": {
+      "punting": {
+       "NO": "2",
+       "YDS": "71",
+       "AVG": "35.5",
+       "TB": "0",
+       "In 20": "2",
+       "LONG": "43"
+      }
+     }
+    }
+   }
+  },
+  "401873112": {
+   "final": true,
+   "players": {
+    "riley moss": {
+     "team": "DEN",
+     "id": "4382401",
+     "cats": {
+      "defensive": {
+       "TOT": "2",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "1",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    },
+    "dane belton": {
+     "team": "NYJ",
+     "id": "4426686",
+     "cats": {
+      "defensive": {
+       "TOT": "8",
+       "SOLO": "2",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873114": {
+   "final": true,
+   "players": {
+    "cooper dejean": {
+     "team": "PHI",
+     "id": "4682618",
+     "cats": {
+      "defensive": {
+       "TOT": "7",
+       "SOLO": "5",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "1",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873113": {
+   "final": true,
+   "players": {
+    "drew stevens": {
+     "team": "WAS",
+     "id": "5081335",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      },
+      "kicking": {
+       "FG": "3/3",
+       "PCT": "100.0",
+       "LONG": "35",
+       "XP": "1/2",
+       "PTS": "10"
+      }
+     }
+    }
+   }
+  },
+  "401873115": {
+   "final": true,
+   "players": {}
+  },
+  "401873116": {
+   "final": true,
+   "players": {}
+  },
+  "401873118": {
+   "final": true,
+   "players": {}
+  },
+  "401873120": {
+   "final": true,
+   "players": {
+    "alaric jackson": {
+     "team": "LAR",
+     "id": "4036135",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    },
+    "george kittle": {
+     "team": "SF",
+     "id": "3040151",
+     "cats": {
+      "receiving": {
+       "REC": "3",
+       "YDS": "20",
+       "AVG": "6.7",
+       "TD": "1",
+       "LONG": "13",
+       "TGTS": "4"
+      }
+     }
+    }
+   }
+  },
+  "401873121": {
+   "final": true,
+   "players": {}
+  },
+  "401873122": {
+   "final": true,
+   "players": {
+    "amani hooker": {
+     "team": "BUF",
+     "id": "4036134",
+     "cats": {
+      "defensive": {
+       "TOT": "6",
+       "SOLO": "3",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "1",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    },
+    "lukas van ness": {
+     "team": "GB",
+     "id": "4686906",
+     "cats": {
+      "defensive": {
+       "TOT": "4",
+       "SOLO": "3",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "1",
+       "TD": "0"
+      }
+     }
+    },
+    "nick niemann": {
+     "team": "GB",
+     "id": "4036141",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873123": {
+   "final": true,
+   "players": {
+    "yahya black": {
+     "team": "PIT",
+     "id": "4430947",
+     "cats": {
+      "defensive": {
+       "TOT": "3",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  }
+ }
+}

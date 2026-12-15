@@ -1,7 +1,15 @@
 {
  "school": "iowa",
- "updated": "2026-12-13T02:52:19Z",
+ "updated": "2026-12-15T08:39:03Z",
  "moves": [
+  {
+   "date": "2026-12-15",
+   "name": "Ihmir Smith-Marsette",
+   "team": "BAL",
+   "pos": "WR",
+   "type": "removed",
+   "text": "No longer on the BAL roster"
+  },
   {
    "date": "2026-12-13",
    "name": "A.J. Epenesa",

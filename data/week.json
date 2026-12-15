@@ -2,31 +2,9 @@
  "season": 2026,
  "week": 14,
  "seasonType": "regular",
- "updated": "2026-12-14T06:44:07Z",
+ "updated": "2026-12-15T08:38:56Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873123",
-   "kickoff": "2026-12-15T01:15Z",
-   "state": "pre",
-   "detail": "",
-   "network": "ESPN",
-   "watch": [
-    {
-     "name": "ESPN",
-     "type": "TV"
-    }
-   ],
-   "venue": "EverBank Stadium, Jacksonville, FL",
-   "away": {
-    "abbr": "PIT",
-    "score": 0
-   },
-   "home": {
-    "abbr": "JAX",
-    "score": 0
-   }
-  },
   {
    "id": "401873109",
    "kickoff": "2026-12-11T01:15Z",
@@ -263,6 +241,23 @@
    "home": {
     "abbr": "GB",
     "score": 37
+   }
+  },
+  {
+   "id": "401873123",
+   "kickoff": "2026-12-15T01:15Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "ESPN",
+   "watch": [],
+   "venue": "EverBank Stadium, Jacksonville, FL",
+   "away": {
+    "abbr": "PIT",
+    "score": 9
+   },
+   "home": {
+    "abbr": "JAX",
+    "score": 27
    }
   }
  ],

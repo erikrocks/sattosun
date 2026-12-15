@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-14T06:44:13Z",
+ "updated": "2026-12-15T08:39:06Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -5138,12 +5138,32 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-14",
+     "label": "Week 14",
+     "team": "PIT",
+     "opp": "JAX",
+     "at": true,
+     "result": "L 9-27",
+     "live": false,
+     "cats": {
+      "defensive": {
+       "TOT": "3",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "30",
-     "SOLO": "11",
+     "TOT": "33",
+     "SOLO": "12",
      "SACKS": "1",
      "TFL": "3",
      "PD": "1",
@@ -5151,7 +5171,7 @@
      "TD": "0"
     }
    },
-   "gp": 10
+   "gp": 11
   },
   "tyler goodson": {
    "name": "Tyler Goodson",
