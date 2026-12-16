@@ -1,6 +1,6 @@
 {
  "school": "iowa",
- "updated": "2026-12-15T08:39:03Z",
+ "updated": "2026-12-16T05:01:43Z",
  "source": "Sleeper API + ESPN rosters",
  "players": [
   {
@@ -489,6 +489,25 @@
    "draftChecked": true,
    "entered": 2021,
    "lastCollege": 2020
+  },
+  {
+   "name": "A.J. Epenesa",
+   "team": "PHI",
+   "pos": "DE",
+   "num": 57,
+   "status": "Active",
+   "injury": null,
+   "college": "Iowa",
+   "espn_id": "4240585",
+   "draft": {
+    "year": 2020,
+    "round": 2,
+    "pick": 54,
+    "team": "BUF"
+   },
+   "draftChecked": true,
+   "entered": 2020,
+   "lastCollege": 2019
   },
   {
    "name": "Cooper DeJean",

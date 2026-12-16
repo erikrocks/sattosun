@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-15T08:39:06Z",
+ "updated": "2026-12-16T05:01:44Z",
  "through": "Week 14",
  "players": {
   "george kittle": {
@@ -4115,6 +4115,103 @@
     }
    },
    "gp": 13
+  },
+  "aj epenesa": {
+   "name": "A.J. Epenesa",
+   "games": [
+    {
+     "key": "2-1",
+     "label": "Week 1",
+     "team": "PHI",
+     "opp": "WAS",
+     "at": false,
+     "result": "W 24-22",
+     "live": false,
+     "cats": {
+      "defensive": {
+       "TOT": "2",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    },
+    {
+     "key": "2-4",
+     "label": "Week 4",
+     "team": "PHI",
+     "opp": "LAR",
+     "at": false,
+     "result": "L 20-24",
+     "live": false,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    },
+    {
+     "key": "2-5",
+     "label": "Week 5",
+     "team": "PHI",
+     "opp": "JAX",
+     "at": true,
+     "result": "L 17-19",
+     "live": false,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "1",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    },
+    {
+     "key": "2-7",
+     "label": "Week 7",
+     "team": "PHI",
+     "opp": "DAL",
+     "at": false,
+     "result": "L 21-38",
+     "live": false,
+     "cats": {
+      "defensive": {
+       "TOT": "3",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   ],
+   "totals": {
+    "defensive": {
+     "TOT": "7",
+     "SOLO": "3",
+     "SACKS": "0",
+     "TFL": "0",
+     "PD": "1",
+     "QB HTS": "0",
+     "TD": "0"
+    }
+   },
+   "gp": 4
   },
   "karson sharar": {
    "name": "Karson Sharar",
