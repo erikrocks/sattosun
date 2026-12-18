@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 15,
  "seasonType": "regular",
- "updated": "2026-12-18T01:55:09Z",
+ "updated": "2026-12-18T02:05:11Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873124",
    "kickoff": "2026-12-18T01:15Z",
    "state": "in",
-   "detail": "15:00 - 2nd",
+   "detail": "9:57 - 2nd",
    "network": "Prime Video",
    "watch": [
     {
@@ -20,7 +20,7 @@
    "venue": "SoFi Stadium, Inglewood, CA",
    "away": {
     "abbr": "SF",
-    "score": 14
+    "score": 21
    },
    "home": {
     "abbr": "LAC",

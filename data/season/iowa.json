@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-18T01:55:09Z",
+ "updated": "2026-12-18T02:05:11Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -278,23 +278,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "1",
-       "YDS": "18",
-       "AVG": "18.0",
-       "TD": "0",
+       "REC": "2",
+       "YDS": "24",
+       "AVG": "12.0",
+       "TD": "1",
        "LONG": "18",
-       "TGTS": "1"
+       "TGTS": "2"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "56",
-     "YDS": "742",
-     "TD": "10",
+     "REC": "57",
+     "YDS": "748",
+     "TD": "11",
      "LONG": "56",
-     "TGTS": "83"
+     "TGTS": "84"
     },
     "defensive": {
      "TOT": "1",
@@ -5977,8 +5977,8 @@
      "key": "george kittle",
      "name": "George Kittle",
      "team": "SF",
-     "value": "742",
-     "line": "56 REC · 742 YDS · 10 TD"
+     "value": "748",
+     "line": "57 REC · 748 YDS · 11 TD"
     },
     {
      "key": "sam laporta",
