@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 15,
  "seasonType": "regular",
- "updated": "2026-12-18T04:05:52Z",
+ "updated": "2026-12-18T04:15:55Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873124",
    "kickoff": "2026-12-18T01:15Z",
    "state": "in",
-   "detail": "4:53 - 4th",
+   "detail": "1:48 - 4th",
    "network": "Prime Video",
    "watch": [
     {
@@ -24,7 +24,7 @@
    },
    "home": {
     "abbr": "LAC",
-    "score": 7
+    "score": 15
    }
   },
   {
