@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-18T01:45:08Z",
+ "updated": "2026-12-18T01:55:09Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -267,15 +267,34 @@
        "TGTS": "4"
       }
      }
+    },
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "SF",
+     "opp": "LAC",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "receiving": {
+       "REC": "1",
+       "YDS": "18",
+       "AVG": "18.0",
+       "TD": "0",
+       "LONG": "18",
+       "TGTS": "1"
+      }
+     }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "55",
-     "YDS": "724",
+     "REC": "56",
+     "YDS": "742",
      "TD": "10",
      "LONG": "56",
-     "TGTS": "82"
+     "TGTS": "83"
     },
     "defensive": {
      "TOT": "1",
@@ -292,7 +311,7 @@
      "REC": "0"
     }
    },
-   "gp": 13
+   "gp": 14
   },
   "anthony nelson": {
    "name": "Anthony Nelson",
@@ -5958,8 +5977,8 @@
      "key": "george kittle",
      "name": "George Kittle",
      "team": "SF",
-     "value": "724",
-     "line": "55 REC · 724 YDS · 10 TD"
+     "value": "742",
+     "line": "56 REC · 742 YDS · 10 TD"
     },
     {
      "key": "sam laporta",
