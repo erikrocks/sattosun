@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-18T04:15:55Z",
+ "updated": "2026-12-18T04:25:58Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -274,8 +274,8 @@
      "team": "SF",
      "opp": "LAC",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "W 31-21",
+     "live": false,
      "cats": {
       "receiving": {
        "REC": "4",
