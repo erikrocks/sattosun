@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T19:20:31Z",
+ "updated": "2026-12-19T19:30:33Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -34,7 +34,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "state": "in",
    "title": "College Football Playoff First Round Game",
-   "detail": "8:57 - 3rd",
+   "detail": "4:49 - 3rd",
    "network": "ABC",
    "watch": [
     {
@@ -244,7 +244,7 @@
      "rows": [
       [
        "Cam Buffington",
-       "10",
+       "13",
        "3",
        "0",
        "1",
@@ -254,12 +254,22 @@
       ],
       [
        "Zach Lutmer",
+       "11",
+       "7",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Anthony Hawkins",
        "6",
        "4",
        "0",
        "0",
        "0",
-       "0",
+       "1",
        "0"
       ],
       [
@@ -270,16 +280,6 @@
        "1",
        "0",
        "0",
-       "0"
-      ],
-      [
-       "Anthony Hawkins",
-       "5",
-       "3",
-       "0",
-       "0",
-       "0",
-       "1",
        "0"
       ],
       [
@@ -318,7 +318,7 @@
        "1",
        "0",
        "0",
-       "1",
+       "2",
        "0",
        "0"
       ],
@@ -370,6 +370,16 @@
        "0",
        "0",
        "1",
+       "0"
+      ],
+      [
+       "Kenneth Merrieweather",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
        "0"
       ],
       [
@@ -490,8 +500,8 @@
      "rows": [
       [
        "George MacIntyre",
-       "18/29",
-       "155",
+       "20/33",
+       "175",
        "5.3",
        "1",
        "1"
@@ -509,9 +519,9 @@
      "rows": [
       [
        "Javin Gordon",
-       "9",
-       "41",
-       "4.6",
+       "12",
+       "52",
+       "4.3",
        "0",
        "10"
       ],
@@ -522,6 +532,14 @@
        "6.3",
        "0",
        "13"
+      ],
+      [
+       "Hunter Barnes",
+       "2",
+       "13",
+       "6.5",
+       "0",
+       "10"
       ],
       [
        "George MacIntyre",
@@ -552,9 +570,9 @@
      "rows": [
       [
        "Radarious Jackson",
-       "3",
-       "62",
-       "20.7",
+       "4",
+       "78",
+       "19.5",
        "0",
        "51"
       ],
@@ -581,6 +599,14 @@
        "4.8",
        "0",
        "8"
+      ],
+      [
+       "Trent Thomas",
+       "1",
+       "4",
+       "4.0",
+       "0",
+       "4"
       ],
       [
        "Javin Gordon",
@@ -825,11 +851,11 @@
      "rows": [
       [
        "Cooper Ranvier",
-       "0/1",
-       "0.0",
-       "0",
+       "1/2",
+       "50.0",
+       "49",
        "1/1",
-       "1"
+       "4"
       ]
      ]
     },
@@ -859,7 +885,7 @@
     "opp": [
      "0",
      "7",
-     "0"
+     "3"
     ],
     "us": [
      "9",
@@ -910,6 +936,17 @@
      "score": [
       16,
       7
+     ]
+    },
+    {
+     "q": 3,
+     "clock": "4:49",
+     "us": false,
+     "type": "FG",
+     "text": "C. Ranvier 49 yd FG GOOD",
+     "score": [
+      16,
+      10
      ]
     }
    ]
@@ -971,18 +1008,18 @@
    "players": [
     {
      "name": "Cam Buffington",
-     "value": "10",
-     "line": "10 TOT · 1 TFL · 0 SACKS"
+     "value": "13",
+     "line": "13 TOT · 1 TFL · 0 SACKS"
     },
     {
      "name": "Zach Lutmer",
-     "value": "6",
-     "line": "6 TOT · 0 TFL · 0 SACKS"
+     "value": "11",
+     "line": "11 TOT · 0 TFL · 0 SACKS"
     },
     {
-     "name": "Jayden Montgomery",
+     "name": "Anthony Hawkins",
      "value": "6",
-     "line": "6 TOT · 1 TFL · 0 SACKS"
+     "line": "6 TOT · 0 TFL · 0 SACKS"
     }
    ]
   },
@@ -1384,7 +1421,7 @@
        "id": "401874296",
        "kickoff": "2026-12-19T17:00Z",
        "state": "in",
-       "detail": "8:57 - 3rd",
+       "detail": "4:49 - 3rd",
        "bowl": null,
        "site": "Neyland Stadium, Knoxville, TN",
        "teams": [
@@ -1392,7 +1429,7 @@
          "id": "2633",
          "name": "Tennessee",
          "seed": 6,
-         "score": "7",
+         "score": "10",
          "winner": false
         },
         {
