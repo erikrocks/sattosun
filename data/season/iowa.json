@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T23:00:15Z",
+ "updated": "2026-12-19T23:10:17Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -4124,7 +4124,7 @@
        "SOLO": "0",
        "SACKS": "0",
        "TFL": "0",
-       "PD": "0",
+       "PD": "1",
        "QB HTS": "0",
        "TD": "0"
       }
@@ -4137,7 +4137,7 @@
      "SOLO": "42",
      "SACKS": "1",
      "TFL": "6",
-     "PD": "7",
+     "PD": "8",
      "QB HTS": "2",
      "TD": "0"
     },
@@ -6161,8 +6161,8 @@
      "key": "cooper dejean",
      "name": "Cooper DeJean",
      "team": "PHI",
-     "value": "7",
-     "line": "7 PD"
+     "value": "8",
+     "line": "8 PD"
     },
     {
      "key": "dane belton",
