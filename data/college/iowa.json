@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T19:50:37Z",
+ "updated": "2026-12-19T20:00:39Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -34,7 +34,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "state": "in",
    "title": "College Football Playoff First Round Game",
-   "detail": "End of 3rd",
+   "detail": "11:10 - 4th",
    "network": "ABC",
    "watch": [
     {
@@ -58,14 +58,14 @@
     "abbr": "IOWA",
     "name": "Iowa",
     "rank": 11,
-    "score": 16
+    "score": null
    },
    "opp": {
     "id": "2633",
     "abbr": "TENN",
     "name": "Tennessee",
     "rank": 6,
-    "score": 17
+    "score": null
    },
    "win": null,
    "post": true
@@ -86,9 +86,9 @@
      "rows": [
       [
        "Hank Brown",
-       "8/16",
-       "103",
-       "6.4",
+       "10/19",
+       "135",
+       "7.1",
        "1",
        "1"
       ]
@@ -105,8 +105,8 @@
      "rows": [
       [
        "L.J. Phillips Jr.",
-       "17",
-       "88",
+       "19",
+       "99",
        "5.2",
        "1",
        "50"
@@ -129,9 +129,9 @@
       ],
       [
        "Braeden Jackson",
+       "3",
        "2",
-       "2",
-       "1.0",
+       "0.7",
        "0",
        "1"
       ],
@@ -171,6 +171,14 @@
      ],
      "rows": [
       [
+       "Reece Vander Zee",
+       "3",
+       "49",
+       "16.3",
+       "0",
+       "31"
+      ],
+      [
        "Tony Diaz",
        "2",
        "39",
@@ -187,20 +195,20 @@
        "27"
       ],
       [
-       "Reece Vander Zee",
-       "2",
-       "18",
-       "9.0",
-       "0",
-       "13"
-      ],
-      [
        "Zach Ortwerth",
        "1",
        "7",
        "7.0",
        "0",
        "7"
+      ],
+      [
+       "Xavier Williams",
+       "1",
+       "1",
+       "1.0",
+       "0",
+       "1"
       ]
      ]
     },
@@ -274,7 +282,7 @@
        "1",
        "0",
        "1",
-       "0",
+       "1",
        "0",
        "0"
       ],
@@ -290,7 +298,7 @@
       ],
       [
        "Landyn Van Kekerix",
-       "4",
+       "5",
        "1",
        "0",
        "1",
@@ -300,7 +308,7 @@
       ],
       [
        "Deshaun Lee",
-       "3",
+       "4",
        "2",
        "0",
        "0",
@@ -526,9 +534,9 @@
      "rows": [
       [
        "George MacIntyre",
-       "21/35",
+       "21/36",
        "183",
-       "5.2",
+       "5.1",
        "1",
        "1"
       ]
@@ -545,9 +553,9 @@
      "rows": [
       [
        "Javin Gordon",
-       "17",
+       "18",
        "82",
-       "4.8",
+       "4.6",
        "1",
        "14"
       ],
@@ -688,7 +696,7 @@
        "2",
        "0",
        "0.5",
-       "0",
+       "1",
        "1",
        "0"
       ],
@@ -713,11 +721,31 @@
        "0"
       ],
       [
+       "Ty Redmond",
+       "4",
+       "4",
+       "0",
+       "0",
+       "2",
+       "0",
+       "0"
+      ],
+      [
        "Carson Gentle",
        "4",
        "0",
        "0",
        "0.5",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Kayin Lee",
+       "3",
+       "2",
+       "0",
+       "0",
        "0",
        "0",
        "0"
@@ -733,13 +761,13 @@
        "0"
       ],
       [
-       "Kayin Lee",
-       "2",
-       "2",
+       "TJ Metcalf",
+       "3",
+       "1",
        "0",
        "0",
        "0",
-       "0",
+       "1",
        "0"
       ],
       [
@@ -753,12 +781,12 @@
        "0"
       ],
       [
-       "Ty Redmond",
+       "Edwin Spillman",
        "2",
-       "2",
+       "1",
        "0",
        "0",
-       "2",
+       "0",
        "0",
        "0"
       ],
@@ -775,16 +803,6 @@
       [
        "Xavier Gilliam",
        "2",
-       "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Edwin Spillman",
-       "1",
        "1",
        "0",
        "0",
@@ -813,17 +831,17 @@
        "0"
       ],
       [
-       "TJ Metcalf",
+       "Daevin Hobbs",
        "1",
        "0",
        "0",
        "0",
        "0",
-       "1",
+       "0",
        "0"
       ],
       [
-       "Daevin Hobbs",
+       "Tevis Metcalf",
        "1",
        "0",
        "0",
@@ -898,8 +916,8 @@
      "rows": [
       [
        "Cooper Ranvier",
-       "1/2",
-       "50.0",
+       "1/3",
+       "33.3",
        "49",
        "2/2",
        "5"
@@ -932,11 +950,13 @@
     "opp": [
      "0",
      "7",
-     "10"
+     "10",
+     "0"
     ],
     "us": [
      "9",
      "7",
+     "0",
      "0"
     ]
    },
@@ -1016,8 +1036,8 @@
    "players": [
     {
      "name": "Hank Brown",
-     "value": "103",
-     "line": "103 YDS · 1 TD · 1 INT"
+     "value": "135",
+     "line": "135 YDS · 1 TD · 1 INT"
     }
    ]
   },
@@ -1026,8 +1046,8 @@
    "players": [
     {
      "name": "L.J. Phillips Jr.",
-     "value": "88",
-     "line": "17 CAR · 88 YDS · 1 TD"
+     "value": "99",
+     "line": "19 CAR · 99 YDS · 1 TD"
     },
     {
      "name": "Evan James",
@@ -1045,6 +1065,11 @@
    "label": "Receiving",
    "players": [
     {
+     "name": "Reece Vander Zee",
+     "value": "49",
+     "line": "3 REC · 49 YDS · 0 TD"
+    },
+    {
      "name": "Tony Diaz",
      "value": "39",
      "line": "2 REC · 39 YDS · 1 TD"
@@ -1053,11 +1078,6 @@
      "name": "DJ Vonnahme",
      "value": "39",
      "line": "3 REC · 39 YDS · 0 TD"
-    },
-    {
-     "name": "Reece Vander Zee",
-     "value": "18",
-     "line": "2 REC · 18 YDS · 0 TD"
     }
    ]
   },
@@ -1479,7 +1499,7 @@
        "id": "401874296",
        "kickoff": "2026-12-19T17:00Z",
        "state": "in",
-       "detail": "End of 3rd",
+       "detail": "11:10 - 4th",
        "bowl": null,
        "site": "Neyland Stadium, Knoxville, TN",
        "teams": [
