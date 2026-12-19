@@ -1,15 +1,15 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T08:55:12Z",
+ "updated": "2026-12-19T15:27:12Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
   "name": "Iowa Hawkeyes",
   "abbr": "IOWA",
   "record": "10-2",
-  "standing": "1st in Big Ten",
-  "confNote": null,
+  "standing": "T-1st in Big Ten",
+  "confNote": "Lost the title-game tiebreaker",
   "rank": 11,
   "polls": [
    {
@@ -75,22 +75,106 @@
  "leaders": [],
  "news": [
   {
-   "headline": "Iowa Hawkeyes @ Tennessee Volunteers: Live game updates, stats, play-by-play",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMl9LNHFjUDNja3ZVYW9kTVg2cU5BUFNDU2thS21HQWhmT1dzUXF6b1RCVHYzVGhoa0NfeW5qVVRwX1lFRWhSa3dqRmV6SmpHa01JVU5xb2hFbnk1ZlJubFF3WU5iYkxiTngwVXBzMVZnbXJqaVlNSnNUQ3ZhMkN4QXlBOHdYUQ?oc=5",
-   "published": "2026-12-19T07:23:40Z",
-   "source": "Yahoo Sports"
-  },
-  {
-   "headline": "Best photos of Iowa football CFP practice",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYjRiYVNTS2Q0MFR5QUc0eFZ5SnBnMHJEVll3VlFiMlE0bWluVHNwVE5lcVBVZnpSQ2o4SUVoQ3BZNzNZNXp5YkJfUUZOZzNTUDlIQnQzYWktLWtJVWdvaGE4aUt0U1h6YjFIRFNSdUZGN2g3SXJWZjN1UlNzc01HMW9rOW9CbzFtWllEVjRyV3JhUFRRX19xQ3cxSGp3OEstakVWNUtaMG5YRmhjR1dabzdmeU1KaWJUY2tRTzdUSVBvUnVNeUZyNUczVld3d2IyRXVLN1ZJZw?oc=5",
-   "published": "2026-12-19T05:15:00Z",
-   "source": "Hawkeyes Wire"
+   "headline": "Tennessee RB DeSean Bishop to return vs. Iowa in CFP",
+   "url": "https://www.espn.com/college-football/story/_/id/50827088/tennessee-rb-desean-bishop-return-vs-iowa-cfp",
+   "published": "2026-12-19T14:57:17Z",
+   "source": "ESPN"
   },
   {
    "headline": "Where to watch Iowa vs. Tennessee: College Football Playoff first round live stream, TV, kickoff, predict",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUy1oZ29CQjlNUWk0eDMxa2RZTG8weGt2a2JMUDBsbzdUTW01VVhKRGJPYy1jRGdfT0VZQzJaU2tpM21DbU1DenBra0tsRWlia1BPNFd6amdmaTEtcng4dWdfcjVTQjNRajRiVUpwdFpodVVDdXpEODFTLXN2d0NWV3NHemdhc1dTYXQtcWQtaUMzS20tb09idWdYRFJBbS1uVGdlZVNCblFBdmVrbnR1RnFTRmZ5dw?oc=5",
-   "published": "2026-12-19T04:52:00Z",
+   "published": "2026-12-19T14:22:00Z",
    "source": "CBS Sports"
+  },
+  {
+   "headline": "Shane Beamer identifies keys for Tennessee to get the win over Iowa",
+   "url": "https://www.espn.com/video/clip/_/id/50826888/shane-beamer-identifies-keys-tennessee-get-win-iowa",
+   "published": "2026-12-19T14:10:24Z",
+   "source": "ESPN"
+  },
+  {
+   "headline": "Bold Predictions Ahead of Tennessee vs. Iowa in the College Football Playoff",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMWtrRWtSTWhobXhscDZlMWo3Vk9BbklsR0t2TFhFejAxZEg5WGVMOV8tcDVZVHZBUUhUUHFERTJlUlpUZ3FhdDZZQktET2F6cHFsNGI0Nk5RcjY0akd5VU1XNEkzdngtS19mVE13NFFySlEzalg2TFUtQnNkMnNtS3NZbWJaUnozRENuSnpxckF4Q2gzQjFqT3FBTF9vcU02UHItU0N1a3J6QmxxOTcxbHdhby1uTzBDSEFEOGNQMjV4ai1KWDNsOW94VGFOV2s?oc=5",
+   "published": "2026-12-19T14:03:29Z",
+   "source": "Sports Illustrated"
+  },
+  {
+   "headline": "How to Watch Iowa vs. Tennessee: TV Channel, Live Stream, Time",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLVRpSmJjMDZVV1haYnIxNVVEQjc0M3JyQVRiUnRpaWNVUTZJQXI4TVl4ZU1sNDNCR1QzR01lVEpySF9BTGY4a2p6MXhGVzVELU93cTNYa3M5LS1GNVJnLW9yWjl5N2s0cENJYW9BNF8zSHVMRmwzTFAxWmc3NVBheU9IRGhaQ1R1YzBVOTBXM0NBbmg1empJb0R5akpfS2pacVc3b3BtRU5tbHJRRlFJZGxvbFFxSG5NLW44YlNpVFd3X2FH?oc=5",
+   "published": "2026-12-19T13:47:43Z",
+   "source": "FOX Sports"
+  },
+  {
+   "headline": "Todd Blackledge tabs Iowa football as potential dark horse CFP team",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ0FVV3MyblpBWWhrODhsLVJWM1V3X0Y3RjVYLV9VcG01N0lFWXg2ME9fd0w2YXhYdVBaZGFSQzRXVVo1THVQUTdvdmIyeVZGZE9VZjlwWTFuNy1kZ01WQllCY0x6TWVXcFNTVWptRnd1VXR1Q2t5Z1BjVjlpWnZfYmFndGVjR2hXYUJKMk9DZENRMmFHZklBS1p1V3NCel8yR3c?oc=5",
+   "published": "2026-12-19T13:15:12Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "Iowa vs. Tennessee prediction, best best: Expect a Round 1 CFP defensive struggle",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVXZBNW82V0VBZ2R0U3NEejJacFRtaWxIczc2bHdUc0FTQjNoeHpMQXZqNDJVbW9wNXpBaFdLOW4zOC1IZHN0bDR0LVF6MVJ2ckVDYU52OFdZdEpodG85dFBZV1BBQXpZR215ODMyM3NIQnZDUFNBRXNqVlJjRjZGYzF1d185MXR2XzZtVVVIVDlGR1RYTHhvdWV6Yll6a0NOV0VmcVhIOVRWeGp5Y1c1SElR?oc=5",
+   "published": "2026-12-19T13:00:00Z",
+   "source": "New York Post"
+  },
+  {
+   "headline": "Iowa football vs. Tennessee CFP score, updates, highlights",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUUpjeFIwSEp3RUFETUExSkxPTjRBeldGQzI4TmJmeXhIdHRudnFGRk1OQVBXRnVybkxlSzl0OVRqamUzdnNreHpHOFZtUjhQOHlJZVA4YUF6WWpEQ0F3UWd4bzBfUjRiS21ydDdRTjRZM085OEo1eE94WG9oS1huWnA1QXB0Vl9HUmk2R25DZmNTOUd5VXVZQnBDTmY?oc=5",
+   "published": "2026-12-19T12:45:47Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "How to Watch: Tennessee Football vs. Iowa Hawkeyes in the College Football Playoff",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbG9OdkpQT092dVV2ZkVGYmN2b0pPemg4RWtEUEg3RzRFeUh3Q2ZCYk04b3pTamU1Y3I5VWxORkRHTHZkWUxpdUctYUQ5UVVHUXJid0E3UDVsaEFjZ2F0b29lSVFMNWtUSUpGalNGRmx5TXNTMnBGb3JzTnE1SnlldnNQTzhrRG5BcUFNdFB1eDZjMzJpdFhfSnI3U0xzdlVxQTl2UnVCcjdXRXNqRU1aaEZXMUFySjNpMlc0aVE5OC1NX0FLR1R6aDk2WXVrNk5IODlOWnBn?oc=5",
+   "published": "2026-12-19T12:42:01Z",
+   "source": "Sports Illustrated"
+  },
+  {
+   "headline": "Iowa football vs. Tennessee: Who wins? Final score predictions",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdUJtblFpQjVaUHlJZVF5Q0pKZjNta3BYYklMT3QySkpuZjVELWcwWmplNF9sYWM0NjZTZU16cU5TZXJ4dlRaLU9QWTVXVldYSjl4V3JzR3BlS2pSLWFBMm1NSmtDQXNiUmpJeHpVTWhHQThEdGJKQUhyV2s4bzI2VE9ndjZ0bV9LT3JLOGJKbzMwMGhhZ0V5NHFKMmtFdw?oc=5",
+   "published": "2026-12-19T12:31:07Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "Iowa Hawkeyes @ Tennessee Volunteers: Live game updates, stats, play-by-play",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMl9LNHFjUDNja3ZVYW9kTVg2cU5BUFNDU2thS21HQWhmT1dzUXF6b1RCVHYzVGhoa0NfeW5qVVRwX1lFRWhSa3dqRmV6SmpHa01JVU5xb2hFbnk1ZlJubFF3WU5iYkxiTngwVXBzMVZnbXJqaVlNSnNUQ3ZhMkN4QXlBOHdYUQ?oc=5",
+   "published": "2026-12-19T12:04:39Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "Iowa gearing up for first ever college football playoff matchup against Tennessee",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVFk2UWNtcHd2aWQ1RmRURkhYNklGODRvcFhpODc1eTlraUpvb1hhZExidUVKaEk3cm9lRzhrRjJfMUJKcUZ0LWlTY2NIVElodE9iU3hOUkxfa2NGNnQ4NTF1MXZpZFpGeklqYWlaSjYwT1hMbnctZ3ZINFRRTUpWRzZHWHRwc1hZenM0X1JwRjVPY1VzTS05Q1BYdExBbC1iT19JdW5zSHAzWGRwMDY00gHDAUFVX3lxTE5hdnU5dUhNQ1d6S1htZkxJRXpPOWVfYUZlUlFqd2wyZzVXbG9EWWI3dTgyMXRHVFJoSWZtQWsyanBkeGRpS2ZWNTQzYlNhSVdLbU9CdHpYRUtON0hWQjJTQkE2VXdmTWUwU2NxTVRxR1ZHYXp1SHJkd2FzSFhlNnRkd1BWbXFGSjlkTHJmWHNVMTF1SkNDcFZ6dHhRbHlKY0w0ZHdhRUgxMW13SDZYc0Ntc19pQkdpalh3dXRaQnlLTm5lRQ?oc=5",
+   "published": "2026-12-19T12:00:00Z",
+   "source": "KCRG"
+  },
+  {
+   "headline": "Who is Tennessee Football's X-factor against the No. 11 Iowa Hawkeyes?",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNa09LWFpLTTA1RkhTamZId2tMNWlsXzhTNU95Vi1FSGtWQkVuUFBxclFkcjZvcmFhd3dhVW1KYXp5Qm9TQTlaTG90U0ZxX3NoTVYzWm1QWEk5MHUzSjJyM1hxV1RKZDJFUUtfTGoxX1VyX2I3S3UyWi14YUJ6d21YUmNNLVAweDZXd05pTUxEQ19na3d1X19DTWw4R2RMZDBZaTREd09RMDFNRVRPNGtqaHdWRUxTaGcweEt3QkMyLU9NVXBXRHc?oc=5",
+   "published": "2026-12-19T11:47:26Z",
+   "source": "Sports Illustrated"
+  },
+  {
+   "headline": "Iowa football vs. Tennessee betting odds, best bet, prediction",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYUtEczcxWmlPNjE5aElacW9SdnhOd2pHd1l6bWwzc0pqZ1FDZTJsUTNjbF81dlJQbHhkU0dXdDNBOEpVMEFmZUZubXNEWWJ4cHROMDZOYUxydUpDcm9TUHBENlpNdUxma2NzWnJFckZFcGNJUkkyVXlWX1UtWnEzMVNJUmJqWVNhWklDdFpFdUk1MjlHRDZzVWNqdVIxdHlGTno1NnJ5QWVGblBtaUdtZkUtSDBNYTVGMGdRa2hCdzhBdUhUSTZhbDJ6YjZPWUxlZ2U3OWFBTGt6c09PR3MtXzZqNDF2em1HUFJ0Vg?oc=5",
+   "published": "2026-12-19T11:45:00Z",
+   "source": "Hawkeyes Wire"
+  },
+  {
+   "headline": "How to Watch the Iowa Hawkeyes vs Tennessee Volunteers in the College Football Playoff",
+   "url": "https://www.blackheartgoldpants.com/football/73799/college-football-playoff-how-to-watch-iowa-hawkeyes-football-tennessee-volunteers-neyland-megacast-bhgp",
+   "published": "2026-12-19T11:00:00Z",
+   "source": "Black Heart Gold Pants"
+  },
+  {
+   "headline": "What time, TV channel is Iowa football vs. Tennessee CFP game on today?",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcEdjSlJDSTIzdnQ4U3pKZlE2VjFfbUs3MHJhMjZvVWVZRFZfWE01QXg1cEIwQnhBN1JtdFhreUZnaDFIckkyTjN1SGtOWE55OEFUTEQ5ZGVmVGFhVlZSaUt0SXpRMkFfcVRRTXlUREh4WERXcVI1ZmdyWjRSS0l6Zl91TkpJZ2JzSUhzWGZVbEpiOFFES3dNWmlock0zcGNuSnBxR3dJWWtyMGplb0d4aE15Qml6WnJJRVE0ZUxCVllFV2xUN0cyQmdUcWFsRVlsQjBEcGl6Q0R4c0U?oc=5",
+   "published": "2026-12-19T10:45:00Z",
+   "source": "Hawkeyes Wire"
+  },
+  {
+   "headline": "The 2-4-7: My final thoughts on Tennessee’s College Football Playoff game against Iowa",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc0pLSXFGNF91b2ZLcXEwamk0VVJNcDZuRkRKNkF2RU5fM0d2YUJUWk1iYTdidVJvODFzZ1dwdUFKNWpRRkJHX3VRTEdDVi1WelVmTW53Nm9YUnV6Y29nLVNSNXVXQi1wZ0FNUXB4T0hCTUNISmt3N1BodHdKOUI1c0dPdDFGejZvMjJUMHlhcWFxR0lES0xldUJZelFBY2xIV016WThjM2gzWXYzZmsxOHpueGxoX241RXhnUzZfVl9qdFpwRXc?oc=5",
+   "published": "2026-12-19T07:33:04Z",
+   "source": "247Sports"
   },
   {
    "headline": "Connelly: Breaking down Saturday's CFP first-round games",
@@ -105,28 +189,10 @@
    "source": "The Gazette"
   },
   {
-   "headline": "Tennessee vs. Iowa odds, prediction, time: 2026 College Football Playoff First Round picks from proven model",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZElOTXpseDZzeC1nSUszY3Q0WGlFNFc0b3FOSGV2RTNOVXUwbjVqVHp6d2VaZnl5ZXZiUm1XUURnb0loUlNwaHZoY0hFQ0VJeThyVWw1Qi1uSVpnZkhIZURCaHdfZTk5UmRES0hNb3ZIN05MS1lfWDdPcXJJT2lHblBWck1QcUFmVzFpVmU0SkVXTFgwWUt2VF9rVkFLdFpycXhTaWlNdmdoZnNoQ0thMGx1Y21lQVNUbml2VzhSX185QWpQdUJB?oc=5",
-   "published": "2026-12-19T02:00:18Z",
-   "source": "CBS Sports"
-  },
-  {
-   "headline": "Iowa vs. Tennessee: How to watch the first round 2026-27 College Football Playoff game, channel, where to stream and more",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaEFUREJnSHFoQVpGdWdHLXF3ZS1zbkpQeTZRcVRWWFlMVS1hR2RZa0FqTXZyX19IUDVwckRMd2pXVll6UmQ1Ui1MbWhaMmZGVnFKU0dBQ1dGZ2d0RHNQRE5mN1RVcUM1WFlfRW44U3pIZHlwczZkcFZ3WXNsT3FiaWVaWWpaT2lndU1kVnFSb080U1lCSUpJRnBJNExhYy1ZYXE3NVhTRjlWbnNwbVhzWmhmQnRtYUc2aDFaT0tuOVBCSUlIb09MRS1XOG9zLVQzNF9NbnZJRmZwU2M3LUdTNzZ0WGxKRngyeHRaaF9BWWM5X010NnFscHBTNkdpRW9ZbTZqRTBfNlFGYk1QbEZv?oc=5",
-   "published": "2026-12-19T01:55:00Z",
-   "source": "Yahoo Sports"
-  },
-  {
    "headline": "How to watch CFP First Round No. 11 Iowa at No. 7 Tennessee: TV channel and streaming options for December 19",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSmpna3o1bWZvWVNQX21XekdDNG11T09iWGtkYmk4c0xVQkxZTXdGZjYxd2tvZjQ0bTUxZVdBVnBfMFBBajNaLVBweHlOZlRVZkZ3OE56UzBFZDYwRkdUQmxFeGxWMThRRXIyRmZQQlpJZG5pUllUdHdmR2wtRm5QS1poZ2dxLUFHaTlFTTZaa2hjaGZ5NkFFcllEZGxvUQ?oc=5",
    "published": "2026-12-19T01:09:00Z",
    "source": "The New York Times"
-  },
-  {
-   "headline": "Iowa football vs. Tennessee CFP game features 3 TV broadcast options",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdzFQX29YQ3R1QW5rSUM2V05hMUl1ckc0LU4zenB4NnBoNVZqd1hfYUlIb3hSSHgyblNSRjFsbnUybXNhaGpuRjVzaTRxMHlFVWVjMlYzaTBmNWd6Rkw0bWZGZzRDMF9XLVlDbmhfSjFXUjYwWnRfVS1ielhQeE1HX0pJazJHa2FtaUlHVlkxZEVsdlcxTEZnbGpnc20?oc=5",
-   "published": "2026-12-19T01:06:00Z",
-   "source": "Yahoo Sports"
   },
   {
    "headline": "Hawkeyes-Vols: It always means … something",
@@ -147,76 +213,10 @@
    "source": "ESPN"
   },
   {
-   "headline": "Matt Barrie says Vols are facing their biggest game in program history",
-   "url": "https://www.espn.com/video/clip/_/id/50821032/matt-barrie-says-vols-facing-their-biggest-game-program-history",
-   "published": "2026-12-18T21:55:38Z",
-   "source": "ESPN"
-  },
-  {
-   "headline": "Hank Brown voted a permanent team captain ahead of No. 11 Iowa football’s College Football Playoff debut",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQY2ZXYlhxcVB4NUlQVWlISkl5NEplMzJLWk1HQ0dLUjRQbXM3NHotVzJJR1hsLVBuYlVaTlBuTEVseVNTMjU2X2lWUFhNYnV4TERFcEUtX0M2VUd2OEpPWXpIMHBqMmdySnVqbkV5Z2VxNnRGMm9ZUzFFaUI3SjdncG1WNGc2cnhmUVhoalpKQkpQMkZGcHlyamR1NlprSGxqZGRlNmdxaDNyNVpvUXVIeTlDejgwVGtGR00wSGtNd1EydHVzS1BOcmxYdHFIQkRRWkdFRkp1UWd0UFNkSlRoTmRBUUoxSm9RYV91UHl4NTRCWlRrdExrcUVpbEJjSnRHcjdNUjBXdlF1MjBIa295STJtdmQ?oc=5",
-   "published": "2026-12-18T21:45:00Z",
-   "source": "The Gazette"
-  },
-  {
-   "headline": "Hawkeye fans are flocking to Knoxville for Iowa vs. Tennessee playoff game",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZWdBMVZTNEFuc1BOQ1hfU25KanNHbGlwOXN0eEJvYWVHZGlOaEVETXVaZWh1d3J0SlBKRFJtbk45dC1nTWtNYUlwU3hETXBiMjdhUDh0LXpMTC0wMFZzbGQ5bGtMa3NGM1lRbG9nOWZSbWwxR1l3Y1RwZDNyQ1VWUXoyenRvbjFGNXVXZ0VsTWRCOWJmWllKWjBmRmYtVlMyRG5MNThFTFdRcjY2ekVXRnViR0xzSmc?oc=5",
-   "published": "2026-12-18T21:41:48Z",
-   "source": "Iowa Public Radio"
-  },
-  {
-   "headline": "Hawkeye Football: Updated Game Line, Weather Forecast for Iowa vs. Tennessee",
-   "url": "https://www.blackheartgoldpants.com/football/73847/hawkeye-football-updated-game-line-weather-forecast-for-iowa-vs-tennessee",
-   "published": "2026-12-18T21:31:00Z",
-   "source": "Black Heart Gold Pants"
-  },
-  {
-   "headline": "How Vols' Heupel can scheme up a successful gameplan for MacIntyre",
-   "url": "https://www.espn.com/video/clip/_/id/50820765/how-vols-heupel-scheme-successful-gameplan-macintyre",
-   "published": "2026-12-18T21:21:42Z",
-   "source": "ESPN"
-  },
-  {
-   "headline": "Bold predictions: Iowa at Tennessee in the College Football Playoff",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQalUwUXNwVXp2NWFqSnJPZmxVYzctUVVCWk54ak9WOFpRREp1cXdrM1A5endUZ21qT29WZFVMYzZCYy1WUGo0cmw0VV9rdlVvemNkd180NnhLckVlSTQtSHZLellmMzdDVk1ZZmxzVkRhSUU2MzdybTJBZWJqMnU5UEJQTm02OGh6QWtvRzdXT3dVRlY4RVpGODlwMjNmTUQwZ3BlTUkwbmpHakJMdUdaLUN5S3duVHp3TjdqVlBNWGx5WXVlZklWNXdjb3RFVzY0YlF3TVNTRQ?oc=5",
-   "published": "2026-12-18T20:02:04Z",
-   "source": "247Sports"
-  },
-  {
-   "headline": "Iowa football vs. Tennessee expert predictions nationally",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZnUtUmtNdFFvZDctdmN0X0x3aVVTNXJtLUpEc1ZKLWZPN0w1NDZCdjJvd1NTMmdMU2Q4NDVzMWlQS2dONTF2RFFUcDl3aEtWalFBR0hUbnlISTF6Q1B3OXpfU1JRUVZTTlNOeHR5N1d6LXpab3dfaC05T1lycUJFMS1Eb1FzUFdodFM4WGhRd3RvSUtnSXI0M0E0b0JENklX?oc=5",
-   "published": "2026-12-18T18:15:31Z",
-   "source": "Yahoo Sports"
-  },
-  {
-   "headline": "Scouting Hawkeyes quarterback Hank Brown ahead of Tennessee vs. Iowa",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEV2d1JiNy1pYmtTaE1aNDlEWDd3cDAwdXN1TFFubGJ6VjVGbGVhTjRjUi1MV1dHWGFKRlVvclI3cmhaQTZXWF9aZ0pidEdNZzIwLTgyTFJ5QV9Pa1NmY2ZMaVF4czFWR2ZwRVdMR0tydEF3M2IyNlNlNHh3dmtUaVIwVmluQTJPYTZIX0k3eWdKc1dJRzQ4U181djE3N1hpdUpOUFR0cjVMUmZWVnI4dkJKX25hc3Y0dURrZmoyRUluS2th?oc=5",
-   "published": "2026-12-18T16:01:59Z",
-   "source": "Sports Illustrated"
-  },
-  {
-   "headline": "The Pants Predicts: Iowa vs Tennessee in the CFP",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQODk2MXZTSHhmczdDT2JaU3p5VWZLWTExVmsyZGxjLWVmQWxFX2k5QXY0YlNLbC01MWx2WUx6RzEtTFpKa2tZaXRGMzh0aGFzajJJS1lYekV3cC1HaVpOQm03ZnBHMUtjZFM4ZWVWdGdxZ2pfZnczbGFZS044ZkM2c1E0andLeVFXWlQxYUE3Uk92VnNhZ0lNbmJMZmJsNUp4TGhiZ0gwMWl6SDNyNTlUVHVxTXhKejFKUkt3cmpYMU9yMzktX3NkZTJMN0RnTVhHSFRpNk5aY2FWVFRNVC1HLUdQcEhFeFdBTjVCekxINThRaXZ5bHc?oc=5",
-   "published": "2026-12-18T15:38:00Z",
-   "source": "Black Heart Gold Pants"
-  },
-  {
-   "headline": "Iowa vs. Tennessee CFP Preview: Hawkeyes' Keys to Victory in Program's Biggest Game",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmNGMVRaU0wwdDhfbjhDRXFZYTRJNDl1d3RyRnRsWTZVRVFJSzUwbW5CMjRIdEdEVGhkYTF6ejBsZWNaRnhORUk0YmFONGZLbFZZOThqSHltc0RScEg1RnlUTGJRWnJhNzM3aEEtUmpVZjVqOHFSMEJPWHJNblFkSFFHeVhvM3JwOVFoT0xJckl4Y1FVVjhFR3RDUURDUHM?oc=5",
-   "published": "2026-12-18T15:00:00Z",
-   "source": "Sports Illustrated"
-  },
-  {
-   "headline": "FB PREVIEW: #6 Tennessee & #11 Iowa Face Off in First Ever CFP Game at Neyland Stadium",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU3lPY1dQT0h0ZTlzOXIwcm9qbkNZMkFvbzdlRXBJdWpSZHVMUXpFX1BTanNXRFk0b3VtOGZ3Mm9JcVltX1pZeVlicVhsNlVwTDlyNVAzNTR1MzZCQ3RvdFJHaFNoWFBXYzhUb191Y2ZYWjdhXzl1ZXk0RXhVcWpkb1VWR2VDa0swS183R2tVZ09ZbjFtTGlVS1FFa1RVenJXaTlHSE9uSEJyZ1hfQ2VQeEtRRHdFU3R5OXd2VGZyZ215alNGVGc?oc=5",
-   "published": "2026-12-18T14:00:49Z",
-   "source": "University of Tennessee Athletics"
-  },
-  {
-   "headline": "Hawkeyes’ historic playoff berth puts Kirk Ferentz’s coaching ‘masterclass’ on display",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcm1jUDQxeUlzY0FuZHl3NnlUTGI4TWpBLXRrUzZJSVlOWmEtVUNoRmxMRzREX0lyZGpYcDRLMnFTVGpBcXplWDFYNjRhUkd2RXFzdnlmMGk1SGVGSUlQbE1QcE5zTEtVUTlmb21PY3dhelVJbHBqVExMX3dsWW1yZTJOM0RFdEZTQ0RZSTZmTkNyTzBQR2FLZTIwaHBOUTdBS3owUTMzMnU3RlpnRUlFblo2OWw5dHR4elZRQ2FvbWZmUk9MN0hyb0w2MFdpLVNVQXJweHdyUDNhakR2T1ZIdA?oc=5",
-   "published": "2026-12-18T13:00:55Z",
-   "source": "NBC Sports"
+   "headline": "Countdown to Kickoff: College Football Playoff - Iowa vs. Tennessee",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTzQ4ODVnYTNVRGkzdk5NRFBUSFUzczZvdXdLU0FHSk45S05IZXJzekh4dDA1YlVYTFFnblhPeFRZbjRBZ2I1ZlludUYwcV9iSmEwUzRnSENxaWRORnoxeEdabkJyRHhEamhkSHNYem1oUmoxU2xkWnJPcms3ekpacU9ENGRHb0p1ODVwaTVTd002aDE1RnB5X9IBrAFBVV95cUxOOWFxN2lWRkM2bW1hbWprdWRXbUszUWV6R2M2aDUwUjBMdVlmckpsQTlXd2t6MGV1d0w4akFYa0RoQmFQVEhuOTRiNm5rTXY0SllUS2RBcko1ZFJ6QVRNaVY2NkNDV1R2UVhHUUFpclBOWm5faTI4ZTlZeGJHaVJTM1pPLWdWVFZmS0hRTm5Hb0hFRGpXV29mdW1aRGhFQnU4RGVvS3VjVHZUWG95?oc=5",
+   "published": "2026-12-18T21:49:00Z",
+   "source": "KCRG"
   }
  ],
  "rooting": null,
