@@ -419,7 +419,7 @@ const STREAM = {
 };
 function watchHTML(g, league){
   if(g.state === "post") return "";
-  const list = (g.watch && g.watch.length) ? g.watch : (g.network ? [{name:g.network, type:"TV"}] : []);
+  const list = (g.watch || []).some(w => w.type !== "Radio") ? g.watch.filter(w => w.type !== "Radio") : (g.network ? [{name:g.network, type:"TV"}] : []);
   if(!list.length) return g.venue ? `<div class="watch"><h4>Where to watch</h4>TV details aren't announced yet.<small>${esc(g.venue)}</small></div>` : "";
   const tv = list.filter(w => w.type !== "Streaming"), streamOnly = list.filter(w => w.type === "Streaming");
   const seen = new Set(), links = [];

@@ -863,7 +863,9 @@ def update_college(key, school, full):
         rooting = old.get("rooting")
     standing, conf_note = team.get("standingSummary"), None
     title = ((rooting or {}).get("views") or {}).get("title") or {}
-    if standing and standing.startswith("1st") and title.get("pct") == 0 and not title.get("games"):
+    played_title = any("Championship" in (g.get("title") or "") and "Playoff" not in (g.get("title") or "") for g in games)
+    if standing and standing.startswith("1st") and ((title.get("pct") == 0 and not title.get("games"))
+                                                   or (cfp and not played_title)):   # season over, never played the title game
         standing, conf_note = "T-" + standing, "Lost the title-game tiebreaker"   # tied on record, but not in the game
     write_json(rel, {
         "school": key, "season": season, "updated": iso(now_utc()), "source": "ESPN college football",
