@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T19:40:35Z",
+ "updated": "2026-12-19T19:50:37Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -34,7 +34,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "state": "in",
    "title": "College Football Playoff First Round Game",
-   "detail": "2:52 - 3rd",
+   "detail": "End of 3rd",
    "network": "ABC",
    "watch": [
     {
@@ -58,14 +58,14 @@
     "abbr": "IOWA",
     "name": "Iowa",
     "rank": 11,
-    "score": null
+    "score": 16
    },
    "opp": {
     "id": "2633",
     "abbr": "TENN",
     "name": "Tennessee",
     "rank": 6,
-    "score": null
+    "score": 17
    },
    "win": null,
    "post": true
@@ -86,11 +86,11 @@
      "rows": [
       [
        "Hank Brown",
-       "7/14",
-       "98",
-       "7.0",
+       "8/16",
+       "103",
+       "6.4",
        "1",
-       "0"
+       "1"
       ]
      ]
     },
@@ -105,9 +105,9 @@
      "rows": [
       [
        "L.J. Phillips Jr.",
-       "16",
-       "90",
-       "5.6",
+       "17",
+       "88",
+       "5.2",
        "1",
        "50"
       ],
@@ -188,9 +188,9 @@
       ],
       [
        "Reece Vander Zee",
-       "1",
-       "13",
-       "13.0",
+       "2",
+       "18",
+       "9.0",
        "0",
        "13"
       ],
@@ -250,7 +250,7 @@
      "rows": [
       [
        "Cam Buffington",
-       "15",
+       "16",
        "3",
        "0",
        "1",
@@ -269,6 +269,16 @@
        "0"
       ],
       [
+       "Jayden Montgomery",
+       "8",
+       "1",
+       "0",
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
        "Anthony Hawkins",
        "6",
        "4",
@@ -279,8 +289,8 @@
        "0"
       ],
       [
-       "Jayden Montgomery",
-       "6",
+       "Landyn Van Kekerix",
+       "4",
        "1",
        "0",
        "1",
@@ -289,12 +299,12 @@
        "0"
       ],
       [
-       "Landyn Van Kekerix",
-       "4",
-       "1",
+       "Deshaun Lee",
+       "3",
+       "2",
        "0",
-       "1",
        "0",
+       "2",
        "0",
        "0"
       ],
@@ -319,19 +329,19 @@
        "0"
       ],
       [
-       "Deshaun Lee",
+       "Drew Campbell",
        "2",
        "1",
        "0",
        "0",
-       "2",
+       "0",
        "0",
        "0"
       ],
       [
-       "Drew Campbell",
+       "Kenneth Merrieweather",
        "2",
-       "1",
+       "0",
        "0",
        "0",
        "0",
@@ -389,9 +399,9 @@
        "0"
       ],
       [
-       "Kenneth Merrieweather",
+       "Tony Diaz",
        "1",
-       "0",
+       "1",
        "0",
        "0",
        "0",
@@ -516,9 +526,9 @@
      "rows": [
       [
        "George MacIntyre",
-       "20/33",
-       "175",
-       "5.3",
+       "21/35",
+       "183",
+       "5.2",
        "1",
        "1"
       ]
@@ -535,9 +545,9 @@
      "rows": [
       [
        "Javin Gordon",
-       "15",
-       "75",
-       "5.0",
+       "17",
+       "82",
+       "4.8",
        "1",
        "14"
       ],
@@ -602,9 +612,9 @@
       ],
       [
        "Braylon Staley",
-       "5",
-       "31",
-       "6.2",
+       "6",
+       "39",
+       "6.5",
        "0",
        "10"
       ],
@@ -679,13 +689,13 @@
        "0",
        "0.5",
        "0",
-       "0",
+       "1",
        "0"
       ],
       [
        "Amare Campbell",
-       "6",
-       "3",
+       "7",
+       "4",
        "0",
        "0",
        "0",
@@ -820,6 +830,21 @@
        "0",
        "0",
        "0",
+       "0"
+      ]
+     ]
+    },
+    "interceptions": {
+     "labels": [
+      "INT",
+      "YDS",
+      "TD"
+     ],
+     "rows": [
+      [
+       "Dejuan Lane",
+       "1",
+       "-2",
        "0"
       ]
      ]
@@ -991,8 +1016,8 @@
    "players": [
     {
      "name": "Hank Brown",
-     "value": "98",
-     "line": "98 YDS · 1 TD · 0 INT"
+     "value": "103",
+     "line": "103 YDS · 1 TD · 1 INT"
     }
    ]
   },
@@ -1001,8 +1026,8 @@
    "players": [
     {
      "name": "L.J. Phillips Jr.",
-     "value": "90",
-     "line": "16 CAR · 90 YDS · 1 TD"
+     "value": "88",
+     "line": "17 CAR · 88 YDS · 1 TD"
     },
     {
      "name": "Evan James",
@@ -1031,8 +1056,8 @@
     },
     {
      "name": "Reece Vander Zee",
-     "value": "13",
-     "line": "1 REC · 13 YDS · 0 TD"
+     "value": "18",
+     "line": "2 REC · 18 YDS · 0 TD"
     }
    ]
   },
@@ -1041,8 +1066,8 @@
    "players": [
     {
      "name": "Cam Buffington",
-     "value": "15",
-     "line": "15 TOT · 1 TFL · 0 SACKS"
+     "value": "16",
+     "line": "16 TOT · 1 TFL · 0 SACKS"
     },
     {
      "name": "Zach Lutmer",
@@ -1050,9 +1075,9 @@
      "line": "12 TOT · 0 TFL · 0 SACKS"
     },
     {
-     "name": "Anthony Hawkins",
-     "value": "6",
-     "line": "6 TOT · 0 TFL · 0 SACKS"
+     "name": "Jayden Montgomery",
+     "value": "8",
+     "line": "8 TOT · 1 TFL · 0 SACKS"
     }
    ]
   },
@@ -1454,7 +1479,7 @@
        "id": "401874296",
        "kickoff": "2026-12-19T17:00Z",
        "state": "in",
-       "detail": "2:52 - 3rd",
+       "detail": "End of 3rd",
        "bowl": null,
        "site": "Neyland Stadium, Knoxville, TN",
        "teams": [
