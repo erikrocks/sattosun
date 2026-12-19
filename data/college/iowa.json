@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T18:40:23Z",
+ "updated": "2026-12-19T18:50:25Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -34,7 +34,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "state": "in",
    "title": "College Football Playoff First Round Game",
-   "detail": "1:50 - 2nd",
+   "detail": "Halftime",
    "network": "ABC",
    "watch": [
     {
@@ -58,14 +58,14 @@
     "abbr": "IOWA",
     "name": "Iowa",
     "rank": 11,
-    "score": null
+    "score": 16
    },
    "opp": {
     "id": "2633",
     "abbr": "TENN",
     "name": "Tennessee",
     "rank": 6,
-    "score": null
+    "score": 7
    },
    "win": null,
    "post": true
@@ -150,6 +150,14 @@
        "0.5",
        "0",
        "1"
+      ],
+      [
+       " Team",
+       "1",
+       "-1",
+       "-1.0",
+       "0",
+       "0"
       ]
      ]
     },
@@ -236,8 +244,8 @@
      "rows": [
       [
        "Cam Buffington",
-       "8",
-       "1",
+       "9",
+       "2",
        "0",
        "0",
        "0",
@@ -246,12 +254,22 @@
       ],
       [
        "Zach Lutmer",
+       "6",
+       "4",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Anthony Hawkins",
        "5",
        "3",
        "0",
        "0",
        "0",
-       "0",
+       "1",
        "0"
       ],
       [
@@ -265,21 +283,21 @@
        "0"
       ],
       [
-       "Anthony Hawkins",
-       "4",
-       "2",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
        "Landyn Van Kekerix",
        "3",
        "1",
        "0",
        "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Jaylen Watson",
+       "2",
+       "2",
+       "0",
+       "0",
        "0",
        "0",
        "0"
@@ -307,16 +325,6 @@
       [
        "Drew Campbell",
        "2",
-       "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Jaylen Watson",
-       "1",
        "1",
        "0",
        "0",
@@ -376,6 +384,21 @@
       ]
      ]
     },
+    "interceptions": {
+     "labels": [
+      "INT",
+      "YDS",
+      "TD"
+     ],
+     "rows": [
+      [
+       "Deshaun Lee",
+       "1",
+       "7",
+       "0"
+      ]
+     ]
+    },
     "puntReturns": {
      "labels": [
       "NO",
@@ -426,9 +449,9 @@
      "rows": [
       [
        "Boston Everitt",
-       "3",
-       "141",
-       "47.0",
+       "4",
+       "184",
+       "46.0",
        "0",
        "1",
        "56"
@@ -457,11 +480,11 @@
      "rows": [
       [
        "George MacIntyre",
-       "14/22",
-       "129",
-       "5.9",
+       "17/27",
+       "156",
+       "5.8",
        "1",
-       "0"
+       "1"
       ]
      ]
     },
@@ -476,9 +499,9 @@
      "rows": [
       [
        "Javin Gordon",
-       "8",
+       "9",
        "41",
-       "5.1",
+       "4.6",
        "0",
        "10"
       ],
@@ -519,25 +542,25 @@
       ],
       [
        "TK Keys",
-       "2",
-       "29",
-       "14.5",
+       "3",
+       "45",
+       "15.0",
        "1",
        "18"
       ],
       [
        "Braylon Staley",
-       "4",
-       "25",
-       "6.3",
+       "5",
+       "31",
+       "6.2",
        "0",
        "10"
       ],
       [
        "DaSaahn Brame",
-       "3",
-       "14",
-       "4.7",
+       "4",
+       "19",
+       "4.8",
        "0",
        "8"
       ],
@@ -675,6 +698,16 @@
       ],
       [
        "Edwin Spillman",
+       "1",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "DaSaahn Brame",
        "1",
        "1",
        "0",
@@ -888,18 +921,28 @@
    "players": [
     {
      "name": "Cam Buffington",
-     "value": "8",
-     "line": "8 TOT · 0 TFL · 0 SACKS"
+     "value": "9",
+     "line": "9 TOT · 0 TFL · 0 SACKS"
     },
     {
      "name": "Zach Lutmer",
-     "value": "5",
-     "line": "5 TOT · 0 TFL · 0 SACKS"
+     "value": "6",
+     "line": "6 TOT · 0 TFL · 0 SACKS"
     },
     {
-     "name": "Jayden Montgomery",
+     "name": "Anthony Hawkins",
      "value": "5",
      "line": "5 TOT · 0 TFL · 0 SACKS"
+    }
+   ]
+  },
+  {
+   "label": "Interceptions",
+   "players": [
+    {
+     "name": "Deshaun Lee",
+     "value": "1",
+     "line": "1 INT · 0 TD"
     }
    ]
   }
@@ -1291,7 +1334,7 @@
        "id": "401874296",
        "kickoff": "2026-12-19T17:00Z",
        "state": "in",
-       "detail": "1:50 - 2nd",
+       "detail": "Halftime",
        "bowl": null,
        "site": "Neyland Stadium, Knoxville, TN",
        "teams": [
