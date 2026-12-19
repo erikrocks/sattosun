@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T18:30:21Z",
+ "updated": "2026-12-19T18:40:23Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -34,7 +34,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "state": "in",
    "title": "College Football Playoff First Round Game",
-   "detail": "3:46 - 2nd",
+   "detail": "1:50 - 2nd",
    "network": "ABC",
    "watch": [
     {
@@ -105,9 +105,9 @@
      "rows": [
       [
        "L.J. Phillips Jr.",
-       "10",
-       "89",
-       "8.9",
+       "12",
+       "85",
+       "7.1",
        "1",
        "50"
       ],
@@ -128,15 +128,15 @@
        "3"
       ],
       [
-       "Xavier Williams",
-       "1",
-       "1",
+       "Braeden Jackson",
+       "2",
+       "2",
        "1.0",
        "0",
        "1"
       ],
       [
-       "Braeden Jackson",
+       "Xavier Williams",
        "1",
        "1",
        "1.0",
@@ -204,6 +204,12 @@
      ],
      "rows": [
       [
+       "Evan James",
+       "1",
+       "0",
+       "0"
+      ],
+      [
        "Brevin Doll",
        "0",
        "0",
@@ -230,7 +236,7 @@
      "rows": [
       [
        "Cam Buffington",
-       "7",
+       "8",
        "1",
        "0",
        "0",
@@ -260,7 +266,7 @@
       ],
       [
        "Anthony Hawkins",
-       "3",
+       "4",
        "2",
        "0",
        "0",
@@ -365,6 +371,25 @@
        "0",
        "0",
        "0",
+       "1",
+       "0"
+      ]
+     ]
+    },
+    "puntReturns": {
+     "labels": [
+      "NO",
+      "YDS",
+      "AVG",
+      "LONG",
+      "TD"
+     ],
+     "rows": [
+      [
+       "Evan James",
+       "1",
+       "0",
+       "0.0",
        "0",
        "0"
       ]
@@ -432,9 +457,9 @@
      "rows": [
       [
        "George MacIntyre",
-       "13/19",
-       "121",
-       "6.4",
+       "14/22",
+       "129",
+       "5.9",
        "1",
        "0"
       ]
@@ -510,11 +535,11 @@
       ],
       [
        "DaSaahn Brame",
-       "2",
-       "6",
-       "3.0",
+       "3",
+       "14",
+       "4.7",
        "0",
-       "5"
+       "8"
       ],
       [
        "Javin Gordon",
@@ -560,7 +585,7 @@
      "rows": [
       [
        "Arion Carter",
-       "5",
+       "6",
        "2",
        "0",
        "0.5",
@@ -569,21 +594,41 @@
        "0"
       ],
       [
-       "Amare Campbell",
-       "3",
-       "1",
+       "Carson Gentle",
+       "4",
        "0",
        "0",
+       "0.5",
        "0",
        "0",
        "0"
       ],
       [
-       "Carson Gentle",
+       "JJ Finch",
        "3",
+       "2",
+       "0",
+       "1",
        "0",
        "0",
-       "0.5",
+       "0"
+      ],
+      [
+       "Dejuan Lane",
+       "3",
+       "1",
+       "0",
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "Amare Campbell",
+       "3",
+       "1",
+       "0",
+       "0",
        "0",
        "0",
        "0"
@@ -619,17 +664,7 @@
        "0"
       ],
       [
-       "Dejuan Lane",
-       "2",
-       "1",
-       "0",
-       "0",
-       "0",
-       "1",
-       "0"
-      ],
-      [
-       "JJ Finch",
+       "Xavier Gilliam",
        "2",
        "1",
        "0",
@@ -640,16 +675,6 @@
       ],
       [
        "Edwin Spillman",
-       "1",
-       "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Xavier Gilliam",
        "1",
        "1",
        "0",
@@ -739,12 +764,12 @@
      "rows": [
       [
        "Jackson Ross",
-       "2",
-       "77",
-       "38.5",
+       "3",
+       "121",
+       "40.3",
        "0",
-       "1",
-       "42"
+       "2",
+       "44"
       ]
      ]
     }
@@ -823,8 +848,8 @@
    "players": [
     {
      "name": "L.J. Phillips Jr.",
-     "value": "89",
-     "line": "10 CAR · 89 YDS · 1 TD"
+     "value": "85",
+     "line": "12 CAR · 85 YDS · 1 TD"
     },
     {
      "name": "Evan James",
@@ -863,8 +888,8 @@
    "players": [
     {
      "name": "Cam Buffington",
-     "value": "7",
-     "line": "7 TOT · 0 TFL · 0 SACKS"
+     "value": "8",
+     "line": "8 TOT · 0 TFL · 0 SACKS"
     },
     {
      "name": "Zach Lutmer",
@@ -1266,7 +1291,7 @@
        "id": "401874296",
        "kickoff": "2026-12-19T17:00Z",
        "state": "in",
-       "detail": "3:46 - 2nd",
+       "detail": "1:50 - 2nd",
        "bowl": null,
        "site": "Neyland Stadium, Knoxville, TN",
        "teams": [
