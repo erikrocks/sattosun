@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T20:10:45Z",
+ "updated": "2026-12-19T20:20:47Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -34,7 +34,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "state": "in",
    "title": "College Football Playoff First Round Game",
-   "detail": "9:16 - 4th",
+   "detail": "5:58 - 4th",
    "network": "ABC",
    "watch": [
     {
@@ -86,9 +86,9 @@
      "rows": [
       [
        "Hank Brown",
-       "10/19",
-       "135",
-       "7.1",
+       "11/21",
+       "143",
+       "6.8",
        "1",
        "1"
       ]
@@ -105,9 +105,9 @@
      "rows": [
       [
        "L.J. Phillips Jr.",
-       "19",
-       "99",
-       "5.2",
+       "21",
+       "106",
+       "5.0",
        "1",
        "50"
       ],
@@ -180,9 +180,9 @@
       ],
       [
        "Tony Diaz",
-       "2",
-       "39",
-       "19.5",
+       "3",
+       "47",
+       "15.7",
        "1",
        "32"
       ],
@@ -327,6 +327,16 @@
        "0"
       ],
       [
+       "Kenneth Merrieweather",
+       "3",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
        "Jaylen Watson",
        "2",
        "2",
@@ -340,16 +350,6 @@
        "Drew Campbell",
        "2",
        "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Kenneth Merrieweather",
-       "2",
-       "0",
        "0",
        "0",
        "0",
@@ -407,6 +407,16 @@
        "0"
       ],
       [
+       "Darion Jones",
+       "1",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
        "Tony Diaz",
        "1",
        "1",
@@ -449,6 +459,25 @@
        "Deshaun Lee",
        "1",
        "7",
+       "0"
+      ]
+     ]
+    },
+    "kickReturns": {
+     "labels": [
+      "NO",
+      "YDS",
+      "AVG",
+      "LONG",
+      "TD"
+     ],
+     "rows": [
+      [
+       "Xavier Williams",
+       "1",
+       "19",
+       "19.0",
+       "19",
        "0"
       ]
      ]
@@ -534,10 +563,10 @@
      "rows": [
       [
        "George MacIntyre",
-       "22/39",
-       "194",
-       "5.0",
-       "1",
+       "23/40",
+       "216",
+       "5.4",
+       "2",
        "1"
       ]
      ]
@@ -553,9 +582,9 @@
      "rows": [
       [
        "Javin Gordon",
-       "20",
-       "95",
-       "4.8",
+       "21",
+       "109",
+       "5.2",
        "1",
        "14"
       ],
@@ -569,9 +598,9 @@
       ],
       [
        "Hunter Barnes",
-       "2",
+       "3",
        "13",
-       "6.5",
+       "4.3",
        "0",
        "10"
       ],
@@ -612,11 +641,11 @@
       ],
       [
        "Braylon Staley",
-       "7",
-       "50",
-       "7.1",
-       "0",
-       "11"
+       "8",
+       "72",
+       "9.0",
+       "1",
+       "22"
       ],
       [
        "TK Keys",
@@ -731,6 +760,26 @@
        "0"
       ],
       [
+       "Xavier Gilliam",
+       "4",
+       "2",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "TJ Metcalf",
+       "4",
+       "1",
+       "0",
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
        "Carson Gentle",
        "4",
        "0",
@@ -758,16 +807,6 @@
        "1",
        "0",
        "0",
-       "0"
-      ],
-      [
-       "TJ Metcalf",
-       "3",
-       "1",
-       "0",
-       "0",
-       "0",
-       "1",
        "0"
       ],
       [
@@ -801,7 +840,7 @@
        "0"
       ],
       [
-       "Xavier Gilliam",
+       "Tevis Metcalf",
        "2",
        "1",
        "0",
@@ -831,6 +870,16 @@
        "0"
       ],
       [
+       "DJ Burks",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
        "Daevin Hobbs",
        "1",
        "0",
@@ -841,7 +890,7 @@
        "0"
       ],
       [
-       "Tevis Metcalf",
+       "TJ White",
        "1",
        "0",
        "0",
@@ -919,8 +968,8 @@
        "1/3",
        "33.3",
        "49",
-       "2/2",
-       "5"
+       "3/3",
+       "6"
       ]
      ]
     },
@@ -951,7 +1000,7 @@
      "0",
      "7",
      "10",
-     "0"
+     "7"
     ],
     "us": [
      "9",
@@ -1037,6 +1086,17 @@
       19,
       17
      ]
+    },
+    {
+     "q": 4,
+     "clock": "7:39",
+     "us": false,
+     "type": "TD",
+     "text": "G. MacIntyre pass to B. Staley for 22 yds, for a TD (C. Ranvier KICK)",
+     "score": [
+      19,
+      24
+     ]
     }
    ]
   }
@@ -1047,8 +1107,8 @@
    "players": [
     {
      "name": "Hank Brown",
-     "value": "135",
-     "line": "135 YDS · 1 TD · 1 INT"
+     "value": "143",
+     "line": "143 YDS · 1 TD · 1 INT"
     }
    ]
   },
@@ -1057,8 +1117,8 @@
    "players": [
     {
      "name": "L.J. Phillips Jr.",
-     "value": "99",
-     "line": "19 CAR · 99 YDS · 1 TD"
+     "value": "106",
+     "line": "21 CAR · 106 YDS · 1 TD"
     },
     {
      "name": "Evan James",
@@ -1082,8 +1142,8 @@
     },
     {
      "name": "Tony Diaz",
-     "value": "39",
-     "line": "2 REC · 39 YDS · 1 TD"
+     "value": "47",
+     "line": "3 REC · 47 YDS · 1 TD"
     },
     {
      "name": "DJ Vonnahme",
@@ -1510,7 +1570,7 @@
        "id": "401874296",
        "kickoff": "2026-12-19T17:00Z",
        "state": "in",
-       "detail": "9:16 - 4th",
+       "detail": "5:29 - 4th",
        "bowl": null,
        "site": "Neyland Stadium, Knoxville, TN",
        "teams": [
@@ -1518,7 +1578,7 @@
          "id": "2633",
          "name": "Tennessee",
          "seed": 6,
-         "score": "17",
+         "score": "24",
          "winner": false
         },
         {
