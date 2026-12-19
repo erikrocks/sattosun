@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T20:20:47Z",
+ "updated": "2026-12-19T20:30:50Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -34,7 +34,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "state": "in",
    "title": "College Football Playoff First Round Game",
-   "detail": "5:58 - 4th",
+   "detail": "2:00 - 4th",
    "network": "ABC",
    "watch": [
     {
@@ -86,9 +86,9 @@
      "rows": [
       [
        "Hank Brown",
-       "11/21",
-       "143",
-       "6.8",
+       "12/24",
+       "177",
+       "7.4",
        "1",
        "1"
       ]
@@ -105,11 +105,19 @@
      "rows": [
       [
        "L.J. Phillips Jr.",
-       "21",
-       "106",
+       "22",
+       "109",
        "5.0",
        "1",
        "50"
+      ],
+      [
+       "Hank Brown",
+       "6",
+       "32",
+       "5.3",
+       "1",
+       "17"
       ],
       [
        "Evan James",
@@ -118,14 +126,6 @@
        "5.5",
        "0",
        "6"
-      ],
-      [
-       "Hank Brown",
-       "3",
-       "7",
-       "2.3",
-       "0",
-       "3"
       ],
       [
        "Braeden Jackson",
@@ -195,6 +195,14 @@
        "27"
       ],
       [
+       "Braeden Jackson",
+       "1",
+       "34",
+       "34.0",
+       "0",
+       "34"
+      ],
+      [
        "Zach Ortwerth",
        "1",
        "7",
@@ -223,6 +231,12 @@
        "L.J. Phillips Jr.",
        "1",
        "1",
+       "0"
+      ],
+      [
+       "Hank Brown",
+       "1",
+       "0",
        "0"
       ],
       [
@@ -268,8 +282,8 @@
       ],
       [
        "Zach Lutmer",
-       "12",
-       "7",
+       "13",
+       "8",
        "0",
        "0",
        "0",
@@ -278,8 +292,8 @@
       ],
       [
        "Jayden Montgomery",
-       "9",
-       "1",
+       "10",
+       "2",
        "0",
        "1",
        "1",
@@ -563,8 +577,8 @@
      "rows": [
       [
        "George MacIntyre",
-       "23/40",
-       "216",
+       "24/41",
+       "223",
        "5.4",
        "2",
        "1"
@@ -582,9 +596,9 @@
      "rows": [
       [
        "Javin Gordon",
-       "21",
-       "109",
-       "5.2",
+       "22",
+       "111",
+       "5.0",
        "1",
        "14"
       ],
@@ -632,20 +646,20 @@
      ],
      "rows": [
       [
+       "Braylon Staley",
+       "9",
+       "79",
+       "8.8",
+       "1",
+       "22"
+      ],
+      [
        "Radarious Jackson",
        "4",
        "78",
        "19.5",
        "0",
        "51"
-      ],
-      [
-       "Braylon Staley",
-       "8",
-       "72",
-       "9.0",
-       "1",
-       "22"
       ],
       [
        "TK Keys",
@@ -731,7 +745,17 @@
       ],
       [
        "Amare Campbell",
-       "7",
+       "8",
+       "4",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Tevis Metcalf",
+       "5",
        "4",
        "0",
        "0",
@@ -750,18 +774,8 @@
        "0"
       ],
       [
-       "Ty Redmond",
-       "4",
-       "4",
-       "0",
-       "0",
-       "2",
-       "0",
-       "0"
-      ],
-      [
        "Xavier Gilliam",
-       "4",
+       "5",
        "2",
        "0",
        "0",
@@ -771,12 +785,22 @@
       ],
       [
        "TJ Metcalf",
+       "5",
+       "1",
+       "0",
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "Ty Redmond",
        "4",
-       "1",
+       "4",
        "0",
        "0",
+       "2",
        "0",
-       "1",
        "0"
       ],
       [
@@ -840,7 +864,7 @@
        "0"
       ],
       [
-       "Tevis Metcalf",
+       "Joel Wyatt",
        "2",
        "1",
        "0",
@@ -850,9 +874,9 @@
        "0"
       ],
       [
-       "DaSaahn Brame",
-       "1",
-       "1",
+       "Daevin Hobbs",
+       "2",
+       "0",
        "0",
        "0",
        "0",
@@ -860,7 +884,7 @@
        "0"
       ],
       [
-       "Joel Wyatt",
+       "DaSaahn Brame",
        "1",
        "1",
        "0",
@@ -880,22 +904,12 @@
        "0"
       ],
       [
-       "Daevin Hobbs",
+       "Mariyon Dye",
+       "0",
+       "0",
+       "0",
+       "0",
        "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "TJ White",
-       "1",
-       "0",
-       "0",
-       "0",
-       "0",
        "0",
        "0"
       ]
@@ -1006,7 +1020,7 @@
      "9",
      "7",
      "0",
-     "3"
+     "9"
     ]
    },
    "scoring": [
@@ -1097,6 +1111,17 @@
       19,
       24
      ]
+    },
+    {
+     "q": 4,
+     "clock": "2:35",
+     "us": true,
+     "type": null,
+     "text": "H. Brown run for 17 yds, H. Brown fumbled, forced by Te. Metcalf, recovered by H. Brown for a TD (Two-Point Conversion failed)",
+     "score": [
+      25,
+      24
+     ]
     }
    ]
   }
@@ -1107,8 +1132,8 @@
    "players": [
     {
      "name": "Hank Brown",
-     "value": "143",
-     "line": "143 YDS · 1 TD · 1 INT"
+     "value": "177",
+     "line": "177 YDS · 1 TD · 1 INT"
     }
    ]
   },
@@ -1117,18 +1142,18 @@
    "players": [
     {
      "name": "L.J. Phillips Jr.",
-     "value": "106",
-     "line": "21 CAR · 106 YDS · 1 TD"
+     "value": "109",
+     "line": "22 CAR · 109 YDS · 1 TD"
+    },
+    {
+     "name": "Hank Brown",
+     "value": "32",
+     "line": "6 CAR · 32 YDS · 1 TD"
     },
     {
      "name": "Evan James",
      "value": "11",
      "line": "2 CAR · 11 YDS · 0 TD"
-    },
-    {
-     "name": "Hank Brown",
-     "value": "7",
-     "line": "3 CAR · 7 YDS · 0 TD"
     }
    ]
   },
@@ -1162,13 +1187,13 @@
     },
     {
      "name": "Zach Lutmer",
-     "value": "12",
-     "line": "12 TOT · 0 TFL · 0 SACKS"
+     "value": "13",
+     "line": "13 TOT · 0 TFL · 0 SACKS"
     },
     {
      "name": "Jayden Montgomery",
-     "value": "9",
-     "line": "9 TOT · 1 TFL · 0 SACKS"
+     "value": "10",
+     "line": "10 TOT · 1 TFL · 0 SACKS"
     }
    ]
   },
@@ -1570,7 +1595,7 @@
        "id": "401874296",
        "kickoff": "2026-12-19T17:00Z",
        "state": "in",
-       "detail": "5:29 - 4th",
+       "detail": "2:00 - 4th",
        "bowl": null,
        "site": "Neyland Stadium, Knoxville, TN",
        "teams": [
@@ -1585,7 +1610,7 @@
          "id": "2294",
          "name": "Iowa",
          "seed": 11,
-         "score": "19",
+         "score": "25",
          "winner": false
         }
        ]
