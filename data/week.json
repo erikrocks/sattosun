@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 15,
  "seasonType": "regular",
- "updated": "2026-12-19T23:40:22Z",
+ "updated": "2026-12-19T23:50:23Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873125",
    "kickoff": "2026-12-19T22:00Z",
    "state": "in",
-   "detail": "8:06 - 3rd",
+   "detail": "4:45 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -24,7 +24,7 @@
    },
    "home": {
     "abbr": "PHI",
-    "score": 10
+    "score": 17
    }
   },
   {
