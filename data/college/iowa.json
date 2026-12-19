@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T18:20:19Z",
+ "updated": "2026-12-19T18:30:21Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -34,7 +34,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "state": "in",
    "title": "College Football Playoff First Round Game",
-   "detail": "8:28 - 2nd",
+   "detail": "3:46 - 2nd",
    "network": "ABC",
    "watch": [
     {
@@ -86,9 +86,9 @@
      "rows": [
       [
        "Hank Brown",
-       "4/9",
-       "57",
-       "6.3",
+       "5/11",
+       "64",
+       "5.8",
        "1",
        "0"
       ]
@@ -105,11 +105,19 @@
      "rows": [
       [
        "L.J. Phillips Jr.",
-       "7",
-       "73",
-       "10.4",
+       "10",
+       "89",
+       "8.9",
        "1",
        "50"
+      ],
+      [
+       "Evan James",
+       "1",
+       "6",
+       "6.0",
+       "0",
+       "6"
       ],
       [
        "Hank Brown",
@@ -121,6 +129,14 @@
       ],
       [
        "Xavier Williams",
+       "1",
+       "1",
+       "1.0",
+       "0",
+       "1"
+      ],
+      [
+       "Braeden Jackson",
        "1",
        "1",
        "1.0",
@@ -169,6 +185,14 @@
        "6.0",
        "0",
        "12"
+      ],
+      [
+       "Zach Ortwerth",
+       "1",
+       "7",
+       "7.0",
+       "0",
+       "7"
       ]
      ]
     },
@@ -215,9 +239,9 @@
        "0"
       ],
       [
-       "Jayden Montgomery",
+       "Zach Lutmer",
        "5",
-       "0",
+       "3",
        "0",
        "0",
        "0",
@@ -225,9 +249,9 @@
        "0"
       ],
       [
-       "Zach Lutmer",
-       "4",
-       "2",
+       "Jayden Montgomery",
+       "5",
+       "0",
        "0",
        "0",
        "0",
@@ -270,7 +294,7 @@
        "1",
        "0",
        "0",
-       "0",
+       "1",
        "0",
        "0"
       ],
@@ -383,6 +407,15 @@
        "0",
        "1",
        "56"
+      ],
+      [
+       "Hank Brown",
+       "1",
+       "5",
+       "5.0",
+       "0",
+       "0",
+       "5"
       ]
      ]
     }
@@ -399,9 +432,9 @@
      "rows": [
       [
        "George MacIntyre",
-       "13/17",
+       "13/19",
        "121",
-       "7.1",
+       "6.4",
        "1",
        "0"
       ]
@@ -418,9 +451,9 @@
      "rows": [
       [
        "Javin Gordon",
-       "7",
-       "34",
-       "4.9",
+       "8",
+       "41",
+       "5.1",
        "0",
        "10"
       ],
@@ -527,10 +560,50 @@
      "rows": [
       [
        "Arion Carter",
-       "4",
-       "1",
+       "5",
+       "2",
        "0",
        "0.5",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Amare Campbell",
+       "3",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Carson Gentle",
+       "3",
+       "0",
+       "0",
+       "0.5",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Kayin Lee",
+       "2",
+       "2",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Nathan Robinson",
+       "2",
+       "2",
+       "0",
+       "0",
        "0",
        "0",
        "0"
@@ -546,38 +619,18 @@
        "0"
       ],
       [
+       "Dejuan Lane",
+       "2",
+       "1",
+       "0",
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
        "JJ Finch",
        "2",
-       "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Carson Gentle",
-       "2",
-       "0",
-       "0",
-       "0.5",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Kayin Lee",
-       "1",
-       "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Nathan Robinson",
-       "1",
        "1",
        "0",
        "0",
@@ -599,26 +652,6 @@
        "Xavier Gilliam",
        "1",
        "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Dejuan Lane",
-       "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "1",
-       "0"
-      ],
-      [
-       "Amare Campbell",
-       "1",
-       "0",
        "0",
        "0",
        "0",
@@ -706,12 +739,12 @@
      "rows": [
       [
        "Jackson Ross",
+       "2",
+       "77",
+       "38.5",
+       "0",
        "1",
-       "35",
-       "35.0",
-       "0",
-       "0",
-       "35"
+       "42"
       ]
      ]
     }
@@ -780,8 +813,8 @@
    "players": [
     {
      "name": "Hank Brown",
-     "value": "57",
-     "line": "57 YDS · 1 TD · 0 INT"
+     "value": "64",
+     "line": "64 YDS · 1 TD · 0 INT"
     }
    ]
   },
@@ -790,18 +823,18 @@
    "players": [
     {
      "name": "L.J. Phillips Jr.",
-     "value": "73",
-     "line": "7 CAR · 73 YDS · 1 TD"
+     "value": "89",
+     "line": "10 CAR · 89 YDS · 1 TD"
+    },
+    {
+     "name": "Evan James",
+     "value": "6",
+     "line": "1 CAR · 6 YDS · 0 TD"
     },
     {
      "name": "Hank Brown",
      "value": "3",
      "line": "1 CAR · 3 YDS · 0 TD"
-    },
-    {
-     "name": "Xavier Williams",
-     "value": "1",
-     "line": "1 CAR · 1 YDS · 0 TD"
     }
    ]
   },
@@ -834,14 +867,14 @@
      "line": "7 TOT · 0 TFL · 0 SACKS"
     },
     {
-     "name": "Jayden Montgomery",
+     "name": "Zach Lutmer",
      "value": "5",
      "line": "5 TOT · 0 TFL · 0 SACKS"
     },
     {
-     "name": "Zach Lutmer",
-     "value": "4",
-     "line": "4 TOT · 0 TFL · 0 SACKS"
+     "name": "Jayden Montgomery",
+     "value": "5",
+     "line": "5 TOT · 0 TFL · 0 SACKS"
     }
    ]
   }
@@ -1233,7 +1266,7 @@
        "id": "401874296",
        "kickoff": "2026-12-19T17:00Z",
        "state": "in",
-       "detail": "8:28 - 2nd",
+       "detail": "3:46 - 2nd",
        "bowl": null,
        "site": "Neyland Stadium, Knoxville, TN",
        "teams": [
