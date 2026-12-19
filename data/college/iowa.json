@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T20:00:39Z",
+ "updated": "2026-12-19T20:10:45Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -34,7 +34,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "state": "in",
    "title": "College Football Playoff First Round Game",
-   "detail": "11:10 - 4th",
+   "detail": "9:16 - 4th",
    "network": "ABC",
    "watch": [
     {
@@ -258,12 +258,12 @@
      "rows": [
       [
        "Cam Buffington",
-       "16",
-       "3",
+       "18",
+       "5",
        "0",
        "1",
        "0",
-       "0",
+       "1",
        "0"
       ],
       [
@@ -278,7 +278,7 @@
       ],
       [
        "Jayden Montgomery",
-       "8",
+       "9",
        "1",
        "0",
        "1",
@@ -317,8 +317,8 @@
        "0"
       ],
       [
-       "Jaylen Watson",
-       "2",
+       "Jacob Wallace",
+       "3",
        "2",
        "0",
        "0",
@@ -327,7 +327,7 @@
        "0"
       ],
       [
-       "Jacob Wallace",
+       "Jaylen Watson",
        "2",
        "2",
        "0",
@@ -483,11 +483,11 @@
      "rows": [
       [
        "Caden Buhr",
+       "2/3",
+       "66.7",
+       "45",
        "1/2",
-       "50.0",
-       "31",
-       "1/2",
-       "4"
+       "7"
       ]
      ]
     },
@@ -534,9 +534,9 @@
      "rows": [
       [
        "George MacIntyre",
-       "21/36",
-       "183",
-       "5.1",
+       "22/39",
+       "194",
+       "5.0",
        "1",
        "1"
       ]
@@ -553,9 +553,9 @@
      "rows": [
       [
        "Javin Gordon",
-       "18",
-       "82",
-       "4.6",
+       "20",
+       "95",
+       "4.8",
        "1",
        "14"
       ],
@@ -611,20 +611,20 @@
        "51"
       ],
       [
+       "Braylon Staley",
+       "7",
+       "50",
+       "7.1",
+       "0",
+       "11"
+      ],
+      [
        "TK Keys",
        "3",
        "45",
        "15.0",
        "1",
        "18"
-      ],
-      [
-       "Braylon Staley",
-       "6",
-       "39",
-       "6.5",
-       "0",
-       "10"
       ],
       [
        "DaSaahn Brame",
@@ -957,7 +957,7 @@
      "9",
      "7",
      "0",
-     "0"
+     "3"
     ]
    },
    "scoring": [
@@ -1026,6 +1026,17 @@
       16,
       17
      ]
+    },
+    {
+     "q": 4,
+     "clock": "11:05",
+     "us": true,
+     "type": "FG",
+     "text": "C. Buhr 45 yd FG GOOD",
+     "score": [
+      19,
+      17
+     ]
     }
    ]
   }
@@ -1086,8 +1097,8 @@
    "players": [
     {
      "name": "Cam Buffington",
-     "value": "16",
-     "line": "16 TOT · 1 TFL · 0 SACKS"
+     "value": "18",
+     "line": "18 TOT · 1 TFL · 0 SACKS"
     },
     {
      "name": "Zach Lutmer",
@@ -1096,8 +1107,8 @@
     },
     {
      "name": "Jayden Montgomery",
-     "value": "8",
-     "line": "8 TOT · 1 TFL · 0 SACKS"
+     "value": "9",
+     "line": "9 TOT · 1 TFL · 0 SACKS"
     }
    ]
   },
@@ -1499,7 +1510,7 @@
        "id": "401874296",
        "kickoff": "2026-12-19T17:00Z",
        "state": "in",
-       "detail": "11:10 - 4th",
+       "detail": "9:16 - 4th",
        "bowl": null,
        "site": "Neyland Stadium, Knoxville, TN",
        "teams": [
@@ -1514,7 +1525,7 @@
          "id": "2294",
          "name": "Iowa",
          "seed": 11,
-         "score": "16",
+         "score": "19",
          "winner": false
         }
        ]
