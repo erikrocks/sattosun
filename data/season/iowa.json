@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T22:10:06Z",
+ "updated": "2026-12-19T22:20:08Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -4109,11 +4109,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "PHI",
+     "opp": "SEA",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "74",
+     "TOT": "75",
      "SOLO": "42",
      "SACKS": "1",
      "TFL": "6",
@@ -4133,7 +4153,7 @@
      "TD": "0"
     }
    },
-   "gp": 13
+   "gp": 14
   },
   "aj epenesa": {
    "name": "A.J. Epenesa",
@@ -6052,8 +6072,8 @@
      "key": "cooper dejean",
      "name": "Cooper DeJean",
      "team": "PHI",
-     "value": "74",
-     "line": "74 TOT · 42 SOLO · 6 TFL"
+     "value": "75",
+     "line": "75 TOT · 42 SOLO · 6 TFL"
     },
     {
      "key": "amani hooker",
