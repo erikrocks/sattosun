@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T18:10:18Z",
+ "updated": "2026-12-19T18:20:19Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -34,7 +34,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "state": "in",
    "title": "College Football Playoff First Round Game",
-   "detail": "9:36 - 2nd",
+   "detail": "8:28 - 2nd",
    "network": "ABC",
    "watch": [
     {
@@ -86,9 +86,9 @@
      "rows": [
       [
        "Hank Brown",
-       "4/7",
+       "4/9",
        "57",
-       "8.1",
+       "6.3",
        "1",
        "0"
       ]
@@ -118,6 +118,14 @@
        "3.0",
        "0",
        "3"
+      ],
+      [
+       "Xavier Williams",
+       "1",
+       "1",
+       "1.0",
+       "0",
+       "1"
       ],
       [
        "Tony Diaz",
@@ -369,9 +377,9 @@
      "rows": [
       [
        "Boston Everitt",
-       "2",
-       "100",
-       "50.0",
+       "3",
+       "141",
+       "47.0",
        "0",
        "1",
        "56"
@@ -391,10 +399,10 @@
      "rows": [
       [
        "George MacIntyre",
-       "12/16",
-       "103",
-       "6.4",
-       "0",
+       "13/17",
+       "121",
+       "7.1",
+       "1",
        "0"
       ]
      ]
@@ -452,20 +460,20 @@
        "51"
       ],
       [
+       "TK Keys",
+       "2",
+       "29",
+       "14.5",
+       "1",
+       "18"
+      ],
+      [
        "Braylon Staley",
        "4",
        "25",
        "6.3",
        "0",
        "10"
-      ],
-      [
-       "TK Keys",
-       "1",
-       "11",
-       "11.0",
-       "0",
-       "11"
       ],
       [
        "DaSaahn Brame",
@@ -533,7 +541,7 @@
        "2",
        "0",
        "0",
-       "1",
+       "2",
        "0",
        "0"
       ],
@@ -543,6 +551,16 @@
        "1",
        "0",
        "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Carson Gentle",
+       "2",
+       "0",
+       "0",
+       "0.5",
        "0",
        "0",
        "0"
@@ -588,13 +606,13 @@
        "0"
       ],
       [
-       "Carson Gentle",
+       "Dejuan Lane",
        "1",
        "0",
        "0",
-       "0.5",
        "0",
        "0",
+       "1",
        "0"
       ],
       [
@@ -605,16 +623,6 @@
        "0",
        "0",
        "0",
-       "0"
-      ],
-      [
-       "Dejuan Lane",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0",
-       "1",
        "0"
       ],
       [
@@ -681,8 +689,8 @@
        "0/1",
        "0.0",
        "0",
-       "0/0",
-       "0"
+       "1/1",
+       "1"
       ]
      ]
     },
@@ -711,7 +719,7 @@
    "lines": {
     "opp": [
      "0",
-     "0"
+     "7"
     ],
     "us": [
      "9",
@@ -751,6 +759,17 @@
       16,
       0
      ]
+    },
+    {
+     "q": 2,
+     "clock": "9:25",
+     "us": false,
+     "type": "TD",
+     "text": "G. MacIntyre pass to TK Keys for 18 yds, for a TD (C. Ranvier KICK)",
+     "score": [
+      16,
+      7
+     ]
     }
    ]
   }
@@ -780,9 +799,9 @@
      "line": "1 CAR · 3 YDS · 0 TD"
     },
     {
-     "name": "Tony Diaz",
+     "name": "Xavier Williams",
      "value": "1",
-     "line": "2 CAR · 1 YDS · 0 TD"
+     "line": "1 CAR · 1 YDS · 0 TD"
     }
    ]
   },
@@ -1214,7 +1233,7 @@
        "id": "401874296",
        "kickoff": "2026-12-19T17:00Z",
        "state": "in",
-       "detail": "9:36 - 2nd",
+       "detail": "8:28 - 2nd",
        "bowl": null,
        "site": "Neyland Stadium, Knoxville, TN",
        "teams": [
@@ -1222,7 +1241,7 @@
          "id": "2633",
          "name": "Tennessee",
          "seed": 6,
-         "score": "0",
+         "score": "7",
          "winner": false
         },
         {
