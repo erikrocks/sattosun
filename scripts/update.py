@@ -804,12 +804,18 @@ def update_college(key, school, full):
     old = read_json(rel, {}) or {}
     try:
         team = get_json(f"{COLLEGE}/teams/{team_id}")["team"]
-        sched = get_json(f"{COLLEGE}/teams/{team_id}/schedule")
+        sched = get_json(f"{COLLEGE}/teams/{team_id}/schedule?seasontype=2")   # explicit: after the regular season the default is the postseason
         events, post_ids = list(sched.get("events", [])), set()
+        yr = (sched.get("season") or {}).get("year")
         try:                                             # bowl / playoff games live under a separate season type
             post = get_json(f"{COLLEGE}/teams/{team_id}/schedule?seasontype=3")
-            post_ids = {e["id"] for e in post.get("events", [])}
-            events += [e for e in post.get("events", []) if e["id"] not in {x["id"] for x in events}]
+            board = get_json(f"{COLLEGE}/scoreboard?seasontype=3&dates={yr}&limit=300&groups=80") if yr else {}
+            mine = [e for e in board.get("events", [])    # the next playoff round shows here before the team schedule has it
+                    if any(str(c["team"].get("id")) == str(team_id) for c in e["competitions"][0]["competitors"])]
+            for e in post.get("events", []) + mine:
+                if e["id"] not in {x["id"] for x in events}:
+                    events.append(e)
+                post_ids.add(e["id"])
         except Exception:
             pass
         games = sorted((college_game(e, team_id) for e in events), key=lambda g: g["kickoff"])
@@ -846,6 +852,9 @@ def update_college(key, school, full):
             news = fresh
 
     record = next((i.get("summary") for i in (team.get("record") or {}).get("items", []) if i.get("type") == "total"), None)
+    done = [g for g in games if g["state"] == "post" and g.get("win") is not None]
+    if done:                                             # ESPN's own record lags a day behind bowl and playoff results
+        w = sum(1 for g in done if g["win"]); record = f"{w}-{len(done) - w}"
     ranked = [g["us"]["rank"] for g in games if g["state"] != "post"] or [g["us"]["rank"] for g in games[-1:]]
     polls = poll_ranks(team_id) if full else (old.get("team") or {}).get("polls", [])
     cfp = real_bracket(season)
