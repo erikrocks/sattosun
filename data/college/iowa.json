@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T18:00:15Z",
+ "updated": "2026-12-19T18:10:18Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -34,7 +34,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "state": "in",
    "title": "College Football Playoff First Round Game",
-   "detail": "14:50 - 2nd",
+   "detail": "9:36 - 2nd",
    "network": "ABC",
    "watch": [
     {
@@ -86,10 +86,10 @@
      "rows": [
       [
        "Hank Brown",
-       "3/6",
-       "25",
-       "4.2",
-       "0",
+       "4/7",
+       "57",
+       "8.1",
+       "1",
        "0"
       ]
      ]
@@ -106,8 +106,8 @@
       [
        "L.J. Phillips Jr.",
        "7",
-       "71",
-       "10.1",
+       "73",
+       "10.4",
        "1",
        "50"
       ],
@@ -138,6 +138,14 @@
       "LONG"
      ],
      "rows": [
+      [
+       "Tony Diaz",
+       "1",
+       "32",
+       "32.0",
+       "1",
+       "32"
+      ],
       [
        "Reece Vander Zee",
        "1",
@@ -189,8 +197,18 @@
      ],
      "rows": [
       [
+       "Cam Buffington",
+       "7",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
        "Jayden Montgomery",
-       "4",
+       "5",
        "0",
        "0",
        "0",
@@ -199,11 +217,31 @@
        "0"
       ],
       [
-       "Cam Buffington",
+       "Zach Lutmer",
+       "4",
+       "2",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Anthony Hawkins",
+       "3",
+       "2",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Landyn Van Kekerix",
        "3",
        "1",
        "0",
-       "0",
+       "1",
        "0",
        "0",
        "0"
@@ -229,7 +267,7 @@
        "0"
       ],
       [
-       "Zach Lutmer",
+       "Drew Campbell",
        "2",
        "1",
        "0",
@@ -239,8 +277,8 @@
        "0"
       ],
       [
-       "Drew Campbell",
-       "2",
+       "Jaylen Watson",
+       "1",
        "1",
        "0",
        "0",
@@ -279,26 +317,6 @@
        "0"
       ],
       [
-       "Anthony Hawkins",
-       "1",
-       "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Landyn Van Kekerix",
-       "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
        "Will Hubert",
        "1",
        "0",
@@ -334,8 +352,8 @@
        "1/1",
        "100.0",
        "31",
-       "0/1",
-       "3"
+       "1/2",
+       "4"
       ]
      ]
     },
@@ -373,9 +391,9 @@
      "rows": [
       [
        "George MacIntyre",
-       "7/11",
-       "42",
-       "3.8",
+       "12/16",
+       "103",
+       "6.4",
        "0",
        "0"
       ]
@@ -392,9 +410,9 @@
      "rows": [
       [
        "Javin Gordon",
-       "4",
-       "21",
-       "5.3",
+       "7",
+       "34",
+       "4.9",
        "0",
        "10"
       ],
@@ -426,9 +444,17 @@
      ],
      "rows": [
       [
-       "Braylon Staley",
+       "Radarious Jackson",
        "3",
-       "19",
+       "62",
+       "20.7",
+       "0",
+       "51"
+      ],
+      [
+       "Braylon Staley",
+       "4",
+       "25",
        "6.3",
        "0",
        "10"
@@ -442,28 +468,20 @@
        "11"
       ],
       [
-       "Radarious Jackson",
-       "1",
-       "9",
-       "9.0",
+       "DaSaahn Brame",
+       "2",
+       "6",
+       "3.0",
        "0",
-       "9"
+       "5"
       ],
       [
        "Javin Gordon",
-       "1",
        "2",
-       "2.0",
+       "-1",
+       "-0.5",
        "0",
        "2"
-      ],
-      [
-       "DaSaahn Brame",
-       "1",
-       "1",
-       "1.0",
-       "0",
-       "1"
       ]
      ]
     },
@@ -540,6 +558,16 @@
        "0"
       ],
       [
+       "Nathan Robinson",
+       "1",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
        "Edwin Spillman",
        "1",
        "1",
@@ -597,6 +625,25 @@
        "0",
        "0",
        "1",
+       "0"
+      ]
+     ]
+    },
+    "kickReturns": {
+     "labels": [
+      "NO",
+      "YDS",
+      "AVG",
+      "LONG",
+      "TD"
+     ],
+     "rows": [
+      [
+       "Ian Duarte",
+       "1",
+       "9",
+       "9.0",
+       "9",
        "0"
       ]
      ]
@@ -668,7 +715,7 @@
     ],
     "us": [
      "9",
-     "0"
+     "7"
     ]
    },
    "scoring": [
@@ -693,6 +740,17 @@
       9,
       0
      ]
+    },
+    {
+     "q": 2,
+     "clock": "14:17",
+     "us": true,
+     "type": "TD",
+     "text": "H. Brown pass to T. Diaz for 32 yds, for a TD (C. Buhr KICK)",
+     "score": [
+      16,
+      0
+     ]
     }
    ]
   }
@@ -703,8 +761,8 @@
    "players": [
     {
      "name": "Hank Brown",
-     "value": "25",
-     "line": "25 YDS · 0 TD · 0 INT"
+     "value": "57",
+     "line": "57 YDS · 1 TD · 0 INT"
     }
    ]
   },
@@ -713,8 +771,8 @@
    "players": [
     {
      "name": "L.J. Phillips Jr.",
-     "value": "71",
-     "line": "7 CAR · 71 YDS · 1 TD"
+     "value": "73",
+     "line": "7 CAR · 73 YDS · 1 TD"
     },
     {
      "name": "Hank Brown",
@@ -732,6 +790,11 @@
    "label": "Receiving",
    "players": [
     {
+     "name": "Tony Diaz",
+     "value": "32",
+     "line": "1 REC · 32 YDS · 1 TD"
+    },
+    {
      "name": "Reece Vander Zee",
      "value": "13",
      "line": "1 REC · 13 YDS · 0 TD"
@@ -747,19 +810,19 @@
    "label": "Tackles",
    "players": [
     {
+     "name": "Cam Buffington",
+     "value": "7",
+     "line": "7 TOT · 0 TFL · 0 SACKS"
+    },
+    {
      "name": "Jayden Montgomery",
+     "value": "5",
+     "line": "5 TOT · 0 TFL · 0 SACKS"
+    },
+    {
+     "name": "Zach Lutmer",
      "value": "4",
      "line": "4 TOT · 0 TFL · 0 SACKS"
-    },
-    {
-     "name": "Cam Buffington",
-     "value": "3",
-     "line": "3 TOT · 0 TFL · 0 SACKS"
-    },
-    {
-     "name": "Jacob Wallace",
-     "value": "2",
-     "line": "2 TOT · 0 TFL · 0 SACKS"
     }
    ]
   }
@@ -1151,7 +1214,7 @@
        "id": "401874296",
        "kickoff": "2026-12-19T17:00Z",
        "state": "in",
-       "detail": "14:50 - 2nd",
+       "detail": "9:36 - 2nd",
        "bowl": null,
        "site": "Neyland Stadium, Knoxville, TN",
        "teams": [
@@ -1166,7 +1229,7 @@
          "id": "2294",
          "name": "Iowa",
          "seed": 11,
-         "score": "9",
+         "score": "16",
          "winner": false
         }
        ]
