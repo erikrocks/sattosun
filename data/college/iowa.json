@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T17:20:08Z",
+ "updated": "2026-12-19T17:30:10Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -34,7 +34,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "state": "in",
    "title": "College Football Playoff First Round Game",
-   "detail": "11:43 - 1st",
+   "detail": "7:04 - 1st",
    "network": "ABC",
    "watch": [
     {
@@ -140,6 +140,109 @@
       ]
      ]
     },
+    "defensive": {
+     "labels": [
+      "TOT",
+      "SOLO",
+      "SACKS",
+      "TFL",
+      "PD",
+      "QB HUR",
+      "TD"
+     ],
+     "rows": [
+      [
+       "Jacob Wallace",
+       "2",
+       "2",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Deshaun Lee",
+       "2",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Zach Lutmer",
+       "2",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Jayden Montgomery",
+       "2",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Anthony Hawkins",
+       "1",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Landyn Van Kekerix",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Cam Buffington",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Will Hubert",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Drew Campbell",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ]
+     ]
+    },
     "kicking": {
      "labels": [
       "FG",
@@ -161,6 +264,87 @@
     }
    },
    "opp": {
+    "passing": {
+     "labels": [
+      "C/ATT",
+      "YDS",
+      "AVG",
+      "TD",
+      "INT"
+     ],
+     "rows": [
+      [
+       "George MacIntyre",
+       "6/8",
+       "40",
+       "5.0",
+       "0",
+       "0"
+      ]
+     ]
+    },
+    "rushing": {
+     "labels": [
+      "CAR",
+      "YDS",
+      "AVG",
+      "TD",
+      "LONG"
+     ],
+     "rows": [
+      [
+       "DeSean Bishop",
+       "3",
+       "19",
+       "6.3",
+       "0",
+       "13"
+      ]
+     ]
+    },
+    "receiving": {
+     "labels": [
+      "REC",
+      "YDS",
+      "AVG",
+      "TD",
+      "LONG"
+     ],
+     "rows": [
+      [
+       "Braylon Staley",
+       "3",
+       "19",
+       "6.3",
+       "0",
+       "10"
+      ],
+      [
+       "TK Keys",
+       "1",
+       "11",
+       "11.0",
+       "0",
+       "11"
+      ],
+      [
+       "Radarious Jackson",
+       "1",
+       "9",
+       "9.0",
+       "0",
+       "9"
+      ],
+      [
+       "DaSaahn Brame",
+       "1",
+       "1",
+       "1.0",
+       "0",
+       "1"
+      ]
+     ]
+    },
     "defensive": {
      "labels": [
       "TOT",
@@ -246,7 +430,7 @@
    "scoring": [
     {
      "q": 1,
-     "clock": "11:42",
+     "clock": "11:43",
      "us": true,
      "type": "FG",
      "text": "C. Buhr 31 yd FG GOOD",
@@ -291,6 +475,26 @@
      "name": "DJ Vonnahme",
      "value": "12",
      "line": "2 REC · 12 YDS · 0 TD"
+    }
+   ]
+  },
+  {
+   "label": "Tackles",
+   "players": [
+    {
+     "name": "Jacob Wallace",
+     "value": "2",
+     "line": "2 TOT · 0 TFL · 0 SACKS"
+    },
+    {
+     "name": "Deshaun Lee",
+     "value": "2",
+     "line": "2 TOT · 0 TFL · 0 SACKS"
+    },
+    {
+     "name": "Zach Lutmer",
+     "value": "2",
+     "line": "2 TOT · 0 TFL · 0 SACKS"
     }
    ]
   }
@@ -682,7 +886,7 @@
        "id": "401874296",
        "kickoff": "2026-12-19T17:00Z",
        "state": "in",
-       "detail": "11:43 - 1st",
+       "detail": "7:08 - 1st",
        "bowl": null,
        "site": "Neyland Stadium, Knoxville, TN",
        "teams": [
