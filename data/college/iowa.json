@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T20:40:52Z",
+ "updated": "2026-12-19T20:50:54Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -32,24 +32,11 @@
   {
    "id": "401874296",
    "kickoff": "2026-12-19T17:00Z",
-   "state": "in",
+   "state": "post",
    "title": "College Football Playoff First Round Game",
-   "detail": "0:45 - 4th",
+   "detail": "Final",
    "network": "ABC",
-   "watch": [
-    {
-     "name": "ABC",
-     "type": "TV"
-    },
-    {
-     "name": "ERADM",
-     "type": "Radio"
-    },
-    {
-     "name": "ESPN",
-     "type": "TV"
-    }
-   ],
+   "watch": [],
    "venue": "Neyland Stadium, Knoxville, TN",
    "where": "away",
    "homeAway": "away",
@@ -58,22 +45,22 @@
     "abbr": "IOWA",
     "name": "Iowa",
     "rank": 11,
-    "score": null
+    "score": 25
    },
    "opp": {
     "id": "2633",
     "abbr": "TENN",
     "name": "Tennessee",
     "rank": 6,
-    "score": null
+    "score": 24
    },
-   "win": null,
+   "win": true,
    "post": true
   }
  ],
  "box": {
   "401874296": {
-   "final": false,
+   "final": true,
    "cats": {
     "passing": {
      "labels": [
@@ -153,9 +140,9 @@
       ],
       [
        " Team",
-       "3",
-       "-3",
-       "-1.0",
+       "4",
+       "-5",
+       "-1.3",
        "0",
        "0"
       ]
@@ -1493,8 +1480,8 @@
       "first": {
        "id": "401874297",
        "kickoff": "2026-12-19T20:30Z",
-       "state": "pre",
-       "detail": "12/19 - 3:30 PM EST",
+       "state": "in",
+       "detail": "9:55 - 1st",
        "bowl": null,
        "site": "DKR-Texas Memorial Stadium, Austin, TX",
        "teams": [
@@ -1502,14 +1489,14 @@
          "id": "251",
          "name": "Texas",
          "seed": 5,
-         "score": null,
+         "score": "0",
          "winner": false
         },
         {
          "id": "68",
          "name": "Boise State",
          "seed": 12,
-         "score": null,
+         "score": "0",
          "winner": false
         }
        ]
@@ -1592,9 +1579,9 @@
          "winner": false
         },
         {
-         "id": null,
-         "name": "TBD",
-         "seed": null,
+         "id": "2294",
+         "name": "Iowa",
+         "seed": 11,
          "score": null,
          "winner": false
         }
@@ -1604,8 +1591,8 @@
       "first": {
        "id": "401874296",
        "kickoff": "2026-12-19T17:00Z",
-       "state": "in",
-       "detail": "0:45 - 4th",
+       "state": "post",
+       "detail": "Final",
        "bowl": null,
        "site": "Neyland Stadium, Knoxville, TN",
        "teams": [
@@ -1621,7 +1608,7 @@
          "name": "Iowa",
          "seed": 11,
          "score": "25",
-         "winner": false
+         "winner": true
         }
        ]
       }
