@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 15,
  "seasonType": "regular",
- "updated": "2026-12-19T23:30:20Z",
+ "updated": "2026-12-19T23:40:22Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873125",
    "kickoff": "2026-12-19T22:00Z",
    "state": "in",
-   "detail": "12:54 - 3rd",
+   "detail": "8:06 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -20,7 +20,7 @@
    "venue": "Lincoln Financial Field, Philadelphia, PA",
    "away": {
     "abbr": "SEA",
-    "score": 6
+    "score": 9
    },
    "home": {
     "abbr": "PHI",
