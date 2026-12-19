@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T17:10:06Z",
+ "updated": "2026-12-19T17:20:08Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -32,9 +32,9 @@
   {
    "id": "401874296",
    "kickoff": "2026-12-19T17:00Z",
-   "state": "pre",
+   "state": "in",
    "title": "College Football Playoff First Round Game",
-   "detail": "",
+   "detail": "11:43 - 1st",
    "network": "ABC",
    "watch": [
     {
@@ -71,8 +71,230 @@
    "post": true
   }
  ],
- "box": {},
- "leaders": [],
+ "box": {
+  "401874296": {
+   "final": false,
+   "cats": {
+    "passing": {
+     "labels": [
+      "C/ATT",
+      "YDS",
+      "AVG",
+      "TD",
+      "INT"
+     ],
+     "rows": [
+      [
+       "Hank Brown",
+       "2/3",
+       "12",
+       "4.0",
+       "0",
+       "0"
+      ]
+     ]
+    },
+    "rushing": {
+     "labels": [
+      "CAR",
+      "YDS",
+      "AVG",
+      "TD",
+      "LONG"
+     ],
+     "rows": [
+      [
+       "L.J. Phillips Jr.",
+       "2",
+       "50",
+       "25.0",
+       "0",
+       "50"
+      ],
+      [
+       "Tony Diaz",
+       "1",
+       "1",
+       "1.0",
+       "0",
+       "1"
+      ]
+     ]
+    },
+    "receiving": {
+     "labels": [
+      "REC",
+      "YDS",
+      "AVG",
+      "TD",
+      "LONG"
+     ],
+     "rows": [
+      [
+       "DJ Vonnahme",
+       "2",
+       "12",
+       "6.0",
+       "0",
+       "12"
+      ]
+     ]
+    },
+    "kicking": {
+     "labels": [
+      "FG",
+      "PCT",
+      "LONG",
+      "XP",
+      "PTS"
+     ],
+     "rows": [
+      [
+       "Caden Buhr",
+       "1/1",
+       "100.0",
+       "31",
+       "0/0",
+       "3"
+      ]
+     ]
+    }
+   },
+   "opp": {
+    "defensive": {
+     "labels": [
+      "TOT",
+      "SOLO",
+      "SACKS",
+      "TFL",
+      "PD",
+      "QB HUR",
+      "TD"
+     ],
+     "rows": [
+      [
+       "Ty Redmond",
+       "2",
+       "2",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Edwin Spillman",
+       "1",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Xavier Gilliam",
+       "1",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Arion Carter",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Amare Campbell",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Dejuan Lane",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "1",
+       "0"
+      ]
+     ]
+    }
+   },
+   "lines": {
+    "opp": [
+     "0"
+    ],
+    "us": [
+     "3"
+    ]
+   },
+   "scoring": [
+    {
+     "q": 1,
+     "clock": "11:42",
+     "us": true,
+     "type": "FG",
+     "text": "C. Buhr 31 yd FG GOOD",
+     "score": [
+      3,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ "leaders": [
+  {
+   "label": "Passing",
+   "players": [
+    {
+     "name": "Hank Brown",
+     "value": "12",
+     "line": "12 YDS · 0 TD · 0 INT"
+    }
+   ]
+  },
+  {
+   "label": "Rushing",
+   "players": [
+    {
+     "name": "L.J. Phillips Jr.",
+     "value": "50",
+     "line": "2 CAR · 50 YDS · 0 TD"
+    },
+    {
+     "name": "Tony Diaz",
+     "value": "1",
+     "line": "1 CAR · 1 YDS · 0 TD"
+    }
+   ]
+  },
+  {
+   "label": "Receiving",
+   "players": [
+    {
+     "name": "DJ Vonnahme",
+     "value": "12",
+     "line": "2 REC · 12 YDS · 0 TD"
+    }
+   ]
+  }
+ ],
  "news": [
   {
    "headline": "Tennessee-Iowa score predictions: Why one touchdown could decide this CFP showdown - The Athletic",
@@ -459,8 +681,8 @@
       "first": {
        "id": "401874296",
        "kickoff": "2026-12-19T17:00Z",
-       "state": "pre",
-       "detail": "12/19 - 12:00 PM EST",
+       "state": "in",
+       "detail": "11:43 - 1st",
        "bowl": null,
        "site": "Neyland Stadium, Knoxville, TN",
        "teams": [
@@ -468,14 +690,14 @@
          "id": "2633",
          "name": "Tennessee",
          "seed": 6,
-         "score": null,
+         "score": "0",
          "winner": false
         },
         {
          "id": "2294",
          "name": "Iowa",
          "seed": 11,
-         "score": null,
+         "score": "3",
          "winner": false
         }
        ]
