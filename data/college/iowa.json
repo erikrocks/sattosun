@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-19T19:00:27Z",
+ "updated": "2026-12-19T19:10:29Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -34,7 +34,7 @@
    "kickoff": "2026-12-19T17:00Z",
    "state": "in",
    "title": "College Football Playoff First Round Game",
-   "detail": "Halftime",
+   "detail": "15:00 - 3rd",
    "network": "ABC",
    "watch": [
     {
@@ -58,14 +58,14 @@
     "abbr": "IOWA",
     "name": "Iowa",
     "rank": 11,
-    "score": 16
+    "score": null
    },
    "opp": {
     "id": "2633",
     "abbr": "TENN",
     "name": "Tennessee",
     "rank": 6,
-    "score": 7
+    "score": null
    },
    "win": null,
    "post": true
@@ -810,11 +810,13 @@
    "lines": {
     "opp": [
      "0",
-     "7"
+     "7",
+     "0"
     ],
     "us": [
      "9",
-     "7"
+     "7",
+     "0"
     ]
    },
    "scoring": [
@@ -1334,7 +1336,7 @@
        "id": "401874296",
        "kickoff": "2026-12-19T17:00Z",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "15:00 - 3rd",
        "bowl": null,
        "site": "Neyland Stadium, Knoxville, TN",
        "teams": [
