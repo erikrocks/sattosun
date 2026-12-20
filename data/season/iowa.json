@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-20T20:40:56Z",
+ "updated": "2026-12-20T20:50:59Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -1981,7 +1981,7 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "3",
+       "TOT": "2",
        "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
@@ -1994,7 +1994,7 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "13",
+     "TOT": "12",
      "SOLO": "4",
      "SACKS": "0",
      "TFL": "0",
@@ -2781,8 +2781,8 @@
      "team": "GB",
      "opp": "MIA",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "W 28-7",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "4",
@@ -2938,8 +2938,8 @@
      "team": "GB",
      "opp": "MIA",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "W 28-7",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "1",
@@ -3175,8 +3175,8 @@
      "team": "GB",
      "opp": "MIA",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "W 28-7",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "1",
@@ -3418,9 +3418,16 @@
      "team": "GB",
      "opp": "MIA",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "W 28-7",
+     "live": false,
      "cats": {
+      "rushing": {
+       "CAR": "2",
+       "YDS": "3",
+       "AVG": "1.5",
+       "TD": "0",
+       "LONG": "5"
+      },
       "receiving": {
        "REC": "0",
        "YDS": "0",
@@ -3440,8 +3447,8 @@
      "TD": "0"
     },
     "rushing": {
-     "CAR": "65",
-     "YDS": "239",
+     "CAR": "67",
+     "YDS": "242",
      "TD": "1",
      "LONG": "34"
     },
@@ -6344,8 +6351,8 @@
      "key": "kaleb johnson",
      "name": "Kaleb Johnson",
      "team": "GB",
-     "value": "239",
-     "line": "65 CAR · 239 YDS · 1 TD"
+     "value": "242",
+     "line": "67 CAR · 242 YDS · 1 TD"
     },
     {
      "key": "tyler goodson",
