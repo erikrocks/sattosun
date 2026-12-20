@@ -1,80 +1,9 @@
 {
  "season": 2026,
  "week": 15,
- "updated": "2026-12-20T20:50:59Z",
+ "updated": "2026-12-20T21:01:02Z",
  "source": "ESPN game summaries",
  "games": {
-  "401873133": {
-   "final": true,
-   "players": {
-    "kaleb johnson": {
-     "team": "GB",
-     "id": "4819231",
-     "cats": {
-      "rushing": {
-       "CAR": "2",
-       "YDS": "3",
-       "AVG": "1.5",
-       "TD": "0",
-       "LONG": "5"
-      },
-      "receiving": {
-       "REC": "0",
-       "YDS": "0",
-       "AVG": "0.0",
-       "TD": "0",
-       "LONG": "0",
-       "TGTS": "2"
-      }
-     }
-    },
-    "lukas van ness": {
-     "team": "GB",
-     "id": "4686906",
-     "cats": {
-      "defensive": {
-       "TOT": "4",
-       "SOLO": "2",
-       "SACKS": "2",
-       "TFL": "2",
-       "PD": "0",
-       "QB HTS": "2",
-       "TD": "0"
-      }
-     }
-    },
-    "nick niemann": {
-     "team": "GB",
-     "id": "4036141",
-     "cats": {
-      "defensive": {
-       "TOT": "1",
-       "SOLO": "1",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    },
-    "kristian welch": {
-     "team": "GB",
-     "id": "4036153",
-     "cats": {
-      "defensive": {
-       "TOT": "1",
-       "SOLO": "1",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
   "401873130": {
    "final": false,
    "players": {}
@@ -188,6 +117,77 @@
   "401873132": {
    "final": false,
    "players": {}
+  },
+  "401873133": {
+   "final": true,
+   "players": {
+    "kaleb johnson": {
+     "team": "GB",
+     "id": "4819231",
+     "cats": {
+      "rushing": {
+       "CAR": "2",
+       "YDS": "3",
+       "AVG": "1.5",
+       "TD": "0",
+       "LONG": "5"
+      },
+      "receiving": {
+       "REC": "0",
+       "YDS": "0",
+       "AVG": "0.0",
+       "TD": "0",
+       "LONG": "0",
+       "TGTS": "2"
+      }
+     }
+    },
+    "lukas van ness": {
+     "team": "GB",
+     "id": "4686906",
+     "cats": {
+      "defensive": {
+       "TOT": "4",
+       "SOLO": "2",
+       "SACKS": "2",
+       "TFL": "2",
+       "PD": "0",
+       "QB HTS": "2",
+       "TD": "0"
+      }
+     }
+    },
+    "nick niemann": {
+     "team": "GB",
+     "id": "4036141",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    },
+    "kristian welch": {
+     "team": "GB",
+     "id": "4036153",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
   },
   "401873124": {
    "final": true,
