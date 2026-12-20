@@ -1,11 +1,11 @@
 {
  "season": 2026,
  "week": 15,
- "updated": "2026-12-20T00:50:34Z",
+ "updated": "2026-12-20T01:00:36Z",
  "source": "ESPN game summaries",
  "games": {
   "401873125": {
-   "final": false,
+   "final": true,
    "players": {
     "cooper dejean": {
      "team": "PHI",
