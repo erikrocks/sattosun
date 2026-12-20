@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 15,
  "seasonType": "regular",
- "updated": "2026-12-20T19:10:19Z",
+ "updated": "2026-12-20T19:20:21Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873133",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "4:11 - 2nd",
+   "detail": "0:37 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -24,14 +24,14 @@
    },
    "home": {
     "abbr": "GB",
-    "score": 7
+    "score": 14
    }
   },
   {
    "id": "401873131",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "10:26 - 2nd",
+   "detail": "6:09 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -46,14 +46,14 @@
    },
    "home": {
     "abbr": "TEN",
-    "score": 17
+    "score": 20
    }
   },
   {
    "id": "401873130",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "3:08 - 2nd",
+   "detail": "0:54 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -75,7 +75,7 @@
    "id": "401873128",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "5:09 - 2nd",
+   "detail": "2:00 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -86,7 +86,7 @@
    "venue": "Acrisure Stadium, Pittsburgh, PA",
    "away": {
     "abbr": "BAL",
-    "score": 0
+    "score": 7
    },
    "home": {
     "abbr": "PIT",
@@ -97,7 +97,7 @@
    "id": "401873134",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "2:00 - 2nd",
+   "detail": "0:25 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -112,14 +112,14 @@
    },
    "home": {
     "abbr": "TB",
-    "score": 7
+    "score": 10
    }
   },
   {
    "id": "401873127",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "1:07 - 2nd",
+   "detail": "Halftime",
    "network": "Fox",
    "watch": [
     {
@@ -141,7 +141,7 @@
    "id": "401873129",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "8:15 - 2nd",
+   "detail": "2:32 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -156,14 +156,14 @@
    },
    "home": {
     "abbr": "CAR",
-    "score": 17
+    "score": 24
    }
   },
   {
    "id": "401873132",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "9:40 - 2nd",
+   "detail": "6:03 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -174,7 +174,7 @@
    "venue": "Reliant Stadium, Houston, TX",
    "away": {
     "abbr": "JAX",
-    "score": 3
+    "score": 6
    },
    "home": {
     "abbr": "HOU",
