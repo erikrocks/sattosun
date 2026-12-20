@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-20T02:00:50Z",
+ "updated": "2026-12-20T02:10:51Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -1729,6 +1729,26 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "BUF",
+     "opp": "CHI",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "0",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "1",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
@@ -1737,7 +1757,7 @@
      "SOLO": "46",
      "SACKS": "0",
      "TFL": "2",
-     "PD": "11",
+     "PD": "12",
      "QB HTS": "1",
      "TD": "0"
     },
@@ -1747,7 +1767,7 @@
      "TD": "0"
     }
    },
-   "gp": 12
+   "gp": 13
   },
   "jay higgins": {
    "name": "Jay Higgins IV",
@@ -6167,8 +6187,8 @@
      "key": "amani hooker",
      "name": "Amani Hooker",
      "team": "BUF",
-     "value": "11",
-     "line": "11 PD"
+     "value": "12",
+     "line": "12 PD"
     },
     {
      "key": "riley moss",
