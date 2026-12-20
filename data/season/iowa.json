@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-20T18:20:08Z",
+ "updated": "2026-12-20T18:30:10Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -515,11 +515,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "TB",
+     "opp": "NO",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "14",
+     "TOT": "15",
      "SOLO": "6",
      "SACKS": "1.5",
      "TFL": "1",
@@ -528,7 +548,7 @@
      "TD": "0"
     }
    },
-   "gp": 10
+   "gp": 11
   },
   "noah fant": {
    "name": "Noah Fant",
@@ -2872,12 +2892,32 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "GB",
+     "opp": "MIA",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "8",
-     "SOLO": "4",
+     "TOT": "9",
+     "SOLO": "5",
      "SACKS": "0",
      "TFL": "0",
      "PD": "0",
@@ -2885,7 +2925,7 @@
      "TD": "0"
     }
    },
-   "gp": 6
+   "gp": 7
   },
   "nick niemann": {
    "name": "Nick Niemann",
@@ -3866,11 +3906,29 @@
        "PTS": "10"
       }
      }
+    },
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "WAS",
+     "opp": "ATL",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "kicking": {
+       "FG": "0/1",
+       "PCT": "0.0",
+       "LONG": "0",
+       "XP": "0/0",
+       "PTS": "0"
+      }
+     }
     }
    ],
    "totals": {
     "kicking": {
-     "FG": "29/33",
+     "FG": "29/34",
      "LONG": "57",
      "XP": "22/26",
      "PTS": "109"
@@ -3885,7 +3943,7 @@
      "TD": "0"
     }
    },
-   "gp": 13
+   "gp": 14
   },
   "cooper dejean": {
    "name": "Cooper DeJean",
@@ -5373,11 +5431,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "PIT",
+     "opp": "BAL",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "33",
+     "TOT": "34",
      "SOLO": "12",
      "SACKS": "1",
      "TFL": "3",
@@ -5386,7 +5464,7 @@
      "TD": "0"
     }
    },
-   "gp": 11
+   "gp": 12
   },
   "tyler goodson": {
    "name": "Tyler Goodson",

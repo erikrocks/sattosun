@@ -1,12 +1,28 @@
 {
  "season": 2026,
  "week": 15,
- "updated": "2026-12-20T18:20:08Z",
+ "updated": "2026-12-20T18:30:10Z",
  "source": "ESPN game summaries",
  "games": {
   "401873133": {
    "final": false,
-   "players": {}
+   "players": {
+    "kristian welch": {
+     "team": "GB",
+     "id": "4036153",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
   },
   "401873130": {
    "final": false,
@@ -29,16 +45,61 @@
        "TD": "0"
       }
      }
+    },
+    "yahya black": {
+     "team": "PIT",
+     "id": "4430947",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    }
   },
   "401873134": {
    "final": false,
-   "players": {}
+   "players": {
+    "anthony nelson": {
+     "team": "TB",
+     "id": "3894856",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
   },
   "401873127": {
    "final": false,
-   "players": {}
+   "players": {
+    "drew stevens": {
+     "team": "WAS",
+     "id": "5081335",
+     "cats": {
+      "kicking": {
+       "FG": "0/1",
+       "PCT": "0.0",
+       "LONG": "0",
+       "XP": "0/0",
+       "PTS": "0"
+      }
+     }
+    }
+   }
   },
   "401873129": {
    "final": false,
