@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-20T18:50:15Z",
+ "updated": "2026-12-20T19:00:17Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -762,23 +762,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "1",
-       "YDS": "4",
-       "AVG": "4.0",
+       "REC": "2",
+       "YDS": "7",
+       "AVG": "3.5",
        "TD": "0",
        "LONG": "4",
-       "TGTS": "1"
+       "TGTS": "2"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "19",
-     "YDS": "148",
+     "REC": "20",
+     "YDS": "151",
      "TD": "4",
      "LONG": "16",
-     "TGTS": "33"
+     "TGTS": "34"
     },
     "defensive": {
      "TOT": "1",
@@ -3371,6 +3371,25 @@
        "LONG": "6"
       }
      }
+    },
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "GB",
+     "opp": "MIA",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "receiving": {
+       "REC": "0",
+       "YDS": "0",
+       "AVG": "0.0",
+       "TD": "0",
+       "LONG": "0",
+       "TGTS": "2"
+      }
+     }
     }
    ],
    "totals": {
@@ -3396,10 +3415,10 @@
      "YDS": "29",
      "TD": "0",
      "LONG": "19",
-     "TGTS": "5"
+     "TGTS": "7"
     }
    },
-   "gp": 10
+   "gp": 11
   },
   "tj hockenson": {
    "name": "T.J. Hockenson",
@@ -3939,8 +3958,8 @@
        "FG": "0/1",
        "PCT": "0.0",
        "LONG": "0",
-       "XP": "0/0",
-       "PTS": "0"
+       "XP": "1/1",
+       "PTS": "1"
       }
      }
     }
@@ -3949,8 +3968,8 @@
     "kicking": {
      "FG": "29/34",
      "LONG": "57",
-     "XP": "22/26",
-     "PTS": "109"
+     "XP": "23/27",
+     "PTS": "110"
     },
     "defensive": {
      "TOT": "1",
@@ -6228,8 +6247,8 @@
      "key": "noah fant",
      "name": "Noah Fant",
      "team": "NO",
-     "value": "148",
-     "line": "19 REC · 148 YDS · 4 TD"
+     "value": "151",
+     "line": "20 REC · 151 YDS · 4 TD"
     },
     {
      "key": "erick all",
