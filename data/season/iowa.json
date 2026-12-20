@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-20T03:11:14Z",
+ "updated": "2026-12-20T03:21:16Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -1740,7 +1740,7 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "0",
+       "TOT": "1",
        "SOLO": "0",
        "SACKS": "0",
        "TFL": "0",
@@ -1753,7 +1753,7 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "72",
+     "TOT": "73",
      "SOLO": "46",
      "SACKS": "0",
      "TFL": "2",
@@ -2432,22 +2432,22 @@
      "live": true,
      "cats": {
       "punting": {
-       "NO": "1",
-       "YDS": "42",
-       "AVG": "42.0",
+       "NO": "2",
+       "YDS": "93",
+       "AVG": "46.5",
        "TB": "1",
-       "In 20": "0",
-       "LONG": "42"
+       "In 20": "1",
+       "LONG": "51"
       }
      }
     }
    ],
    "totals": {
     "punting": {
-     "NO": "42",
-     "YDS": "1958",
+     "NO": "43",
+     "YDS": "2009",
      "TB": "4",
-     "In 20": "19",
+     "In 20": "20",
      "LONG": "65"
     }
    },
@@ -6172,8 +6172,8 @@
      "key": "amani hooker",
      "name": "Amani Hooker",
      "team": "BUF",
-     "value": "72",
-     "line": "72 TOT · 46 SOLO · 2 TFL"
+     "value": "73",
+     "line": "73 TOT · 46 SOLO · 2 TFL"
     },
     {
      "key": "jack campbell",
