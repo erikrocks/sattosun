@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-20T21:41:11Z",
+ "updated": "2026-12-20T21:51:13Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -5040,11 +5040,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "DEN",
+     "opp": "LV",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "41",
+     "TOT": "42",
      "SOLO": "25",
      "SACKS": "0",
      "TFL": "0",
@@ -5063,7 +5083,7 @@
      "REC": "1"
     }
    },
-   "gp": 12
+   "gp": 13
   },
   "xavier nwankpa": {
    "name": "Xavier Nwankpa",
