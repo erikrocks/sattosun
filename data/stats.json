@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "updated": "2026-12-20T02:20:53Z",
+ "updated": "2026-12-20T02:30:55Z",
  "source": "ESPN game summaries",
  "games": {
   "401873126": {
@@ -18,6 +18,20 @@
        "TD": "0",
        "LONG": "16",
        "TGTS": "1"
+      }
+     }
+    },
+    "tory taylor": {
+     "team": "CHI",
+     "id": "4686889",
+     "cats": {
+      "punting": {
+       "NO": "1",
+       "YDS": "42",
+       "AVG": "42.0",
+       "TB": "1",
+       "In 20": "0",
+       "LONG": "42"
       }
      }
     },

@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-20T02:20:53Z",
+ "updated": "2026-12-20T02:30:55Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -2421,18 +2421,37 @@
        "LONG": "43"
       }
      }
+    },
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "CHI",
+     "opp": "BUF",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "punting": {
+       "NO": "1",
+       "YDS": "42",
+       "AVG": "42.0",
+       "TB": "1",
+       "In 20": "0",
+       "LONG": "42"
+      }
+     }
     }
    ],
    "totals": {
     "punting": {
-     "NO": "41",
-     "YDS": "1916",
-     "TB": "3",
+     "NO": "42",
+     "YDS": "1958",
+     "TB": "4",
      "In 20": "19",
      "LONG": "65"
     }
    },
-   "gp": 12
+   "gp": 13
   },
   "lukas van ness": {
    "name": "Lukas Van Ness",
