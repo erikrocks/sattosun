@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 15,
  "seasonType": "regular",
- "updated": "2026-12-20T22:41:24Z",
+ "updated": "2026-12-20T22:51:26Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873135",
    "kickoff": "2026-12-20T21:05Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "12:45 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873137",
    "kickoff": "2026-12-20T21:25Z",
    "state": "in",
-   "detail": "2:24 - 2nd",
+   "detail": "0:29 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -46,14 +46,14 @@
    },
    "home": {
     "abbr": "LV",
-    "score": 13
+    "score": 20
    }
   },
   {
    "id": "401873136",
    "kickoff": "2026-12-20T21:25Z",
    "state": "in",
-   "detail": "0:23 - 2nd",
+   "detail": "Halftime",
    "network": "CBS",
    "watch": [
     {
