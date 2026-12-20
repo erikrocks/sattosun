@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-20T19:20:22Z",
+ "updated": "2026-12-20T19:30:39Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -2774,20 +2774,40 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "GB",
+     "opp": "MIA",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "1",
+       "TFL": "1",
+       "PD": "0",
+       "QB HTS": "1",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "50",
-     "SOLO": "30",
-     "SACKS": "6",
-     "TFL": "10",
+     "TOT": "51",
+     "SOLO": "31",
+     "SACKS": "7",
+     "TFL": "11",
      "PD": "1",
-     "QB HTS": "14",
+     "QB HTS": "15",
      "TD": "0"
     }
    },
-   "gp": 13
+   "gp": 14
   },
   "kristian welch": {
    "name": "Kristian Welch",
@@ -6322,8 +6342,8 @@
      "key": "lukas van ness",
      "name": "Lukas Van Ness",
      "team": "GB",
-     "value": "50",
-     "line": "50 TOT · 30 SOLO · 10 TFL"
+     "value": "51",
+     "line": "51 TOT · 31 SOLO · 11 TFL"
     }
    ]
   },
@@ -6335,8 +6355,8 @@
      "key": "lukas van ness",
      "name": "Lukas Van Ness",
      "team": "GB",
-     "value": "6",
-     "line": "6 SACKS"
+     "value": "7",
+     "line": "7 SACKS"
     },
     {
      "key": "anthony nelson",

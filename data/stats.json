@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "updated": "2026-12-20T19:20:22Z",
+ "updated": "2026-12-20T19:30:39Z",
  "source": "ESPN game summaries",
  "games": {
   "401873133": {
@@ -18,6 +18,21 @@
        "TD": "0",
        "LONG": "0",
        "TGTS": "2"
+      }
+     }
+    },
+    "lukas van ness": {
+     "team": "GB",
+     "id": "4686906",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "1",
+       "TFL": "1",
+       "PD": "0",
+       "QB HTS": "1",
+       "TD": "0"
       }
      }
     },
