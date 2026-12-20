@@ -1,7 +1,15 @@
 {
  "school": "iowa",
- "updated": "2026-12-16T05:01:44Z",
+ "updated": "2026-12-20T16:08:28Z",
  "moves": [
+  {
+   "date": "2026-12-20",
+   "name": "Hayden Large",
+   "team": "CHI",
+   "pos": "TE",
+   "type": "status",
+   "text": "Activated from the reserve list"
+  },
   {
    "date": "2026-12-16",
    "name": "A.J. Epenesa",

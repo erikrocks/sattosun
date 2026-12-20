@@ -2,60 +2,9 @@
  "season": 2026,
  "week": 15,
  "seasonType": "regular",
- "updated": "2026-12-20T04:41:30Z",
+ "updated": "2026-12-20T16:08:20Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873125",
-   "kickoff": "2026-12-19T22:00Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Fox",
-   "watch": [],
-   "venue": "Lincoln Financial Field, Philadelphia, PA",
-   "away": {
-    "abbr": "SEA",
-    "score": 25
-   },
-   "home": {
-    "abbr": "PHI",
-    "score": 17
-   }
-  },
-  {
-   "id": "401873126",
-   "kickoff": "2026-12-20T01:20Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "CBS",
-   "watch": [],
-   "venue": "Highmark Stadium, Orchard Park, NY",
-   "away": {
-    "abbr": "CHI",
-    "score": 28
-   },
-   "home": {
-    "abbr": "BUF",
-    "score": 34
-   }
-  },
-  {
-   "id": "401873124",
-   "kickoff": "2026-12-18T01:15Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Prime Video",
-   "watch": [],
-   "venue": "SoFi Stadium, Inglewood, CA",
-   "away": {
-    "abbr": "SF",
-    "score": 31
-   },
-   "home": {
-    "abbr": "LAC",
-    "score": 21
-   }
-  },
   {
    "id": "401873133",
    "kickoff": "2026-12-20T18:00Z",
@@ -318,6 +267,57 @@
    "home": {
     "abbr": "MIN",
     "score": 0
+   }
+  },
+  {
+   "id": "401873124",
+   "kickoff": "2026-12-18T01:15Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Prime Video",
+   "watch": [],
+   "venue": "SoFi Stadium, Inglewood, CA",
+   "away": {
+    "abbr": "SF",
+    "score": 31
+   },
+   "home": {
+    "abbr": "LAC",
+    "score": 21
+   }
+  },
+  {
+   "id": "401873125",
+   "kickoff": "2026-12-19T22:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "Lincoln Financial Field, Philadelphia, PA",
+   "away": {
+    "abbr": "SEA",
+    "score": 25
+   },
+   "home": {
+    "abbr": "PHI",
+    "score": 17
+   }
+  },
+  {
+   "id": "401873126",
+   "kickoff": "2026-12-20T01:20Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "CBS",
+   "watch": [],
+   "venue": "Highmark Stadium, Orchard Park, NY",
+   "away": {
+    "abbr": "CHI",
+    "score": 28
+   },
+   "home": {
+    "abbr": "BUF",
+    "score": 34
    }
   },
   {

@@ -1,6 +1,6 @@
 {
  "school": "iowa",
- "updated": "2026-12-19T21:14:07Z",
+ "updated": "2026-12-20T16:08:28Z",
  "source": "Sleeper API + ESPN rosters",
  "players": [
   {
@@ -93,7 +93,7 @@
    "team": "CHI",
    "pos": "TE",
    "num": 43,
-   "status": "Reserve",
+   "status": "Active",
    "injury": null,
    "college": "Iowa",
    "espn_id": "5150662",

@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-20T09:01:58Z",
+ "updated": "2026-12-20T16:08:32Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -14050,6 +14050,30 @@
  ],
  "news": [
   {
+   "headline": "College Football Playoff Recap: Iowa Hawkeyes 25, Tennessee Volunteers 24",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnpibUdfa21YYVYzR0RYX2JPaTRLNUJ5WFNCUU9mODNmTktYWVhCaUQyaDBSMm9OX0FIVHg5WEMtVllNOUZITHhSNHd3cDRpY0tRRXFILUJ5SzJHSTVVbjZ2ZnhUOG8xMm5Ga25QZEFacnVLWTVfZmNGOXR2WkpFQndPZnFQc2Z4RndNVHlpUnVob1gzMEZxVjN2Tms?oc=5",
+   "published": "2026-12-20T15:10:20Z",
+   "source": "PFF"
+  },
+  {
+   "headline": "Legacies Defined: Iowa Football's Biggest Winners in CFP Victory",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNllmTEFTNkw4ZlRKWHQ0UjRENEE4RXFSOFI2aE0yZnA1NjZhRTRybWtlVWJ5a0VSclZTc3NnS2FNME8tVHF1b0dXM2w4Qng5NXBqaFFteF9FcmdNNDhlMjVMYmtBaHR2NVBsTmt0a0stZHZReUtyWnZvVmY3VWUzVHdCSTY0d1BiMXRoTDFVQWdXVHBNSUE?oc=5",
+   "published": "2026-12-20T14:00:04Z",
+   "source": "Sports Illustrated"
+  },
+  {
+   "headline": "Iowa moves on in CFP after emotional, thrilling win over Tennessee",
+   "url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
+   "published": "2026-12-20T12:55:15Z",
+   "source": "ESPN"
+  },
+  {
+   "headline": "Tennessee Didn't Beat Itself. Iowa Made the Volunteers Play 60 Minutes of Hawkeye Football.",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM1lmOC1RdzZSa2hJYjBUTGo0Uk5GYkY4TVVaSXI0dlhQd0NBcWFEUXpkaEJmNE5zMDNjTEFhNEFBWkl1blhrLVlITjVCM211T2xaOGxYeE5uaXE2aHRSeEcyQ3lSZFFOUjZscG5LSGNzWWlEbEJvMzBMYU1EcDNmcEF1Q3dEYkV3OTNaUXZYcnoxM2wxSmpPemNMckV2N24x?oc=5",
+   "published": "2026-12-20T12:54:19Z",
+   "source": "Sports Illustrated"
+  },
+  {
    "headline": "Grit, Glory And Grown Men Crying: Inside The Soul Of Iowa Football",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYTBxdGYzTEx0VTdrN0xiM1JGUFkzRk9RSTVLenk1QWFkeVowMTlCWDJzMEVHVVVBVGRxN3lGU3ZFS0E1QWRqSWhuT09QZFBQcER3endTaEJ1T1NUcW4tTGhYdUh4RnBhMTZ2NWlwNW1hMFJFcHhrT3ozSERQeTZCeGl4b3RYakFObGF0ZVQ4cU5uY2vSAZMBQVVfeXFMTzJ0S0lKNGNJZlZkbEZyZmFxY1FNclBQYTZfa3lIek5kVDI4Vkt4bVItdmNDRV9TY1V1c0I1ZG96WUJLUGVlbHdxOWdTSTQteVRMS2pfYXd0QnF3N2pJeGxvY0QzV3lTYXh1X0VHeFdXaVJBUDRRazZjRExfOTFtTEFEaTN5eWR5WWpfcFZCVDRzWm5N?oc=5",
    "published": "2026-12-20T05:38:13Z",
@@ -14058,13 +14082,19 @@
   {
    "headline": "Column | Iowa football never quits",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VTERTMFFxeWJpNm5rRUFPOWJzUTNYVlNTWkw2aFhBZ20zUXEtYk1mc1BYanVFM1N1SUpCRUxWOXlLNnVVekQ2SmlBZUFpMFRMY09xUXV3eGFvN1plWlBSNDRTRkFiOFQyOHZoRFhhb1V2S1BVSXc?oc=5",
-   "published": "2026-12-20T05:32:57Z",
+   "published": "2026-12-20T05:34:13Z",
    "source": "The Daily Iowan"
+  },
+  {
+   "headline": "Nick Saban Mercilessly Roasted Over Embarrassingly Wrong Tennessee-Iowa Prediction",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWXAwZTRiaW84Skd6d1Rod3dkM2kyOWk1M2E2ZXJ5dVQ0YU94V3JZQzNJcTNLTWxDLWtvRUlNbE95NU96dFdHVlF4REgySEY4d3hGQ2t5LWFmRGgtWmNjVDVWTmk5TUp4TVZ6Ul9fdk5TN2QyTjdvdEQ0UDBhcUV2V2ZEOEd6MkwwazdnVzE5Y0k1MjgxU3RTNC1ZOEZzS1hSRldj?oc=5",
+   "published": "2026-12-20T04:42:00Z",
+   "source": "Yahoo Sports"
   },
   {
    "headline": "Grading Iowa’s College Football Playoff first-round victory over Tennessee",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd0dEVDE2aVd0ekJLNEs5bUV5Qm4yT3hjYklGUVR5STV1Z1pyVkNXaUg2cnFKS0ozTXoxeEJiLUw2Smd4SnhkRWFjRE80YU5JZzJPczNaZDhTQzBSdzNKS19BS25zSWZVckh6V1ZXYV9QVXBNNkNqMERyNUpmd0tISVRtZjhSd0Z1TlN0RE1zV3dSaVhBSmM5aUhDMjNwZ0NMeTF2eE5WOVA1TklT?oc=5",
-   "published": "2026-12-20T04:31:58Z",
+   "published": "2026-12-20T04:33:58Z",
    "source": "The Daily Iowan"
   },
   {
@@ -14074,22 +14104,10 @@
    "source": "ESPN"
   },
   {
-   "headline": "How Low-Budget Iowa Scrapped Its Way to the College Football Playoff",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mSnQwb19QZkxIX2x1ZXA3LThqMWktdngtbmNCbDdvY1VCNGs0NEZjNWVhbTBQSnoxXzNQMzNQbUJyWENpVUtlX3BoNTJhMXJqeFRNVGVwNkRXZlRKMFM5QzI3MUtQNnptX3dJOHptU3RSMS05STRSbXFB?oc=5",
-   "published": "2026-12-20T03:17:18Z",
-   "source": "WSJ"
-  },
-  {
    "headline": "Iowa Hawkeyes defeats Tennessee in College Football Playoff",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZE5QWDFHcGt6bnVwNG5nWG16RDRkVW1xc20xV3Rvam56WEZ6ZGNqNlRXU1Y1ajBYcThBUFBuenphTGFvYnVUMzl5LXBka0N6OTJBTVg3cy1qQVlNZHpab2lKRDdxV3hxZlVtWTk0V2pGRDVpNjVLaldRQzRlNDNXdFRkUy10THBRbkZremE2TzUzWDRSLTk0WmY0UQ?oc=5",
    "published": "2026-12-20T01:34:00Z",
    "source": "KWQC"
-  },
-  {
-   "headline": "Iowa moves on in CFP after emotional, thrilling win over Tennessee",
-   "url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
-   "published": "2026-12-20T01:15:03Z",
-   "source": "ESPN"
   },
   {
    "headline": "What George MacIntyre said after Vols' loss to Iowa in College Football Playoff",
@@ -14110,10 +14128,22 @@
    "source": "Sports Illustrated"
   },
   {
+   "headline": "Iowa, Big Ten’s last team standing, pulls off chaotic CFP stunner to silence Tennessee - The Athletic",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMTQ4anNaNkNIQ2lxQmlSWEhpR0t1SHlndFQ2Z0RsNXF5WGhvbkoyNW92aDhMdHBzeXpfXzMyT2FfS3FlaEJ6NUJEYWQxSmRHamVlWnA5U09JWjMwVG84WTNGbW9NaFFxZnhvVy0xWWtCVDhqVXp6a09Ic1UwdkJqd0ZqZ0kyZlpqS3B3aWM3bw?oc=5",
+   "published": "2026-12-19T23:40:03Z",
+   "source": "The New York Times"
+  },
+  {
    "headline": "Photos: Iowa conquers Rocky Top",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpMXQ3Y2V5V2FXbHBNa255M0RKYkNCYTA1LVRuZUw5eWdBTDdoSXRUc1N1cjhaZWE5ekFvbFBzUEx3Y3h0aENldWRncDRGUmtBRHJsVDc3T25MZ1piaGhlUGMteFdidThDS3h3SUJzS1JUOXM?oc=5",
    "published": "2026-12-19T23:27:53Z",
    "source": "The Daily Iowan"
+  },
+  {
+   "headline": "Cotton Bowl kickoff time, TV channel set for Iowa vs. Notre Dame",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSGs1Z1hVd1VERUdxUG1VQmFqaEJkalpudGhZXzQxVVQwcXpZd1FnWHI5QjVWeDZlZmk3YThSb0x3Q1doMnlfa0JYNUItMXo1Tk81TXBTYW16WGhJRGE5SGdJVXJWS3BUSERXeUpaYzBNSzVYRWRTYVJMNmdmWlhrY1RURlF1ZFBnQlZrQ3BsR3VEZklkRWhSMg?oc=5",
+   "published": "2026-12-19T23:25:26Z",
+   "source": "Yahoo Sports"
   },
   {
    "headline": "Iowa trolls Tennessee after College Football Playoff win in Knoxville",
@@ -14153,14 +14183,8 @@
   },
   {
    "headline": "Hawkeyes Football: Instant Reaction Iowa Prevails over Tennessee 25-24 in CFP Opener",
-   "url": "https://www.blackheartgoldpants.com/football/73918/hawkeyes-football-wound-up-rewind-hank-brown-tony-diaz-dj-vonnahme-reece-vander-zee-cam-buffington-zach-lutmer-tim-lester-kirk-ferentz",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVm40QTd0VE84bDQtWnAzYnhyLTRCVGxEU0FzMHRSekYzcDJnVy00SDRXNldZVDFVbFVPWXI1R3BIeXVFdVJZeFRVUzQwZ3FrdE1ISHV0T3FrSmJLY3g1Tndmb3JrTy1mMUlHWTlVODd2TlY2Zld4Q3FWMDlOZnJtOXY4VHFSWUlIN0lSbkZVX3EwMnZ3YUNrWGYxOG1XMjd4R05lNmtQeGQ?oc=5",
    "published": "2026-12-19T21:48:24Z",
-   "source": "Black Heart Gold Pants"
-  },
-  {
-   "headline": "Iowa football star defender suffers apparent injury vs. Tennessee",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNalV2S2tUTlR1NW5DR0NwdmpvVkl1V3dpNFppbXZ5bE1aM0dQVFVXVFZZS2NRRjNoenI4MDZtanpmY05meUU3OGNWWUd6dmxnVnp1MzkyZ1FhUTBCVmZSa0E4dl9UZFg5bmx0OUs3aUVXOUMxRVVjN05BankyX2FLMEU2SjRERDh4N2R5N1E5eGpmbDVLeXhpRmwzYlZhNVlKRUxn?oc=5",
-   "published": "2026-12-19T21:46:03Z",
    "source": "Yahoo Sports"
   },
   {
@@ -14168,30 +14192,6 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeGRjM3dyemd4NHB2NDFILUtSSUdWSFFta2w5QjBfYlJkc081TGtnMU0tQW0tQmpZeTIwMEE4RVFYODFncmtRTzREdmowTEwzR0R3YklEbW9GbGF1alJUdVVkMEtlMVZJRVVuMUJCc1lPSFc3VTFSYXAtcWNpOF9SWlRnX3FURV9lMlN5cVNKVEYyaXNxWWZMYzI1d1B4T3VGQ05ZeWttVzFRUmRSYzF1N19SYjdqeEh3ZGhCZzhFWHF0dmtKeDBra2pn?oc=5",
    "published": "2026-12-19T21:21:34Z",
    "source": "Fox News"
-  },
-  {
-   "headline": "Notre Dame vs. Iowa: Cotton Bowl preview, odds as Hawkeyes advance to face Fighting Irish in CFP quarterfinals",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWDY1RHItNjNtaTBuLXBvTWdlc1ZudGFhcXZqdjV4LS1KZnI3VG5oMUJhaXZwVTN1Nm9RNUZNZmtEQ2owcnZjTFBaTW0zX0FLbWxBbXRkVDR6Q3FJZFRscThvZ0FZcmRMQzZiUkNCWnpzTU9FdGFNUTJYYXg4RTZJTUc1YjYtWDEybmQ2amc5UXVmYVM5YVFlQzdqV2xWLUliYVdjTkNsUjJoMGE0c01zOWxJTUp1VUdyYjRR?oc=5",
-   "published": "2026-12-19T21:20:32Z",
-   "source": "CBS Sports"
-  },
-  {
-   "headline": "See photos from Iowa football vs Tennessee in CFP first-round game",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZk1iN2xpVDVkU3NOei1ocnFRQ1p2OG5rOEV6MENuWkhhNzFKc2ltYnZKOGNHdmlTdkJLUE1YUUNwTHNDLXdsd0NsR0hnaFppN2tfcDdRS0hfeUZ6OGx3VGVIUXZ2THlKaXBXRFNJcExON1FEWFI3TEl2QXRxaFluNnhta2xqQ2FuT1FLWk82dFV3OXpGcnotVmFmTnpMeEp1RVZrb0FRdjRYWXNnUTJaRDRBbFVlb0NWbVh6UzFaQzBWREduODBqUkdjNHk3MHdlQjF5aE1JNjJnMmI1SHhVYVA2SVlEeHNfMDRDaG1XMm40V1RYVzA2NUNPWGJCQ2VERkIwQg?oc=5",
-   "published": "2026-12-19T21:17:00Z",
-   "source": "The Des Moines Register"
-  },
-  {
-   "headline": "Iowa edges Tennessee: Hawkeyes prevail in thriller to set up Cotton Bowl showdown with Notre Dame",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTURjcVVNbFRjWmdfX2hpTUVsd0pZNnRyY1JXamtGNy1VTmJmaFV5SDdmbGszTzlWQzd4cHBkd1JjMGVlY3RmS0pQM2NPUXhBWnhmSm1wd0F1ZTF3bURCdVc4Rk9XdVVtRlVzNC0zMHZIa0hIa2Y2RDlKemRqMGt4a1N0RVdOSktQUU85eEVqZl8wSWNabDBHSEhCVlRkZlZEOUxMci1jNW5pQjFQZ2NTY3NIcUo3YjJHWHFTdGZSQlVsZHc?oc=5",
-   "published": "2026-12-19T21:15:51Z",
-   "source": "CBS Sports"
-  },
-  {
-   "headline": "No. 11 Iowa football tops No. 6 Tennessee in first round of the College Football Playoff",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQVEV6cURGRUdxX2xvS1pObWdEaUpKNC1OVTZWVGN5WTR5eHVqaDhyM2U5Ylh2blNObUc1MDVJaDVNVUdfaDd3MW1jVXIwdGlyRy00dVFmUVZSZTI4Mml0ZTcxaUp4dEY5NGZaLU8zdTYwQmFtQXAxRDJHLXRQR2M5aXJwdngxN0Jldmw2Vk44M0J6Tm5nZHlzWW9QODZWZFdERnh1dFItVXh4WlQzUWw5aThPVldZR1dybklqYjc2U3QyOTRSVXI5WnJaSnRZaTZDYlVnY3U0dXozaWMtbndHNzdLemFGRVY5d1R1ZmtoaTMzbHRCWE9OVUJkVE12NXNhNFFxMWh3RUVjbUFQZGhrN29B?oc=5",
-   "published": "2026-12-19T21:08:00Z",
-   "source": "The Gazette"
   }
  ],
  "rooting": null,
