@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 15,
  "seasonType": "regular",
- "updated": "2026-12-20T20:30:53Z",
+ "updated": "2026-12-20T20:40:55Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873133",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "10:35 - 4th",
+   "detail": "4:12 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -24,14 +24,14 @@
    },
    "home": {
     "abbr": "GB",
-    "score": 21
+    "score": 28
    }
   },
   {
    "id": "401873131",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "14:59 - 4th",
+   "detail": "9:56 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -53,7 +53,7 @@
    "id": "401873130",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "8:56 - 4th",
+   "detail": "3:40 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -75,7 +75,7 @@
    "id": "401873128",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "12:40 - 4th",
+   "detail": "9:16 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -86,7 +86,7 @@
    "venue": "Acrisure Stadium, Pittsburgh, PA",
    "away": {
     "abbr": "BAL",
-    "score": 7
+    "score": 10
    },
    "home": {
     "abbr": "PIT",
@@ -97,7 +97,7 @@
    "id": "401873134",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "15:00 - 4th",
+   "detail": "13:20 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -112,14 +112,14 @@
    },
    "home": {
     "abbr": "TB",
-    "score": 17
+    "score": 20
    }
   },
   {
    "id": "401873127",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "8:44 - 4th",
+   "detail": "3:15 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -141,7 +141,7 @@
    "id": "401873129",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "0:25 - 3rd",
+   "detail": "12:47 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -156,14 +156,14 @@
    },
    "home": {
     "abbr": "CAR",
-    "score": 38
+    "score": 45
    }
   },
   {
    "id": "401873132",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "1:13 - 3rd",
+   "detail": "14:55 - 4th",
    "network": "CBS",
    "watch": [
     {
