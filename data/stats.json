@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "updated": "2026-12-20T20:20:51Z",
+ "updated": "2026-12-20T20:30:53Z",
  "source": "ESPN game summaries",
  "games": {
   "401873133": {
@@ -26,12 +26,12 @@
      "id": "4686906",
      "cats": {
       "defensive": {
-       "TOT": "3",
-       "SOLO": "1",
-       "SACKS": "1",
-       "TFL": "1",
+       "TOT": "4",
+       "SOLO": "2",
+       "SACKS": "2",
+       "TFL": "2",
        "PD": "0",
-       "QB HTS": "1",
+       "QB HTS": "2",
        "TD": "0"
       }
      }
@@ -99,7 +99,7 @@
        "SOLO": "0",
        "SACKS": "0",
        "TFL": "0",
-       "PD": "0",
+       "PD": "1",
        "QB HTS": "0",
        "TD": "0"
       }
@@ -121,6 +121,21 @@
        "TD": "0",
        "LONG": "4",
        "TGTS": "2"
+      }
+     }
+    },
+    "tristan wirfs": {
+     "team": "TB",
+     "id": "4240589",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
       }
      }
     },
@@ -152,8 +167,8 @@
        "FG": "0/1",
        "PCT": "0.0",
        "LONG": "0",
-       "XP": "2/2",
-       "PTS": "2"
+       "XP": "3/3",
+       "PTS": "3"
       }
      }
     }

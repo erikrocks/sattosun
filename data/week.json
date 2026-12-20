@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 15,
  "seasonType": "regular",
- "updated": "2026-12-20T20:20:50Z",
+ "updated": "2026-12-20T20:30:53Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873133",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "13:35 - 4th",
+   "detail": "10:35 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873131",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "2:12 - 3rd",
+   "detail": "14:59 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -53,7 +53,7 @@
    "id": "401873130",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "12:48 - 4th",
+   "detail": "8:56 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -75,7 +75,7 @@
    "id": "401873128",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "1:04 - 3rd",
+   "detail": "12:40 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -97,7 +97,7 @@
    "id": "401873134",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "1:13 - 3rd",
+   "detail": "15:00 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -108,7 +108,7 @@
    "venue": "Raymond James Stadium, Tampa, FL",
    "away": {
     "abbr": "NO",
-    "score": 18
+    "score": 25
    },
    "home": {
     "abbr": "TB",
@@ -119,7 +119,7 @@
    "id": "401873127",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "13:51 - 4th",
+   "detail": "8:44 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -134,14 +134,14 @@
    },
    "home": {
     "abbr": "WAS",
-    "score": 14
+    "score": 21
    }
   },
   {
    "id": "401873129",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "4:04 - 3rd",
+   "detail": "0:25 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -163,7 +163,7 @@
    "id": "401873132",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "3:48 - 3rd",
+   "detail": "1:13 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -174,11 +174,11 @@
    "venue": "Reliant Stadium, Houston, TX",
    "away": {
     "abbr": "JAX",
-    "score": 13
+    "score": 16
    },
    "home": {
     "abbr": "HOU",
-    "score": 3
+    "score": 10
    }
   },
   {
