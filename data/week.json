@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 15,
  "seasonType": "regular",
- "updated": "2026-12-20T19:30:39Z",
+ "updated": "2026-12-20T19:40:41Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873133",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "15:00 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873131",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "1:11 - 2nd",
+   "detail": "Halftime",
    "network": "CBS",
    "watch": [
     {
@@ -42,7 +42,7 @@
    "venue": "Nissan Stadium, Nashville, TN",
    "away": {
     "abbr": "IND",
-    "score": 0
+    "score": 7
    },
    "home": {
     "abbr": "TEN",
@@ -97,7 +97,7 @@
    "id": "401873134",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "14:16 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -119,7 +119,7 @@
    "id": "401873127",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "11:52 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -141,7 +141,7 @@
    "id": "401873129",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "1:00 - 2nd",
+   "detail": "0:11 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -152,7 +152,7 @@
    "venue": "Bank of America Stadium, Charlotte, NC",
    "away": {
     "abbr": "CIN",
-    "score": 10
+    "score": 13
    },
    "home": {
     "abbr": "CAR",
@@ -163,7 +163,7 @@
    "id": "401873132",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "2:00 - 2nd",
+   "detail": "0:21 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -174,7 +174,7 @@
    "venue": "Reliant Stadium, Houston, TX",
    "away": {
     "abbr": "JAX",
-    "score": 6
+    "score": 13
    },
    "home": {
     "abbr": "HOU",

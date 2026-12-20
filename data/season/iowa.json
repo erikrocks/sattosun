@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-20T19:30:39Z",
+ "updated": "2026-12-20T19:40:41Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -3168,12 +3168,32 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "GB",
+     "opp": "MIA",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "19",
-     "SOLO": "11",
+     "TOT": "20",
+     "SOLO": "12",
      "SACKS": "0",
      "TFL": "0",
      "PD": "1",
@@ -3181,7 +3201,7 @@
      "TD": "0"
     }
    },
-   "gp": 10
+   "gp": 11
   },
   "kaleb johnson": {
    "name": "Kaleb Johnson",
