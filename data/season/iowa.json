@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-20T19:50:43Z",
+ "updated": "2026-12-20T20:00:46Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -3998,8 +3998,8 @@
        "FG": "0/1",
        "PCT": "0.0",
        "LONG": "0",
-       "XP": "1/1",
-       "PTS": "1"
+       "XP": "2/2",
+       "PTS": "2"
       }
      }
     }
@@ -4008,8 +4008,8 @@
     "kicking": {
      "FG": "29/34",
      "LONG": "57",
-     "XP": "23/27",
-     "PTS": "110"
+     "XP": "24/28",
+     "PTS": "111"
     },
     "defensive": {
      "TOT": "1",
