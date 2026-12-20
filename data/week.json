@@ -2,31 +2,9 @@
  "season": 2026,
  "week": 15,
  "seasonType": "regular",
- "updated": "2026-12-20T04:31:28Z",
+ "updated": "2026-12-20T04:41:30Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873126",
-   "kickoff": "2026-12-20T01:20Z",
-   "state": "in",
-   "detail": "0:23 - 4th",
-   "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
-   "venue": "Highmark Stadium, Orchard Park, NY",
-   "away": {
-    "abbr": "CHI",
-    "score": 28
-   },
-   "home": {
-    "abbr": "BUF",
-    "score": 34
-   }
-  },
   {
    "id": "401873125",
    "kickoff": "2026-12-19T22:00Z",
@@ -42,6 +20,23 @@
    "home": {
     "abbr": "PHI",
     "score": 17
+   }
+  },
+  {
+   "id": "401873126",
+   "kickoff": "2026-12-20T01:20Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "CBS",
+   "watch": [],
+   "venue": "Highmark Stadium, Orchard Park, NY",
+   "away": {
+    "abbr": "CHI",
+    "score": 28
+   },
+   "home": {
+    "abbr": "BUF",
+    "score": 34
    }
   },
   {
