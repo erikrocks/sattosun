@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "updated": "2026-12-20T18:40:13Z",
+ "updated": "2026-12-20T18:50:15Z",
  "source": "ESPN game summaries",
  "games": {
   "401873133": {
@@ -66,6 +66,20 @@
   "401873134": {
    "final": false,
    "players": {
+    "noah fant": {
+     "team": "NO",
+     "id": "4036131",
+     "cats": {
+      "receiving": {
+       "REC": "1",
+       "YDS": "4",
+       "AVG": "4.0",
+       "TD": "0",
+       "LONG": "4",
+       "TGTS": "1"
+      }
+     }
+    },
     "anthony nelson": {
      "team": "TB",
      "id": "3894856",
