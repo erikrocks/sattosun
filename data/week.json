@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 15,
  "seasonType": "regular",
- "updated": "2026-12-20T18:00:03Z",
+ "updated": "2026-12-20T18:10:05Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873133",
    "kickoff": "2026-12-20T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "10:57 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -30,8 +30,8 @@
   {
    "id": "401873131",
    "kickoff": "2026-12-20T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "11:09 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -52,8 +52,8 @@
   {
    "id": "401873130",
    "kickoff": "2026-12-20T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "11:12 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -64,7 +64,7 @@
    "venue": "MetLife Stadium, East Rutherford, NJ",
    "away": {
     "abbr": "CLE",
-    "score": 0
+    "score": 3
    },
    "home": {
     "abbr": "NYG",
@@ -74,8 +74,8 @@
   {
    "id": "401873128",
    "kickoff": "2026-12-20T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "13:25 - 1st",
    "network": "CBS",
    "watch": [
     {
@@ -96,8 +96,8 @@
   {
    "id": "401873134",
    "kickoff": "2026-12-20T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "13:37 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -118,8 +118,8 @@
   {
    "id": "401873127",
    "kickoff": "2026-12-20T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "11:06 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -140,8 +140,8 @@
   {
    "id": "401873129",
    "kickoff": "2026-12-20T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "12:11 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -162,8 +162,8 @@
   {
    "id": "401873132",
    "kickoff": "2026-12-20T18:00Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "12:45 - 1st",
    "network": "CBS",
    "watch": [
     {

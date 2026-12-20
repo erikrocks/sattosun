@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-20T18:00:03Z",
+ "updated": "2026-12-20T18:10:06Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -1931,12 +1931,32 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "BAL",
+     "opp": "PIT",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "10",
-     "SOLO": "3",
+     "TOT": "11",
+     "SOLO": "4",
      "SACKS": "0",
      "TFL": "0",
      "PD": "0",
@@ -1944,7 +1964,7 @@
      "TD": "0"
     }
    },
-   "gp": 8
+   "gp": 9
   },
   "kaden wetjen": {
    "name": "Kaden Wetjen",
