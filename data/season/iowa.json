@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-20T22:21:20Z",
+ "updated": "2026-12-20T22:31:22Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -1507,12 +1507,12 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "4",
-       "SOLO": "0",
+       "TOT": "5",
+       "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
+       "PD": "1",
+       "QB HTS": "1",
        "TD": "0"
       }
      }
@@ -1520,12 +1520,12 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "107",
-     "SOLO": "48",
+     "TOT": "108",
+     "SOLO": "49",
      "SACKS": "1",
      "TFL": "2",
-     "PD": "5",
-     "QB HTS": "1",
+     "PD": "6",
+     "QB HTS": "2",
      "TD": "0"
     }
    },
@@ -5051,7 +5051,7 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "2",
+       "TOT": "3",
        "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
@@ -5064,7 +5064,7 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "43",
+     "TOT": "44",
      "SOLO": "26",
      "SACKS": "0",
      "TFL": "0",
@@ -6438,8 +6438,8 @@
      "key": "dane belton",
      "name": "Dane Belton",
      "team": "NYJ",
-     "value": "107",
-     "line": "107 TOT · 48 SOLO · 2 TFL"
+     "value": "108",
+     "line": "108 TOT · 49 SOLO · 2 TFL"
     },
     {
      "key": "cooper dejean",
@@ -6541,8 +6541,8 @@
      "key": "dane belton",
      "name": "Dane Belton",
      "team": "NYJ",
-     "value": "5",
-     "line": "5 PD"
+     "value": "6",
+     "line": "6 PD"
     },
     {
      "key": "yahya black",
