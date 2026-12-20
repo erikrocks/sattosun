@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-20T02:10:51Z",
+ "updated": "2026-12-20T02:20:53Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -6023,6 +6023,40 @@
      "PD": "1",
      "QB HTS": "0",
      "TD": "0"
+    }
+   },
+   "gp": 1
+  },
+  "hayden large": {
+   "name": "Hayden Large",
+   "games": [
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "CHI",
+     "opp": "BUF",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "receiving": {
+       "REC": "1",
+       "YDS": "16",
+       "AVG": "16.0",
+       "TD": "0",
+       "LONG": "16",
+       "TGTS": "1"
+      }
+     }
+    }
+   ],
+   "totals": {
+    "receiving": {
+     "REC": "1",
+     "YDS": "16",
+     "TD": "0",
+     "LONG": "16",
+     "TGTS": "1"
     }
    },
    "gp": 1
