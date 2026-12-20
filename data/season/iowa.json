@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-20T21:01:02Z",
+ "updated": "2026-12-20T21:11:04Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -1496,11 +1496,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "NYJ",
+     "opp": "ARI",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "103",
+     "TOT": "104",
      "SOLO": "48",
      "SACKS": "1",
      "TFL": "2",
@@ -1509,7 +1529,7 @@
      "TD": "0"
     }
    },
-   "gp": 13
+   "gp": 14
   },
   "amani hooker": {
    "name": "Amani Hooker",
@@ -1981,7 +2001,7 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "2",
+       "TOT": "3",
        "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
@@ -1994,7 +2014,7 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "12",
+     "TOT": "13",
      "SOLO": "4",
      "SACKS": "0",
      "TFL": "0",
@@ -3998,8 +4018,8 @@
      "team": "WAS",
      "opp": "ATL",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "L 21-22",
+     "live": false,
      "cats": {
       "kicking": {
        "FG": "0/1",
@@ -4636,11 +4656,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "ARI",
+     "opp": "NYJ",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "10",
+     "TOT": "11",
      "SOLO": "5",
      "SACKS": "0",
      "TFL": "0",
@@ -4649,7 +4689,7 @@
      "TD": "0"
     }
    },
-   "gp": 8
+   "gp": 9
   },
   "chauncey golston": {
    "name": "Chauncey Golston",
@@ -6378,8 +6418,8 @@
      "key": "dane belton",
      "name": "Dane Belton",
      "team": "NYJ",
-     "value": "103",
-     "line": "103 TOT · 48 SOLO · 2 TFL"
+     "value": "104",
+     "line": "104 TOT · 48 SOLO · 2 TFL"
     },
     {
      "key": "cooper dejean",

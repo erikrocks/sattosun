@@ -2,58 +2,14 @@
  "season": 2026,
  "week": 15,
  "seasonType": "regular",
- "updated": "2026-12-20T21:01:01Z",
+ "updated": "2026-12-20T21:11:04Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873131",
-   "kickoff": "2026-12-20T18:00Z",
-   "state": "in",
-   "detail": "2:00 - 4th",
-   "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
-   "venue": "Nissan Stadium, Nashville, TN",
-   "away": {
-    "abbr": "IND",
-    "score": 14
-   },
-   "home": {
-    "abbr": "TEN",
-    "score": 20
-   }
-  },
-  {
-   "id": "401873130",
-   "kickoff": "2026-12-20T18:00Z",
-   "state": "in",
-   "detail": "End of 4th",
-   "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
-   "venue": "MetLife Stadium, East Rutherford, NJ",
-   "away": {
-    "abbr": "CLE",
-    "score": 13
-   },
-   "home": {
-    "abbr": "NYG",
-    "score": 21
-   }
-  },
   {
    "id": "401873128",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "0:27 - 4th",
+   "detail": "10:00 - OT",
    "network": "CBS",
    "watch": [
     {
@@ -64,7 +20,7 @@
    "venue": "Acrisure Stadium, Pittsburgh, PA",
    "away": {
     "abbr": "BAL",
-    "score": 10
+    "score": 13
    },
    "home": {
     "abbr": "PIT",
@@ -75,7 +31,7 @@
    "id": "401873134",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "3:05 - 4th",
+   "detail": "1:46 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -86,7 +42,7 @@
    "venue": "Raymond James Stadium, Tampa, FL",
    "away": {
     "abbr": "NO",
-    "score": 25
+    "score": 32
    },
    "home": {
     "abbr": "TB",
@@ -94,54 +50,10 @@
    }
   },
   {
-   "id": "401873127",
-   "kickoff": "2026-12-20T18:00Z",
-   "state": "in",
-   "detail": "0:05 - 4th",
-   "network": "Fox",
-   "watch": [
-    {
-     "name": "Fox",
-     "type": "TV"
-    }
-   ],
-   "venue": "Northwest Stadium, Landover, MD",
-   "away": {
-    "abbr": "ATL",
-    "score": 22
-   },
-   "home": {
-    "abbr": "WAS",
-    "score": 21
-   }
-  },
-  {
-   "id": "401873129",
-   "kickoff": "2026-12-20T18:00Z",
-   "state": "in",
-   "detail": "3:07 - 4th",
-   "network": "Fox",
-   "watch": [
-    {
-     "name": "Fox",
-     "type": "TV"
-    }
-   ],
-   "venue": "Bank of America Stadium, Charlotte, NC",
-   "away": {
-    "abbr": "CIN",
-    "score": 20
-   },
-   "home": {
-    "abbr": "CAR",
-    "score": 45
-   }
-  },
-  {
    "id": "401873132",
    "kickoff": "2026-12-20T18:00Z",
    "state": "in",
-   "detail": "4:18 - 4th",
+   "detail": "1:55 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -157,6 +69,28 @@
    "home": {
     "abbr": "HOU",
     "score": 10
+   }
+  },
+  {
+   "id": "401873135",
+   "kickoff": "2026-12-20T21:05Z",
+   "state": "in",
+   "detail": "13:14 - 1st",
+   "network": "Fox",
+   "watch": [
+    {
+     "name": "Fox",
+     "type": "TV"
+    }
+   ],
+   "venue": "State Farm Stadium, Glendale, AZ",
+   "away": {
+    "abbr": "NYJ",
+    "score": 0
+   },
+   "home": {
+    "abbr": "ARI",
+    "score": 0
    }
   },
   {
@@ -177,25 +111,71 @@
    }
   },
   {
-   "id": "401873135",
-   "kickoff": "2026-12-20T21:05Z",
-   "state": "pre",
-   "detail": "",
-   "network": "Fox",
-   "watch": [
-    {
-     "name": "Fox",
-     "type": "TV"
-    }
-   ],
-   "venue": "State Farm Stadium, Glendale, AZ",
+   "id": "401873131",
+   "kickoff": "2026-12-20T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "CBS",
+   "watch": [],
+   "venue": "Nissan Stadium, Nashville, TN",
    "away": {
-    "abbr": "NYJ",
-    "score": 0
+    "abbr": "IND",
+    "score": 14
    },
    "home": {
-    "abbr": "ARI",
-    "score": 0
+    "abbr": "TEN",
+    "score": 20
+   }
+  },
+  {
+   "id": "401873130",
+   "kickoff": "2026-12-20T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "CBS",
+   "watch": [],
+   "venue": "MetLife Stadium, East Rutherford, NJ",
+   "away": {
+    "abbr": "CLE",
+    "score": 13
+   },
+   "home": {
+    "abbr": "NYG",
+    "score": 21
+   }
+  },
+  {
+   "id": "401873127",
+   "kickoff": "2026-12-20T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "Northwest Stadium, Landover, MD",
+   "away": {
+    "abbr": "ATL",
+    "score": 22
+   },
+   "home": {
+    "abbr": "WAS",
+    "score": 21
+   }
+  },
+  {
+   "id": "401873129",
+   "kickoff": "2026-12-20T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "Bank of America Stadium, Charlotte, NC",
+   "away": {
+    "abbr": "CIN",
+    "score": 20
+   },
+   "home": {
+    "abbr": "CAR",
+    "score": 45
    }
   },
   {
