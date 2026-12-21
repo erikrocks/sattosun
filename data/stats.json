@@ -1,34 +1,9 @@
 {
  "season": 2026,
  "week": 15,
- "updated": "2026-12-21T00:31:47Z",
+ "updated": "2026-12-21T01:00:00Z",
  "source": "ESPN game summaries",
  "games": {
-  "401873137": {
-   "final": true,
-   "players": {
-    "riley moss": {
-     "team": "DEN",
-     "id": "4382401",
-     "cats": {
-      "defensive": {
-       "TOT": "4",
-       "SOLO": "2",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "1",
-       "QB HTS": "0",
-       "TD": "0"
-      },
-      "interceptions": {
-       "INT": "1",
-       "YDS": "7",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
   "401873133": {
    "final": true,
    "players": {
@@ -243,6 +218,31 @@
        "TFL": "0",
        "PD": "0",
        "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873137": {
+   "final": true,
+   "players": {
+    "riley moss": {
+     "team": "DEN",
+     "id": "4382401",
+     "cats": {
+      "defensive": {
+       "TOT": "4",
+       "SOLO": "2",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "1",
+       "QB HTS": "0",
+       "TD": "0"
+      },
+      "interceptions": {
+       "INT": "1",
+       "YDS": "7",
        "TD": "0"
       }
      }
