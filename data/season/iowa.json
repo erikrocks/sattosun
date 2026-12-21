@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-21T03:10:57Z",
+ "updated": "2026-12-21T03:20:59Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -1059,23 +1059,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "3",
+       "REC": "4",
        "YDS": "13",
-       "AVG": "4.3",
+       "AVG": "3.3",
        "TD": "0",
        "LONG": "6",
-       "TGTS": "6"
+       "TGTS": "7"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "52",
+     "REC": "53",
      "YDS": "585",
      "TD": "4",
      "LONG": "47",
-     "TGTS": "81"
+     "TGTS": "82"
     },
     "rushing": {
      "CAR": "1",
@@ -6421,7 +6421,7 @@
      "name": "Sam LaPorta",
      "team": "DET",
      "value": "585",
-     "line": "52 REC · 585 YDS · 4 TD"
+     "line": "53 REC · 585 YDS · 4 TD"
     },
     {
      "key": "tj hockenson",
