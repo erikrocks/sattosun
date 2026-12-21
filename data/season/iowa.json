@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-21T02:40:51Z",
+ "updated": "2026-12-21T02:50:53Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -3774,23 +3774,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "1",
-       "YDS": "1",
-       "AVG": "1.0",
+       "REC": "2",
+       "YDS": "12",
+       "AVG": "6.0",
        "TD": "0",
-       "LONG": "1",
-       "TGTS": "2"
+       "LONG": "11",
+       "TGTS": "3"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "56",
-     "YDS": "573",
+     "REC": "57",
+     "YDS": "584",
      "TD": "4",
      "LONG": "28",
-     "TGTS": "71"
+     "TGTS": "72"
     },
     "defensive": {
      "TOT": "3",
@@ -6417,18 +6417,18 @@
      "line": "59 REC · 762 YDS · 11 TD"
     },
     {
+     "key": "tj hockenson",
+     "name": "T.J. Hockenson",
+     "team": "MIN",
+     "value": "584",
+     "line": "57 REC · 584 YDS · 4 TD"
+    },
+    {
      "key": "sam laporta",
      "name": "Sam LaPorta",
      "team": "DET",
      "value": "579",
      "line": "51 REC · 579 YDS · 4 TD"
-    },
-    {
-     "key": "tj hockenson",
-     "name": "T.J. Hockenson",
-     "team": "MIN",
-     "value": "573",
-     "line": "56 REC · 573 YDS · 4 TD"
     },
     {
      "key": "noah fant",
