@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-21T02:30:50Z",
+ "updated": "2026-12-21T02:40:51Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -3774,23 +3774,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "0",
-       "YDS": "0",
-       "AVG": "0.0",
+       "REC": "1",
+       "YDS": "1",
+       "AVG": "1.0",
        "TD": "0",
-       "LONG": "0",
-       "TGTS": "1"
+       "LONG": "1",
+       "TGTS": "2"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "55",
-     "YDS": "572",
+     "REC": "56",
+     "YDS": "573",
      "TD": "4",
      "LONG": "28",
-     "TGTS": "70"
+     "TGTS": "71"
     },
     "defensive": {
      "TOT": "3",
@@ -6427,8 +6427,8 @@
      "key": "tj hockenson",
      "name": "T.J. Hockenson",
      "team": "MIN",
-     "value": "572",
-     "line": "55 REC · 572 YDS · 4 TD"
+     "value": "573",
+     "line": "56 REC · 573 YDS · 4 TD"
     },
     {
      "key": "noah fant",
