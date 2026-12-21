@@ -1,11 +1,11 @@
 {
  "season": 2026,
  "week": 15,
- "updated": "2026-12-21T04:11:09Z",
+ "updated": "2026-12-21T04:21:11Z",
  "source": "ESPN game summaries",
  "games": {
   "401873138": {
-   "final": false,
+   "final": true,
    "players": {
     "sam laporta": {
      "team": "DET",
@@ -26,12 +26,12 @@
      "id": "4036133",
      "cats": {
       "receiving": {
-       "REC": "5",
-       "YDS": "29",
-       "AVG": "5.8",
+       "REC": "6",
+       "YDS": "32",
+       "AVG": "5.3",
        "TD": "1",
        "LONG": "11",
-       "TGTS": "6"
+       "TGTS": "8"
       }
      }
     }
