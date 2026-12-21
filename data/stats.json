@@ -1,42 +1,9 @@
 {
  "season": 2026,
  "week": 15,
- "updated": "2026-12-21T04:21:11Z",
+ "updated": "2026-12-21T04:31:40Z",
  "source": "ESPN game summaries",
  "games": {
-  "401873138": {
-   "final": true,
-   "players": {
-    "sam laporta": {
-     "team": "DET",
-     "id": "4430027",
-     "cats": {
-      "receiving": {
-       "REC": "5",
-       "YDS": "13",
-       "AVG": "2.6",
-       "TD": "0",
-       "LONG": "6",
-       "TGTS": "8"
-      }
-     }
-    },
-    "tj hockenson": {
-     "team": "MIN",
-     "id": "4036133",
-     "cats": {
-      "receiving": {
-       "REC": "6",
-       "YDS": "32",
-       "AVG": "5.3",
-       "TD": "1",
-       "LONG": "11",
-       "TGTS": "8"
-      }
-     }
-    }
-   }
-  },
   "401873133": {
    "final": true,
    "players": {
@@ -285,6 +252,39 @@
   "401873136": {
    "final": true,
    "players": {}
+  },
+  "401873138": {
+   "final": true,
+   "players": {
+    "sam laporta": {
+     "team": "DET",
+     "id": "4430027",
+     "cats": {
+      "receiving": {
+       "REC": "5",
+       "YDS": "13",
+       "AVG": "2.6",
+       "TD": "0",
+       "LONG": "6",
+       "TGTS": "8"
+      }
+     }
+    },
+    "tj hockenson": {
+     "team": "MIN",
+     "id": "4036133",
+     "cats": {
+      "receiving": {
+       "REC": "6",
+       "YDS": "32",
+       "AVG": "5.3",
+       "TD": "1",
+       "LONG": "11",
+       "TGTS": "8"
+      }
+     }
+    }
+   }
   },
   "401873124": {
    "final": true,
