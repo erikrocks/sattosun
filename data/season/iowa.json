@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-21T00:21:45Z",
+ "updated": "2026-12-21T00:31:47Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -5047,16 +5047,21 @@
      "team": "DEN",
      "opp": "LV",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "W 31-30",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "4",
        "SOLO": "2",
        "SACKS": "0",
        "TFL": "0",
-       "PD": "0",
+       "PD": "1",
        "QB HTS": "0",
+       "TD": "0"
+      },
+      "interceptions": {
+       "INT": "1",
+       "YDS": "7",
        "TD": "0"
       }
      }
@@ -5068,13 +5073,13 @@
      "SOLO": "27",
      "SACKS": "0",
      "TFL": "0",
-     "PD": "11",
+     "PD": "12",
      "QB HTS": "0",
      "TD": "0"
     },
     "interceptions": {
-     "INT": "1",
-     "YDS": "3",
+     "INT": "2",
+     "YDS": "10",
      "TD": "0"
     },
     "fumbles": {
@@ -6527,8 +6532,8 @@
      "key": "riley moss",
      "name": "Riley Moss",
      "team": "DEN",
-     "value": "11",
-     "line": "11 PD"
+     "value": "12",
+     "line": "12 PD"
     },
     {
      "key": "cooper dejean",
@@ -6565,16 +6570,16 @@
      "line": "5 INT · 0 TD"
     },
     {
-     "key": "cooper dejean",
-     "name": "Cooper DeJean",
-     "team": "PHI",
-     "value": "1",
-     "line": "1 INT · 0 TD"
-    },
-    {
      "key": "riley moss",
      "name": "Riley Moss",
      "team": "DEN",
+     "value": "2",
+     "line": "2 INT · 0 TD"
+    },
+    {
+     "key": "cooper dejean",
+     "name": "Cooper DeJean",
+     "team": "PHI",
      "value": "1",
      "line": "1 INT · 0 TD"
     },
