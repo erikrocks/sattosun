@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-21T03:51:05Z",
+ "updated": "2026-12-21T04:01:07Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -1059,23 +1059,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "4",
+       "REC": "5",
        "YDS": "13",
-       "AVG": "3.3",
+       "AVG": "2.6",
        "TD": "0",
        "LONG": "6",
-       "TGTS": "7"
+       "TGTS": "8"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "53",
+     "REC": "54",
      "YDS": "585",
      "TD": "4",
      "LONG": "47",
-     "TGTS": "82"
+     "TGTS": "83"
     },
     "rushing": {
      "CAR": "1",
@@ -3774,23 +3774,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "2",
-       "YDS": "12",
-       "AVG": "6.0",
+       "REC": "4",
+       "YDS": "28",
+       "AVG": "7.0",
        "TD": "0",
        "LONG": "11",
-       "TGTS": "3"
+       "TGTS": "5"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "57",
-     "YDS": "584",
+     "REC": "59",
+     "YDS": "600",
      "TD": "4",
      "LONG": "28",
-     "TGTS": "72"
+     "TGTS": "74"
     },
     "defensive": {
      "TOT": "3",
@@ -6417,18 +6417,18 @@
      "line": "59 REC · 762 YDS · 11 TD"
     },
     {
+     "key": "tj hockenson",
+     "name": "T.J. Hockenson",
+     "team": "MIN",
+     "value": "600",
+     "line": "59 REC · 600 YDS · 4 TD"
+    },
+    {
      "key": "sam laporta",
      "name": "Sam LaPorta",
      "team": "DET",
      "value": "585",
-     "line": "53 REC · 585 YDS · 4 TD"
-    },
-    {
-     "key": "tj hockenson",
-     "name": "T.J. Hockenson",
-     "team": "MIN",
-     "value": "584",
-     "line": "57 REC · 584 YDS · 4 TD"
+     "line": "54 REC · 585 YDS · 4 TD"
     },
     {
      "key": "noah fant",

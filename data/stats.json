@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "updated": "2026-12-21T03:51:05Z",
+ "updated": "2026-12-21T04:01:07Z",
  "source": "ESPN game summaries",
  "games": {
   "401873138": {
@@ -12,12 +12,12 @@
      "id": "4430027",
      "cats": {
       "receiving": {
-       "REC": "4",
+       "REC": "5",
        "YDS": "13",
-       "AVG": "3.3",
+       "AVG": "2.6",
        "TD": "0",
        "LONG": "6",
-       "TGTS": "7"
+       "TGTS": "8"
       }
      }
     },
@@ -26,12 +26,12 @@
      "id": "4036133",
      "cats": {
       "receiving": {
-       "REC": "2",
-       "YDS": "12",
-       "AVG": "6.0",
+       "REC": "4",
+       "YDS": "28",
+       "AVG": "7.0",
        "TD": "0",
        "LONG": "11",
-       "TGTS": "3"
+       "TGTS": "5"
       }
      }
     }
