@@ -2,21 +2,16 @@
  "season": 2026,
  "week": 15,
  "seasonType": "regular",
- "updated": "2026-12-21T00:11:43Z",
+ "updated": "2026-12-21T00:21:45Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873135",
    "kickoff": "2026-12-20T21:05Z",
-   "state": "in",
-   "detail": "0:21 - 4th",
+   "state": "post",
+   "detail": "Final",
    "network": "Fox",
-   "watch": [
-    {
-     "name": "Fox",
-     "type": "TV"
-    }
-   ],
+   "watch": [],
    "venue": "State Farm Stadium, Glendale, AZ",
    "away": {
     "abbr": "NYJ",
@@ -31,7 +26,7 @@
    "id": "401873137",
    "kickoff": "2026-12-20T21:25Z",
    "state": "in",
-   "detail": "4:26 - 4th",
+   "detail": "0:40 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -42,7 +37,7 @@
    "venue": "Allegiant Stadium, Las Vegas, NV",
    "away": {
     "abbr": "DEN",
-    "score": 24
+    "score": 30
    },
    "home": {
     "abbr": "LV",
@@ -52,15 +47,10 @@
   {
    "id": "401873136",
    "kickoff": "2026-12-20T21:25Z",
-   "state": "in",
-   "detail": "2:59 - 4th",
+   "state": "post",
+   "detail": "Final",
    "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
+   "watch": [],
    "venue": "SoFi Stadium, Inglewood, CA",
    "away": {
     "abbr": "DAL",
