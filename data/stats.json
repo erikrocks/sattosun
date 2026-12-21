@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "updated": "2026-12-21T01:30:39Z",
+ "updated": "2026-12-21T01:40:40Z",
  "source": "ESPN game summaries",
  "games": {
   "401873138": {
@@ -17,6 +17,20 @@
        "AVG": "4.0",
        "TD": "0",
        "LONG": "4",
+       "TGTS": "1"
+      }
+     }
+    },
+    "tj hockenson": {
+     "team": "MIN",
+     "id": "4036133",
+     "cats": {
+      "receiving": {
+       "REC": "0",
+       "YDS": "0",
+       "AVG": "0.0",
+       "TD": "0",
+       "LONG": "0",
        "TGTS": "1"
       }
      }

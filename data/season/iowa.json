@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-21T01:30:39Z",
+ "updated": "2026-12-21T01:40:40Z",
  "through": "Week 15",
  "players": {
   "george kittle": {
@@ -3763,6 +3763,25 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-15",
+     "label": "Week 15",
+     "team": "MIN",
+     "opp": "DET",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "receiving": {
+       "REC": "0",
+       "YDS": "0",
+       "AVG": "0.0",
+       "TD": "0",
+       "LONG": "0",
+       "TGTS": "1"
+      }
+     }
     }
    ],
    "totals": {
@@ -3771,7 +3790,7 @@
      "YDS": "572",
      "TD": "4",
      "LONG": "28",
-     "TGTS": "69"
+     "TGTS": "70"
     },
     "defensive": {
      "TOT": "3",
@@ -3783,7 +3802,7 @@
      "TD": "0"
     }
    },
-   "gp": 12
+   "gp": 13
   },
   "drew stevens": {
    "name": "Drew Stevens",
