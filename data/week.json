@@ -2,26 +2,9 @@
  "season": 2026,
  "week": 15,
  "seasonType": "regular",
- "updated": "2026-12-22T04:25:51Z",
+ "updated": "2026-12-22T17:58:00Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873139",
-   "kickoff": "2026-12-22T01:15Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "ESPN",
-   "watch": [],
-   "venue": "Arrowhead Stadium, Kansas City, MO",
-   "away": {
-    "abbr": "NE",
-    "score": 23
-   },
-   "home": {
-    "abbr": "KC",
-    "score": 20
-   }
-  },
   {
    "id": "401873124",
    "kickoff": "2026-12-18T01:15Z",
@@ -275,6 +258,23 @@
    "home": {
     "abbr": "MIN",
     "score": 24
+   }
+  },
+  {
+   "id": "401873139",
+   "kickoff": "2026-12-22T01:15Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "ESPN",
+   "watch": [],
+   "venue": "Arrowhead Stadium, Kansas City, MO",
+   "away": {
+    "abbr": "NE",
+    "score": 23
+   },
+   "home": {
+    "abbr": "KC",
+    "score": 20
    }
   }
  ],
