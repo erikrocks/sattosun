@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 15,
  "seasonType": "regular",
- "updated": "2026-12-22T01:45:09Z",
+ "updated": "2026-12-22T01:55:11Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873139",
    "kickoff": "2026-12-22T01:15Z",
    "state": "in",
-   "detail": "4:03 - 1st",
+   "detail": "13:28 - 2nd",
    "network": "ESPN",
    "watch": [
     {
@@ -24,7 +24,7 @@
    "venue": "Arrowhead Stadium, Kansas City, MO",
    "away": {
     "abbr": "NE",
-    "score": 7
+    "score": 10
    },
    "home": {
     "abbr": "KC",
