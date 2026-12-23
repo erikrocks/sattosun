@@ -1,6 +1,6 @@
 {
  "school": "iowa",
- "updated": "2026-12-22T17:58:08Z",
+ "updated": "2026-12-23T17:53:45Z",
  "source": "Sleeper API + ESPN rosters",
  "players": [
   {
@@ -269,7 +269,7 @@
    "pos": "DL",
    "num": 90,
    "status": "Active",
-   "injury": null,
+   "injury": "Questionable",
    "college": "Iowa",
    "espn_id": "4686906",
    "draft": {
@@ -307,7 +307,7 @@
    "pos": "DB",
    "num": 26,
    "status": "Active",
-   "injury": "Out",
+   "injury": "Questionable",
    "college": "Iowa",
    "espn_id": "4360502",
    "draft": null,
@@ -387,7 +387,7 @@
    "pos": "TE",
    "num": 87,
    "status": "Active",
-   "injury": null,
+   "injury": "Questionable",
    "college": "Iowa",
    "espn_id": "4036133",
    "draft": {
@@ -482,7 +482,7 @@
    "pos": "DT",
    "num": 96,
    "status": "Active",
-   "injury": "Out",
+   "injury": null,
    "college": "Iowa",
    "espn_id": "4039485",
    "draft": null,
@@ -567,7 +567,7 @@
    "pos": "WR",
    "num": 10,
    "status": "Active",
-   "injury": "Out",
+   "injury": null,
    "college": "Iowa",
    "espn_id": "5081338",
    "draft": {
@@ -732,8 +732,8 @@
    "team": "TB",
    "pos": "T",
    "num": 78,
-   "status": "Active",
-   "injury": "Questionable",
+   "status": "Reserve",
+   "injury": null,
    "college": "Iowa",
    "espn_id": "4240589",
    "draft": {

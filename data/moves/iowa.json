@@ -1,7 +1,15 @@
 {
  "school": "iowa",
- "updated": "2026-12-22T17:58:08Z",
+ "updated": "2026-12-23T17:53:45Z",
  "moves": [
+  {
+   "date": "2026-12-23",
+   "name": "Tristan Wirfs",
+   "team": "TB",
+   "pos": "T",
+   "type": "status",
+   "text": "Placed on the reserve list"
+  },
   {
    "date": "2026-12-22",
    "name": "Drew Stevens",
