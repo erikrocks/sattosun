@@ -1,6 +1,6 @@
 {
  "school": "iowa",
- "updated": "2026-12-23T17:53:45Z",
+ "updated": "2026-12-24T17:43:20Z",
  "source": "Sleeper API + ESPN rosters",
  "players": [
   {
@@ -307,7 +307,7 @@
    "pos": "DB",
    "num": 26,
    "status": "Active",
-   "injury": "Questionable",
+   "injury": null,
    "college": "Iowa",
    "espn_id": "4360502",
    "draft": null,
@@ -387,7 +387,7 @@
    "pos": "TE",
    "num": 87,
    "status": "Active",
-   "injury": "Questionable",
+   "injury": null,
    "college": "Iowa",
    "espn_id": "4036133",
    "draft": {

@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-24T09:53:37Z",
+ "updated": "2026-12-24T17:43:24Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -14050,6 +14050,24 @@
  ],
  "news": [
   {
+   "headline": "Cotton Bowl Hawkeye Huddle Pep Rally Set For January 1 in Arlington",
+   "url": "https://hawkeyesports.com/news/2026/12/24/cotton-bowl-hawkeye-huddle-pep-rally-set-for-january-1-in-arlington",
+   "published": "2026-12-24T16:25:55Z",
+   "source": "Hawkeye Sports"
+  },
+  {
+   "headline": "Kirk Ferentz is the gift that keeps on giving for Iowa football fans",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQUZvUEtJZjBzTWZzdnpqQXpqWmtGZzV2YTN0OVRHV0wwZVdKbHR0cExMYlZLWjZLZ1MtcXdWSHNFemJlTmNNYWQ2U2k2emM3bnU2Q1lBR1RkeFVjZndXbVJRd0xkbkRyVnMzeTMwT1BUV2gwQ1lLWnBydkpTanNsbnp3bnlMeEdwOUZnVjhsY0lqRURxUW13SlNrbzE?oc=5",
+   "published": "2026-12-24T12:45:22Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "Iowa football's win vs. Tennessee topped CFP's first-round TV ratings",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONHRZS29Va3NiUDlZR0JtRk5iVzBpNDVXQlphYjN6eE81MzRHd1R3Uno2QllxMFY5VkdIVjdnU3p6cC01blJKX0dkV1g0SE4yNG11QmZYZXdHRnpvMTItMHl1SGFiUlRUTmI4aF9TVFRfNDRXWDRyY1pfekYzODNJZWlEMjV2SzJGejcyVmFkY1RGWVVUQzZIekhXOHVFQQ?oc=5",
+   "published": "2026-12-24T11:15:18Z",
+   "source": "Yahoo Sports"
+  },
+  {
    "headline": "No. 11 Iowa football to get back into a schedule following CFP first round win",
    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNcVN1dVkyZWpCRFVhRFc0b2h4ek9uWlNoaDZIU1Z6V3FycTJpVkU4SEtGczZmWFJUZUROTXlBZTZxVGNURXROSjhqRXVFcmJTOHU4RHFCTC1xaTk0enZLT1hZang3Q0VDMzRuZ0w3ZVVRVmxaekxaYm04amFEYjZHNXN6aHR1emN6bUNqcmFnZGF5TmZ5MjRZQjF5LWVXMmpmN04zalJ3SzdOOE95eTM2Mm1ZQktzZDZwS2tQTnl6X1NFdlN2cmg1YVhDemhXRlhqbEMxNml2dTFzS0tVSXJNd1h1VEczOTUzRmFxSHgzSE9Lc2hwamdxSXZMRzU0eUxSTlZTdWxGWTdfUWFwOExZeg?oc=5",
    "published": "2026-12-23T22:29:25Z",
@@ -14104,16 +14122,10 @@
    "source": "Hawk Central"
   },
   {
-   "headline": "Iowa Football Transfer Portal Tracker: Every entrant and commitment for the Hawkeyes in the 2027 window",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDVHcGNwNkdEOW1TMnNYUmI4Y3g5QkhMYm5xT0lCTEdxM2V6SWtIa3dmZmlzSjdEYnJkNUotZFdpSzFiUVROdnFjWXpiVlNuOGszMEpjbWJkSEhGQWhkT01yNHRlZTA3MGVlWW91VVVzTnROcDBZZi1WYlpTYmJQYkpGNzM5RnBJOE9FQlF0Z3l6dkVud09sRS0zbnZmOHlfLWJBbF9n?oc=5",
-   "published": "2026-12-23T05:41:00Z",
-   "source": "Yahoo Sports"
-  },
-  {
-   "headline": "Another Iowa football star announces 2027 return",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeUlLbGJndE95Zml6eXZwMDVhT2ZtbHJMY3F5alczRk1adzRpX2p2Y3lwSHljbUJfODZZTDV4VXNLS0tvX083YjNKRi15UllJWExzZVVGODdfSHloeHRSTkMyWFhxcjBLN1prMU1TX1dtV09TbW1WN2UwdHZxS0syVXVrdzRVN2kxTlU5TC1vLWxTZDh2Qll0VlV3emVWc292VWR3Vg?oc=5",
-   "published": "2026-12-23T02:31:00Z",
-   "source": "Yahoo Sports"
+   "headline": "Hank Brown had to fight to become Iowa’s QB1. Now he’s a College Football Playoff hero - The Athletic",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQmthbUYyT2JGTGk1bHEzMzYzWm9kWngydVF4T2tjbkN3dGpJUmdDUHZQNkVUbm4zb19Xb1RSNFB4alB2bHBuS01aeGRucTBpVkdlVGRQRVBiVUZUbGZSU19TNk1vbE5jckFEblVXMGxoaktQWVFtSTgtcFZueW1ZdkFfaElPOUVxeTR6UQ?oc=5",
+   "published": "2026-12-23T11:00:23Z",
+   "source": "The New York Times"
   },
   {
    "headline": "Hawkeyes Turn Attention to Notre Dame in 2027 CFP Quarterfinal at the 91st Goodyear Cotton Bowl Classic",
@@ -14128,6 +14140,12 @@
    "source": "Iowa Hawkeyes Athletics"
   },
   {
+   "headline": "Iowa Football QB Hank Brown Doesn't Want Tennessee WR Braylon Staley Defined by One Play",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMnRXUzQ4Y0p3ZlBfaURlV0JxOFNaN015VGRmekltQ3pIdThpcTVNTW50OGhlVjZCSXVobXJnaDZicVZXSlBNbzhnNHVTNmhfSUVOeTRTZHJpUjA5aTVfdFZkOXJhUjRtWDBlLWJidmtZMW1LMnVZcWU0R0tPTm9pTW1RT3ZIaklNTmZROXFpZXkxRXBUUVF6TXU4MEJRZVZnSW1WXw?oc=5",
+   "published": "2026-12-22T21:25:00Z",
+   "source": "Sports Illustrated"
+  },
+  {
    "headline": "Vonnahme, Buffington become first to announce intentions to return to Iowa football in 2027",
    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQaEhJNWR1YmYyWW9OZ2U4NG1weG9qemcyX2dNSlZlOFpWTG5UZDdZQ2pRaHlvMEZISnpLanRmNjZwMjJadFJGb3VvRTkxUHVZWDdWaDRNT3hibVdzMEkzX2o5cVN3RWpqdkhTUXY5S2RhVk1fcmFISEhVcElKNXh2aVMtdGhuUGN0M29UZFZ1SUhSTGRUUFBFSW9mV1FmRmRJNWhSbXVBNFM5am9tZ1JpQXNfWFpzWUFIVEJNeFczQkxGSk51czJwNVpCNHVidGhoWGNZakdWVU5RclNzWTZGcndqMm42OUlnOWM0OS1fZ0I5NkE5NUhoalBwMFhZSk4zaTN5T3U1OXNiOUYzZUJ2NXdiWGJCRzlXazJEWFRUN3dBZw?oc=5",
    "published": "2026-12-22T21:05:00Z",
@@ -14137,12 +14155,6 @@
    "headline": "Upset-Minded Hawkeyes: 3 Ways Iowa Football Can Hurt Notre Dame in the CFP",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbjUtT2dvRG92ZlpoSk9kWk9URklESy1GSFNjNDBKcFVoMnpRMjVpODlWTzdKNllKMWVqU0x6WUdreGFsOVc1cHdwbVIyYmFIVnNxYnJxbkJVME55YnVLSFZjcUZzTDRZNC1iQ1gwc2pWUHY2bE9COEpSVmRxR1RpcmlVdzZPbmY4TlozSjhvYw?oc=5",
    "published": "2026-12-22T20:25:00Z",
-   "source": "Sports Illustrated"
-  },
-  {
-   "headline": "5 Things Iowa Football Must Clean Up To Play Spoiler Against Notre Dame",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMlU4bHdTZDFPb1E2VjA0ZEl6TF9GNkZuZkxUVS1HSFdLTVNMVnlvX1VOaXlnSnM4aWgxZ2FkcUoybXNZNTI3dU05SUZZcDJTQTRpbXh2MVpNTUZkTUxqckdfRGlCT0V6YXQ4TGhCNUc3MGxUQjJFN1JoVGRCczVhV0lDYTBPMFZweHFlRnVLNjg3d0tC?oc=5",
-   "published": "2026-12-22T16:00:01Z",
    "source": "Sports Illustrated"
   },
   {
@@ -14180,18 +14192,6 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOHlqdkZBVmF4X0daTmRQc2VmeEZzWmV6TlAxZEQ2c0FEV1lVbzFEaGdsZlkwdFljVXo1RzBIdVZ4MWI2alBvOWZMTGplU1R4cjhKS1NRWVhUT0VZWXNLVHRXbVZkNWY2alVabGttUElvSEdobEFhYnVBejVSZml2WjkzSGxnaGdwR2FSZlRXeTJLNTM5N0plZTJsRkhCZVN3YmxpZ3lLMDdhU1I0d2wzMnVHQzV1eVN3MmU4cURmV1ZiU0ZnZVpRR3FBVG9qLTlPdGdLNTZfUmQ5TmxYY1lj?oc=5",
    "published": "2026-12-21T17:25:00Z",
    "source": "azcentral.com and The Arizona Republic"
-  },
-  {
-   "headline": "Hawkeyes Football: Wound Up &#038; Rewind Iowa Stifles Tennessee 25-24",
-   "url": "https://www.blackheartgoldpants.com/football/74016/hawkeyes-football-wound-up-rewind-iowa-stifles-tennessee-25-24-hank-brown-tony-diaz-lj-phillips-cam-buffington",
-   "published": "2026-12-21T12:00:00Z",
-   "source": "Black Heart Gold Pants"
-  },
-  {
-   "headline": "Hawkeyes Football: Wound Up & Rewind Iowa Stifles Tennessee 25-24",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSXc3Q1hOZVZiYjBMTFJZNEljaGNPTThiTzl4NVh1eHo5RUw4bzFFOG11b2pldUhrdFlJZ2QzVXFXZ1lab1pMU0VJdWVPN25mVng4cW5jYXY3N3hmSnVqd01VUWNpVVZ5anhSOVFhcElSRkhoZmdSNENOZ3Q5NURadVQ0Y3M0eF9DN0o0Yjc0UDlsbFBHYW56dGhORlJjZnJBWmd2WDBBRzNQWGJ6a3JzQmRRZUJVZUxoc09YOWgzZzBXMFpja3IyRVhhbGhsVHd2ZHBPcURlRUtPRUlCczZaZ3BnV3VIajdpRExvenpHR3Q3Tmc?oc=5",
-   "published": "2026-12-21T12:00:00Z",
-   "source": "Black Heart Gold Pants"
   }
  ],
  "rooting": null,
