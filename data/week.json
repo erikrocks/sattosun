@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-25T01:55:10Z",
+ "updated": "2026-12-25T02:05:12Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873140",
    "kickoff": "2026-12-25T01:15Z",
    "state": "in",
-   "detail": "12:56 - 2nd",
+   "detail": "8:36 - 2nd",
    "network": "Prime Video",
    "watch": [
     {
@@ -24,7 +24,7 @@
    },
    "home": {
     "abbr": "PHI",
-    "score": 0
+    "score": 7
    }
   },
   {
