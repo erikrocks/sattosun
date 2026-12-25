@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-25T02:55:23Z",
+ "updated": "2026-12-25T03:05:25Z",
  "source": "ESPN game summaries",
  "games": {
   "401873140": {
@@ -12,7 +12,7 @@
      "id": "4682618",
      "cats": {
       "defensive": {
-       "TOT": "5",
+       "TOT": "6",
        "SOLO": "3",
        "SACKS": "0",
        "TFL": "0",
