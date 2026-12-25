@@ -2,21 +2,16 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-25T21:11:06Z",
+ "updated": "2026-12-25T21:21:08Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873141",
    "kickoff": "2026-12-25T18:00Z",
-   "state": "in",
-   "detail": "0:32 - 4th",
+   "state": "post",
+   "detail": "Final",
    "network": "Netflix",
-   "watch": [
-    {
-     "name": "Netflix",
-     "type": "Streaming"
-    }
-   ],
+   "watch": [],
    "venue": "Soldier Field, Chicago, IL",
    "away": {
     "abbr": "GB",

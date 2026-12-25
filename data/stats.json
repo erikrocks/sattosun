@@ -1,11 +1,11 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-25T21:11:06Z",
+ "updated": "2026-12-25T21:21:08Z",
  "source": "ESPN game summaries",
  "games": {
   "401873141": {
-   "final": false,
+   "final": true,
    "players": {
     "lukas van ness": {
      "team": "GB",
