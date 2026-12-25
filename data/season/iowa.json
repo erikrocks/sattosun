@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-25T21:41:12Z",
+ "updated": "2026-12-25T21:51:13Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -1827,11 +1827,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-16",
+     "label": "Week 16",
+     "team": "BUF",
+     "opp": "DEN",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "73",
+     "TOT": "74",
      "SOLO": "46",
      "SACKS": "0",
      "TFL": "2",
@@ -1845,7 +1865,7 @@
      "TD": "0"
     }
    },
-   "gp": 13
+   "gp": 14
   },
   "jay higgins": {
    "name": "Jay Higgins IV",
@@ -6643,8 +6663,8 @@
      "key": "amani hooker",
      "name": "Amani Hooker",
      "team": "BUF",
-     "value": "73",
-     "line": "73 TOT · 46 SOLO · 2 TFL"
+     "value": "74",
+     "line": "74 TOT · 46 SOLO · 2 TFL"
     },
     {
      "key": "jack campbell",

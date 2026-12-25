@@ -2,9 +2,31 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-25T21:41:12Z",
+ "updated": "2026-12-25T21:51:13Z",
  "source": "ESPN scoreboard",
  "games": [
+  {
+   "id": "401873142",
+   "kickoff": "2026-12-25T21:30Z",
+   "state": "in",
+   "detail": "8:50 - 1st",
+   "network": "Netflix",
+   "watch": [
+    {
+     "name": "Netflix",
+     "type": "Streaming"
+    }
+   ],
+   "venue": "Empower Field at Mile High, Denver, CO",
+   "away": {
+    "abbr": "BUF",
+    "score": 0
+   },
+   "home": {
+    "abbr": "DEN",
+    "score": 3
+   }
+  },
   {
    "id": "401873141",
    "kickoff": "2026-12-25T18:00Z",
@@ -20,28 +42,6 @@
    "home": {
     "abbr": "CHI",
     "score": 21
-   }
-  },
-  {
-   "id": "401873142",
-   "kickoff": "2026-12-25T21:30Z",
-   "state": "in",
-   "detail": "15:00 - 1st",
-   "network": "Netflix",
-   "watch": [
-    {
-     "name": "Netflix",
-     "type": "Streaming"
-    }
-   ],
-   "venue": "Empower Field at Mile High, Denver, CO",
-   "away": {
-    "abbr": "BUF",
-    "score": 0
-   },
-   "home": {
-    "abbr": "DEN",
-    "score": 0
    }
   },
   {
