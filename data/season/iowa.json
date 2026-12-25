@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-25T22:51:24Z",
+ "updated": "2026-12-25T23:01:26Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -1838,7 +1838,7 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "2",
+       "TOT": "1",
        "SOLO": "0",
        "SACKS": "0",
        "TFL": "0",
@@ -1851,7 +1851,7 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "75",
+     "TOT": "74",
      "SOLO": "46",
      "SACKS": "0",
      "TFL": "2",
@@ -6683,8 +6683,8 @@
      "key": "amani hooker",
      "name": "Amani Hooker",
      "team": "BUF",
-     "value": "75",
-     "line": "75 TOT · 46 SOLO · 2 TFL"
+     "value": "74",
+     "line": "74 TOT · 46 SOLO · 2 TFL"
     },
     {
      "key": "jack campbell",
