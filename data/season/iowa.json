@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-25T22:41:22Z",
+ "updated": "2026-12-25T22:51:24Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -1838,7 +1838,7 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "1",
+       "TOT": "2",
        "SOLO": "0",
        "SACKS": "0",
        "TFL": "0",
@@ -1851,7 +1851,7 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "74",
+     "TOT": "75",
      "SOLO": "46",
      "SACKS": "0",
      "TFL": "2",
@@ -5257,7 +5257,7 @@
        "SOLO": "2",
        "SACKS": "0",
        "TFL": "0",
-       "PD": "0",
+       "PD": "1",
        "QB HTS": "0",
        "TD": "0"
       }
@@ -5270,7 +5270,7 @@
      "SOLO": "29",
      "SACKS": "0",
      "TFL": "0",
-     "PD": "12",
+     "PD": "13",
      "QB HTS": "0",
      "TD": "0"
     },
@@ -6683,8 +6683,8 @@
      "key": "amani hooker",
      "name": "Amani Hooker",
      "team": "BUF",
-     "value": "74",
-     "line": "74 TOT · 46 SOLO · 2 TFL"
+     "value": "75",
+     "line": "75 TOT · 46 SOLO · 2 TFL"
     },
     {
      "key": "jack campbell",
@@ -6748,16 +6748,16 @@
    "by": "PD",
    "players": [
     {
-     "key": "amani hooker",
-     "name": "Amani Hooker",
-     "team": "BUF",
-     "value": "12",
-     "line": "12 PD"
-    },
-    {
      "key": "riley moss",
      "name": "Riley Moss",
      "team": "DEN",
+     "value": "13",
+     "line": "13 PD"
+    },
+    {
+     "key": "amani hooker",
+     "name": "Amani Hooker",
+     "team": "BUF",
      "value": "12",
      "line": "12 PD"
     },
