@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-25T03:45:47Z",
+ "updated": "2026-12-25T03:55:49Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -4400,11 +4400,11 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "7",
+       "TOT": "8",
        "SOLO": "3",
        "SACKS": "0",
        "TFL": "0",
-       "PD": "0",
+       "PD": "1",
        "QB HTS": "0",
        "TD": "0"
       }
@@ -4413,11 +4413,11 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "86",
+     "TOT": "87",
      "SOLO": "47",
      "SACKS": "1",
      "TFL": "6",
-     "PD": "8",
+     "PD": "9",
      "QB HTS": "2",
      "TD": "0"
     },
@@ -6528,8 +6528,8 @@
      "key": "cooper dejean",
      "name": "Cooper DeJean",
      "team": "PHI",
-     "value": "86",
-     "line": "86 TOT · 47 SOLO · 6 TFL"
+     "value": "87",
+     "line": "87 TOT · 47 SOLO · 6 TFL"
     },
     {
      "key": "amani hooker",
@@ -6617,8 +6617,8 @@
      "key": "cooper dejean",
      "name": "Cooper DeJean",
      "team": "PHI",
-     "value": "8",
-     "line": "8 PD"
+     "value": "9",
+     "line": "9 PD"
     },
     {
      "key": "dane belton",
