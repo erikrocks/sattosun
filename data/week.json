@@ -2,26 +2,9 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-25T04:25:54Z",
+ "updated": "2026-12-25T17:40:00Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873140",
-   "kickoff": "2026-12-25T01:15Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Prime Video",
-   "watch": [],
-   "venue": "Lincoln Financial Field, Philadelphia, PA",
-   "away": {
-    "abbr": "HOU",
-    "score": 17
-   },
-   "home": {
-    "abbr": "PHI",
-    "score": 13
-   }
-  },
   {
    "id": "401873141",
    "kickoff": "2026-12-25T18:00Z",
@@ -86,6 +69,23 @@
    "home": {
     "abbr": "SEA",
     "score": 0
+   }
+  },
+  {
+   "id": "401873140",
+   "kickoff": "2026-12-25T01:15Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Prime Video",
+   "watch": [],
+   "venue": "Lincoln Financial Field, Philadelphia, PA",
+   "away": {
+    "abbr": "HOU",
+    "score": 17
+   },
+   "home": {
+    "abbr": "PHI",
+    "score": 13
    }
   },
   {
