@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-25T18:10:06Z",
+ "updated": "2026-12-25T18:20:08Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -3239,7 +3239,7 @@
      "cats": {
       "defensive": {
        "TOT": "1",
-       "SOLO": "0",
+       "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -3252,7 +3252,7 @@
    "totals": {
     "defensive": {
      "TOT": "21",
-     "SOLO": "12",
+     "SOLO": "13",
      "SACKS": "0",
      "TFL": "0",
      "PD": "1",
@@ -6459,6 +6459,35 @@
      "PD": "0",
      "QB HTS": "0",
      "TD": "0"
+    }
+   },
+   "gp": 1
+  },
+  "logan jones": {
+   "name": "Logan Jones",
+   "games": [
+    {
+     "key": "2-16",
+     "label": "Week 16",
+     "team": "CHI",
+     "opp": "GB",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "fumbles": {
+       "FUM": "1",
+       "LOST": "0",
+       "REC": "0"
+      }
+     }
+    }
+   ],
+   "totals": {
+    "fumbles": {
+     "FUM": "1",
+     "LOST": "0",
+     "REC": "0"
     }
    },
    "gp": 1
