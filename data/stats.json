@@ -1,19 +1,19 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-25T20:20:57Z",
+ "updated": "2026-12-25T20:30:58Z",
  "source": "ESPN game summaries",
  "games": {
   "401873141": {
    "final": false,
    "players": {
-    "nick niemann": {
+    "lukas van ness": {
      "team": "GB",
-     "id": "4036141",
+     "id": "4686906",
      "cats": {
       "defensive": {
-       "TOT": "1",
-       "SOLO": "1",
+       "TOT": "3",
+       "SOLO": "0",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -22,13 +22,13 @@
       }
      }
     },
-    "lukas van ness": {
+    "nick niemann": {
      "team": "GB",
-     "id": "4686906",
+     "id": "4036141",
      "cats": {
       "defensive": {
        "TOT": "1",
-       "SOLO": "0",
+       "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
