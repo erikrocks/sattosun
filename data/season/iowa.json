@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-25T19:40:22Z",
+ "updated": "2026-12-25T19:50:24Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -2549,22 +2549,22 @@
      "live": true,
      "cats": {
       "punting": {
-       "NO": "2",
-       "YDS": "85",
-       "AVG": "42.5",
+       "NO": "3",
+       "YDS": "137",
+       "AVG": "45.7",
        "TB": "0",
-       "In 20": "1",
-       "LONG": "44"
+       "In 20": "2",
+       "LONG": "52"
       }
      }
     }
    ],
    "totals": {
     "punting": {
-     "NO": "46",
-     "YDS": "2157",
+     "NO": "47",
+     "YDS": "2209",
      "TB": "4",
-     "In 20": "22",
+     "In 20": "23",
      "LONG": "65"
     }
    },
@@ -2852,11 +2852,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-16",
+     "label": "Week 16",
+     "team": "GB",
+     "opp": "CHI",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "54",
+     "TOT": "55",
      "SOLO": "32",
      "SACKS": "8",
      "TFL": "12",
@@ -2865,7 +2885,7 @@
      "TD": "0"
     }
    },
-   "gp": 14
+   "gp": 15
   },
   "kristian welch": {
    "name": "Kristian Welch",
@@ -6617,8 +6637,8 @@
      "key": "lukas van ness",
      "name": "Lukas Van Ness",
      "team": "GB",
-     "value": "54",
-     "line": "54 TOT · 32 SOLO · 12 TFL"
+     "value": "55",
+     "line": "55 TOT · 32 SOLO · 12 TFL"
     }
    ]
   },
