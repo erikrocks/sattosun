@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-25T18:20:08Z",
+ "updated": "2026-12-25T18:30:10Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873141",
    "kickoff": "2026-12-25T18:00Z",
    "state": "in",
-   "detail": "7:56 - 1st",
+   "detail": "3:27 - 1st",
    "network": "Netflix",
    "watch": [
     {
@@ -24,7 +24,7 @@
    },
    "home": {
     "abbr": "CHI",
-    "score": 0
+    "score": 6
    }
   },
   {
