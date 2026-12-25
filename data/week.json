@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-25T23:31:31Z",
+ "updated": "2026-12-25T23:41:33Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873142",
    "kickoff": "2026-12-25T21:30Z",
    "state": "in",
-   "detail": "11:20 - 3rd",
+   "detail": "3:18 - 3rd",
    "network": "Netflix",
    "watch": [
     {
@@ -24,7 +24,7 @@
    },
    "home": {
     "abbr": "DEN",
-    "score": 6
+    "score": 9
    }
   },
   {
