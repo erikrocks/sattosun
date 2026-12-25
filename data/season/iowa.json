@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-25T20:51:02Z",
+ "updated": "2026-12-25T21:01:04Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -2549,10 +2549,10 @@
      "live": true,
      "cats": {
       "punting": {
-       "NO": "3",
-       "YDS": "137",
-       "AVG": "45.7",
-       "TB": "0",
+       "NO": "4",
+       "YDS": "187",
+       "AVG": "46.8",
+       "TB": "1",
        "In 20": "2",
        "LONG": "52"
       }
@@ -2561,9 +2561,9 @@
    ],
    "totals": {
     "punting": {
-     "NO": "47",
-     "YDS": "2209",
-     "TB": "4",
+     "NO": "48",
+     "YDS": "2259",
+     "TB": "5",
      "In 20": "23",
      "LONG": "65"
     }
