@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-25T01:45:09Z",
+ "updated": "2026-12-25T01:55:10Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -4537,11 +4537,31 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-16",
+     "label": "Week 16",
+     "team": "PHI",
+     "opp": "HOU",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "8",
+     "TOT": "9",
      "SOLO": "4",
      "SACKS": "0",
      "TFL": "1",
@@ -4550,7 +4570,7 @@
      "TD": "0"
     }
    },
-   "gp": 5
+   "gp": 6
   },
   "karson sharar": {
    "name": "Karson Sharar",
