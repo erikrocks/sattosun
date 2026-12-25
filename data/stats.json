@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-25T19:10:17Z",
+ "updated": "2026-12-25T19:20:19Z",
  "source": "ESPN game summaries",
  "games": {
   "401873141": {
@@ -38,9 +38,9 @@
      "id": "4686889",
      "cats": {
       "punting": {
-       "NO": "1",
-       "YDS": "44",
-       "AVG": "44.0",
+       "NO": "2",
+       "YDS": "85",
+       "AVG": "42.5",
        "TB": "0",
        "In 20": "1",
        "LONG": "44"
