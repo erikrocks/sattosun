@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-25T20:41:01Z",
+ "updated": "2026-12-25T20:51:02Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -3029,12 +3029,32 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-16",
+     "label": "Week 16",
+     "team": "GB",
+     "opp": "CHI",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "9",
-     "SOLO": "5",
+     "TOT": "10",
+     "SOLO": "6",
      "SACKS": "0",
      "TFL": "0",
      "PD": "0",
@@ -3042,7 +3062,7 @@
      "TD": "0"
     }
    },
-   "gp": 7
+   "gp": 8
   },
   "nick niemann": {
    "name": "Nick Niemann",

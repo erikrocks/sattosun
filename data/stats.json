@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-25T20:41:01Z",
+ "updated": "2026-12-25T20:51:02Z",
  "source": "ESPN game summaries",
  "games": {
   "401873141": {
@@ -25,6 +25,21 @@
     "nick niemann": {
      "team": "GB",
      "id": "4036141",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    },
+    "kristian welch": {
+     "team": "GB",
+     "id": "4036153",
      "cats": {
       "defensive": {
        "TOT": "1",
