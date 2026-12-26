@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-26T00:21:40Z",
+ "updated": "2026-12-26T00:31:42Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -1842,7 +1842,7 @@
        "SOLO": "2",
        "SACKS": "0",
        "TFL": "0",
-       "PD": "0",
+       "PD": "1",
        "QB HTS": "0",
        "TD": "0"
       }
@@ -1855,7 +1855,7 @@
      "SOLO": "48",
      "SACKS": "0",
      "TFL": "2",
-     "PD": "12",
+     "PD": "13",
      "QB HTS": "1",
      "TD": "0"
     },
@@ -6748,18 +6748,18 @@
    "by": "PD",
    "players": [
     {
+     "key": "amani hooker",
+     "name": "Amani Hooker",
+     "team": "BUF",
+     "value": "13",
+     "line": "13 PD"
+    },
+    {
      "key": "riley moss",
      "name": "Riley Moss",
      "team": "DEN",
      "value": "13",
      "line": "13 PD"
-    },
-    {
-     "key": "amani hooker",
-     "name": "Amani Hooker",
-     "team": "BUF",
-     "value": "12",
-     "line": "12 PD"
     },
     {
      "key": "cooper dejean",
