@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-26T21:30:03Z",
+ "updated": "2026-12-26T21:40:05Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873145",
    "kickoff": "2026-12-26T21:30Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "11:40 - 1st",
    "network": "NFL Net",
    "watch": [
     {
@@ -20,7 +20,7 @@
    "venue": "Lucas Oil Stadium, Indianapolis, IN",
    "away": {
     "abbr": "CIN",
-    "score": 0
+    "score": 7
    },
    "home": {
     "abbr": "IND",
