@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-26T02:32:20Z",
+ "updated": "2026-12-26T02:42:22Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873143",
    "kickoff": "2026-12-26T01:15Z",
    "state": "in",
-   "detail": "0:41 - 2nd",
+   "detail": "Halftime",
    "network": "Fox",
    "watch": [
     {
@@ -20,7 +20,7 @@
    "venue": "Lumen Field, Seattle, WA",
    "away": {
     "abbr": "LAR",
-    "score": 7
+    "score": 10
    },
    "home": {
     "abbr": "SEA",
