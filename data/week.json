@@ -2,25 +2,20 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-26T00:41:44Z",
+ "updated": "2026-12-26T00:51:45Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873142",
    "kickoff": "2026-12-25T21:30Z",
-   "state": "in",
-   "detail": "1:30 - 4th",
+   "state": "post",
+   "detail": "Final",
    "network": "Netflix",
-   "watch": [
-    {
-     "name": "Netflix",
-     "type": "Streaming"
-    }
-   ],
+   "watch": [],
    "venue": "Empower Field at Mile High, Denver, CO",
    "away": {
     "abbr": "BUF",
-    "score": 17
+    "score": 24
    },
    "home": {
     "abbr": "DEN",
