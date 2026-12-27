@@ -1,37 +1,9 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-27T04:11:38Z",
+ "updated": "2026-12-27T17:23:05Z",
  "source": "ESPN game summaries",
  "games": {
-  "401873147": {
-   "final": true,
-   "players": {
-    "tj hockenson": {
-     "team": "MIN",
-     "id": "4036133",
-     "cats": {
-      "receiving": {
-       "REC": "6",
-       "YDS": "54",
-       "AVG": "9.0",
-       "TD": "0",
-       "LONG": "23",
-       "TGTS": "9"
-      },
-      "fumbles": {
-       "FUM": "1",
-       "LOST": "1",
-       "REC": "0"
-      }
-     }
-    }
-   }
-  },
-  "401873145": {
-   "final": true,
-   "players": {}
-  },
   "401873140": {
    "final": true,
    "players": {
@@ -185,6 +157,34 @@
   "401873143": {
    "final": true,
    "players": {}
+  },
+  "401873145": {
+   "final": true,
+   "players": {}
+  },
+  "401873147": {
+   "final": true,
+   "players": {
+    "tj hockenson": {
+     "team": "MIN",
+     "id": "4036133",
+     "cats": {
+      "receiving": {
+       "REC": "6",
+       "YDS": "54",
+       "AVG": "9.0",
+       "TD": "0",
+       "LONG": "23",
+       "TGTS": "9"
+      },
+      "fumbles": {
+       "FUM": "1",
+       "LOST": "1",
+       "REC": "0"
+      }
+     }
+    }
+   }
   }
  }
 }

@@ -1,7 +1,15 @@
 {
  "school": "iowa",
- "updated": "2026-12-23T17:53:45Z",
+ "updated": "2026-12-27T17:23:05Z",
  "moves": [
+  {
+   "date": "2026-12-27",
+   "name": "Tyler Goodson",
+   "team": "DAL",
+   "pos": "RB",
+   "type": "status",
+   "text": "Activated from the reserve list"
+  },
   {
    "date": "2026-12-23",
    "name": "Tristan Wirfs",
