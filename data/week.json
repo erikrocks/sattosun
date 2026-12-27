@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-27T22:21:22Z",
+ "updated": "2026-12-27T22:31:24Z",
  "source": "ESPN scoreboard",
  "games": [
   {
@@ -31,7 +31,7 @@
    "id": "401873153",
    "kickoff": "2026-12-27T21:25Z",
    "state": "in",
-   "detail": "5:57 - 2nd",
+   "detail": "1:57 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -46,7 +46,7 @@
    },
    "home": {
     "abbr": "KC",
-    "score": 3
+    "score": 6
    }
   },
   {
