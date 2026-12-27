@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-27T20:40:54Z",
+ "updated": "2026-12-27T20:50:57Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873146",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "8:26 - 4th",
+   "detail": "3:37 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873150",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "7:06 - 4th",
+   "detail": "2:00 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -46,14 +46,14 @@
    },
    "home": {
     "abbr": "MIA",
-    "score": 13
+    "score": 20
    }
   },
   {
    "id": "401873148",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "11:31 - 4th",
+   "detail": "8:41 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -68,14 +68,14 @@
    },
    "home": {
     "abbr": "NO",
-    "score": 31
+    "score": 38
    }
   },
   {
    "id": "401873151",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "9:42 - 4th",
+   "detail": "2:28 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -90,14 +90,14 @@
    },
    "home": {
     "abbr": "NYJ",
-    "score": 31
+    "score": 34
    }
   },
   {
    "id": "401873144",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "9:13 - 4th",
+   "detail": "5:03 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -108,18 +108,18 @@
    "venue": "Acrisure Stadium, Pittsburgh, PA",
    "away": {
     "abbr": "CAR",
-    "score": 10
+    "score": 16
    },
    "home": {
     "abbr": "PIT",
-    "score": 0
+    "score": 6
    }
   },
   {
    "id": "401873149",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "4:19 - 4th",
+   "detail": "2:12 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -130,7 +130,7 @@
    "venue": "M&T Bank Stadium, Baltimore, MD",
    "away": {
     "abbr": "CLE",
-    "score": 6
+    "score": 13
    },
    "home": {
     "abbr": "BAL",
