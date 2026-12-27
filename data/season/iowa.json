@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-27T18:30:14Z",
+ "updated": "2026-12-27T18:40:17Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -1547,7 +1547,7 @@
      "cats": {
       "defensive": {
        "TOT": "3",
-       "SOLO": "2",
+       "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -1560,7 +1560,7 @@
    "totals": {
     "defensive": {
      "TOT": "114",
-     "SOLO": "52",
+     "SOLO": "51",
      "SACKS": "1",
      "TFL": "3",
      "PD": "6",
@@ -5868,11 +5868,11 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "1",
+       "TOT": "2",
        "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
-       "PD": "0",
+       "PD": "1",
        "QB HTS": "0",
        "TD": "0"
       }
@@ -5881,11 +5881,11 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "35",
+     "TOT": "36",
      "SOLO": "13",
      "SACKS": "1",
      "TFL": "3",
-     "PD": "2",
+     "PD": "3",
      "QB HTS": "4",
      "TD": "0"
     }
@@ -6749,7 +6749,7 @@
      "name": "Dane Belton",
      "team": "NYJ",
      "value": "114",
-     "line": "114 TOT · 52 SOLO · 3 TFL"
+     "line": "114 TOT · 51 SOLO · 3 TFL"
     },
     {
      "key": "cooper dejean",
@@ -6858,8 +6858,8 @@
      "key": "yahya black",
      "name": "Yahya Black",
      "team": "PIT",
-     "value": "2",
-     "line": "2 PD"
+     "value": "3",
+     "line": "3 PD"
     }
    ]
   },

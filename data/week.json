@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-27T18:30:12Z",
+ "updated": "2026-12-27T18:40:16Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873146",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "End of 1st",
+   "detail": "11:05 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -20,7 +20,7 @@
    "venue": "Mercedes-Benz Stadium, Atlanta, GA",
    "away": {
     "abbr": "TB",
-    "score": 7
+    "score": 10
    },
    "home": {
     "abbr": "ATL",
@@ -31,7 +31,7 @@
    "id": "401873150",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "2:41 - 1st",
+   "detail": "14:58 - 2nd",
    "network": "Fox",
    "watch": [
     {
@@ -53,7 +53,7 @@
    "id": "401873148",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "6:04 - 1st",
+   "detail": "4:19 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -68,14 +68,14 @@
    },
    "home": {
     "abbr": "NO",
-    "score": 0
+    "score": 7
    }
   },
   {
    "id": "401873151",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "2:09 - 1st",
+   "detail": "13:22 - 2nd",
    "network": "CBS",
    "watch": [
     {
@@ -97,7 +97,7 @@
    "id": "401873144",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "5:47 - 1st",
+   "detail": "1:55 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -119,7 +119,7 @@
    "id": "401873149",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "4:48 - 1st",
+   "detail": "15:00 - 2nd",
    "network": "CBS",
    "watch": [
     {
