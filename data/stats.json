@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-27T19:00:22Z",
+ "updated": "2026-12-27T19:10:25Z",
  "source": "ESPN game summaries",
  "games": {
   "401873146": {
@@ -24,8 +24,8 @@
      "id": "4426686",
      "cats": {
       "defensive": {
-       "TOT": "3",
-       "SOLO": "1",
+       "TOT": "4",
+       "SOLO": "2",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -45,7 +45,7 @@
      "cats": {
       "defensive": {
        "TOT": "3",
-       "SOLO": "2",
+       "SOLO": "1",
        "SACKS": "0",
        "TFL": "0",
        "PD": "1",
@@ -58,7 +58,23 @@
   },
   "401873149": {
    "final": false,
-   "players": {}
+   "players": {
+    "jay higgins": {
+     "team": "BAL",
+     "id": "4565350",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
   },
   "401873140": {
    "final": true,
