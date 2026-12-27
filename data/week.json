@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-27T20:57:41Z",
+ "updated": "2026-12-27T21:01:00Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873146",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "2:58 - 4th",
+   "detail": "2:00 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -31,7 +31,7 @@
    "id": "401873150",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "1:38 - 4th",
+   "detail": "1:35 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -42,7 +42,7 @@
    "venue": "Hard Rock Stadium, Miami Gardens, FL",
    "away": {
     "abbr": "LAC",
-    "score": 19
+    "score": 22
    },
    "home": {
     "abbr": "MIA",
@@ -53,7 +53,7 @@
    "id": "401873148",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "5:51 - 4th",
+   "detail": "2:51 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -68,7 +68,7 @@
    },
    "home": {
     "abbr": "NO",
-    "score": 38
+    "score": 41
    }
   },
   {
@@ -92,7 +92,7 @@
    "id": "401873144",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "4:47 - 4th",
+   "detail": "2:32 - 4th",
    "network": "Fox",
    "watch": [
     {
@@ -114,7 +114,7 @@
    "id": "401873149",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "1:37 - 4th",
+   "detail": "1:31 - 4th",
    "network": "CBS",
    "watch": [
     {
