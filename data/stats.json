@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-27T21:41:13Z",
+ "updated": "2026-12-27T21:51:15Z",
  "source": "ESPN game summaries",
  "games": {
   "401873152": {
@@ -22,6 +22,21 @@
        "TD": "0",
        "LONG": "5",
        "TGTS": "2"
+      }
+     }
+    },
+    "xavier nwankpa": {
+     "team": "KC",
+     "id": "4685491",
+     "cats": {
+      "defensive": {
+       "TOT": "0",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "1",
+       "TD": "0"
       }
      }
     }

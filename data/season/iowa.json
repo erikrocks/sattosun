@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-27T21:41:13Z",
+ "updated": "2026-12-27T21:51:15Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -5571,6 +5571,26 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-16",
+     "label": "Week 16",
+     "team": "KC",
+     "opp": "SF",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "0",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "1",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
@@ -5580,7 +5600,7 @@
      "SACKS": "0.5",
      "TFL": "0",
      "PD": "1",
-     "QB HTS": "1",
+     "QB HTS": "2",
      "TD": "0"
     },
     "interceptions": {
@@ -5589,7 +5609,7 @@
      "TD": "0"
     }
    },
-   "gp": 8
+   "gp": 9
   },
   "erick all": {
    "name": "Erick All Jr.",
