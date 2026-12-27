@@ -1,32 +1,31 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-27T21:31:10Z",
+ "updated": "2026-12-27T21:41:13Z",
  "source": "ESPN game summaries",
  "games": {
-  "401873149": {
+  "401873152": {
+   "final": false,
+   "players": {}
+  },
+  "401873153": {
    "final": false,
    "players": {
-    "jay higgins": {
-     "team": "BAL",
-     "id": "4565350",
+    "george kittle": {
+     "team": "SF",
+     "id": "3040151",
      "cats": {
-      "defensive": {
-       "TOT": "1",
-       "SOLO": "0",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
+      "receiving": {
+       "REC": "1",
+       "YDS": "5",
+       "AVG": "5.0",
+       "TD": "0",
+       "LONG": "5",
+       "TGTS": "2"
       }
      }
     }
    }
-  },
-  "401873152": {
-   "final": false,
-   "players": {}
   },
   "401873146": {
    "final": true,
@@ -95,20 +94,21 @@
     }
    }
   },
-  "401873153": {
-   "final": false,
+  "401873149": {
+   "final": true,
    "players": {
-    "george kittle": {
-     "team": "SF",
-     "id": "3040151",
+    "jay higgins": {
+     "team": "BAL",
+     "id": "4565350",
      "cats": {
-      "receiving": {
-       "REC": "1",
-       "YDS": "5",
-       "AVG": "5.0",
-       "TD": "0",
-       "LONG": "5",
-       "TGTS": "1"
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
       }
      }
     }

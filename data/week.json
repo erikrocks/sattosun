@@ -2,36 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-27T21:31:09Z",
+ "updated": "2026-12-27T21:41:12Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873149",
-   "kickoff": "2026-12-27T18:00Z",
-   "state": "in",
-   "detail": "0:58 - OT",
-   "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
-   "venue": "M&T Bank Stadium, Baltimore, MD",
-   "away": {
-    "abbr": "CLE",
-    "score": 20
-   },
-   "home": {
-    "abbr": "BAL",
-    "score": 20
-   }
-  },
   {
    "id": "401873152",
    "kickoff": "2026-12-27T21:05Z",
    "state": "in",
-   "detail": "2:01 - 1st",
+   "detail": "0:49 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -46,6 +24,28 @@
    },
    "home": {
     "abbr": "LV",
+    "score": 3
+   }
+  },
+  {
+   "id": "401873153",
+   "kickoff": "2026-12-27T21:25Z",
+   "state": "in",
+   "detail": "6:48 - 1st",
+   "network": "CBS",
+   "watch": [
+    {
+     "name": "CBS",
+     "type": "TV"
+    }
+   ],
+   "venue": "Arrowhead Stadium, Kansas City, MO",
+   "away": {
+    "abbr": "SF",
+    "score": 3
+   },
+   "home": {
+    "abbr": "KC",
     "score": 0
    }
   },
@@ -135,25 +135,20 @@
    }
   },
   {
-   "id": "401873153",
-   "kickoff": "2026-12-27T21:25Z",
-   "state": "in",
-   "detail": "11:05 - 1st",
+   "id": "401873149",
+   "kickoff": "2026-12-27T18:00Z",
+   "state": "post",
+   "detail": "Final/OT",
    "network": "CBS",
-   "watch": [
-    {
-     "name": "CBS",
-     "type": "TV"
-    }
-   ],
-   "venue": "Arrowhead Stadium, Kansas City, MO",
+   "watch": [],
+   "venue": "M&T Bank Stadium, Baltimore, MD",
    "away": {
-    "abbr": "SF",
-    "score": 0
+    "abbr": "CLE",
+    "score": 20
    },
    "home": {
-    "abbr": "KC",
-    "score": 0
+    "abbr": "BAL",
+    "score": 23
    }
   },
   {
