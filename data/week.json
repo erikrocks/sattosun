@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-27T03:51:34Z",
+ "updated": "2026-12-27T04:01:36Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873147",
    "kickoff": "2026-12-27T01:00Z",
    "state": "in",
-   "detail": "3:30 - 4th",
+   "detail": "1:57 - 4th",
    "network": "NFL Net",
    "watch": [
     {
