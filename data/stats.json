@@ -1,11 +1,11 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-27T04:01:36Z",
+ "updated": "2026-12-27T04:11:38Z",
  "source": "ESPN game summaries",
  "games": {
   "401873147": {
-   "final": false,
+   "final": true,
    "players": {
     "tj hockenson": {
      "team": "MIN",
@@ -17,7 +17,7 @@
        "AVG": "9.0",
        "TD": "0",
        "LONG": "23",
-       "TGTS": "8"
+       "TGTS": "9"
       },
       "fumbles": {
        "FUM": "1",
