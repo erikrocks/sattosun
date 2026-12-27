@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-27T21:11:05Z",
+ "updated": "2026-12-27T21:21:08Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -5903,8 +5903,8 @@
      "team": "PIT",
      "opp": "CAR",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "L 6-16",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "4",
