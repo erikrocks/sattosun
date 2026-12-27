@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-27T23:21:51Z",
+ "updated": "2026-12-27T23:31:53Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -297,23 +297,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "1",
-       "YDS": "5",
-       "AVG": "5.0",
+       "REC": "2",
+       "YDS": "27",
+       "AVG": "13.5",
        "TD": "0",
-       "LONG": "5",
-       "TGTS": "3"
+       "LONG": "22",
+       "TGTS": "4"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "60",
-     "YDS": "767",
+     "REC": "61",
+     "YDS": "789",
      "TD": "11",
      "LONG": "56",
-     "TGTS": "91"
+     "TGTS": "92"
     },
     "defensive": {
      "TOT": "1",
@@ -6758,8 +6758,8 @@
      "key": "george kittle",
      "name": "George Kittle",
      "team": "SF",
-     "value": "767",
-     "line": "60 REC · 767 YDS · 11 TD"
+     "value": "789",
+     "line": "61 REC · 789 YDS · 11 TD"
     },
     {
      "key": "tj hockenson",
