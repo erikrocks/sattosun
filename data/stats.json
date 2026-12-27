@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-27T20:00:41Z",
+ "updated": "2026-12-27T20:10:45Z",
  "source": "ESPN game summaries",
  "games": {
   "401873146": {
@@ -14,7 +14,22 @@
   },
   "401873148": {
    "final": false,
-   "players": {}
+   "players": {
+    "noah fant": {
+     "team": "NO",
+     "id": "4036131",
+     "cats": {
+      "receiving": {
+       "REC": "1",
+       "YDS": "36",
+       "AVG": "36.0",
+       "TD": "0",
+       "LONG": "36",
+       "TGTS": "1"
+      }
+     }
+    }
+   }
   },
   "401873151": {
    "final": false,
