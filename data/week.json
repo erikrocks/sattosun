@@ -2,65 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-27T21:21:07Z",
+ "updated": "2026-12-27T21:31:09Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873150",
-   "kickoff": "2026-12-27T18:00Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Fox",
-   "watch": [],
-   "venue": "Hard Rock Stadium, Miami Gardens, FL",
-   "away": {
-    "abbr": "LAC",
-    "score": 22
-   },
-   "home": {
-    "abbr": "MIA",
-    "score": 20
-   }
-  },
-  {
-   "id": "401873148",
-   "kickoff": "2026-12-27T18:00Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Fox",
-   "watch": [],
-   "venue": "Caesars Superdome, New Orleans, LA",
-   "away": {
-    "abbr": "ARI",
-    "score": 16
-   },
-   "home": {
-    "abbr": "NO",
-    "score": 41
-   }
-  },
-  {
-   "id": "401873144",
-   "kickoff": "2026-12-27T18:00Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Fox",
-   "watch": [],
-   "venue": "Acrisure Stadium, Pittsburgh, PA",
-   "away": {
-    "abbr": "CAR",
-    "score": 16
-   },
-   "home": {
-    "abbr": "PIT",
-    "score": 6
-   }
-  },
   {
    "id": "401873149",
    "kickoff": "2026-12-27T18:00Z",
    "state": "in",
-   "detail": "4:50 - OT",
+   "detail": "0:58 - OT",
    "network": "CBS",
    "watch": [
     {
@@ -82,7 +31,7 @@
    "id": "401873152",
    "kickoff": "2026-12-27T21:05Z",
    "state": "in",
-   "detail": "8:36 - 1st",
+   "detail": "2:01 - 1st",
    "network": "Fox",
    "watch": [
     {
@@ -118,6 +67,40 @@
    }
   },
   {
+   "id": "401873150",
+   "kickoff": "2026-12-27T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "Hard Rock Stadium, Miami Gardens, FL",
+   "away": {
+    "abbr": "LAC",
+    "score": 22
+   },
+   "home": {
+    "abbr": "MIA",
+    "score": 20
+   }
+  },
+  {
+   "id": "401873148",
+   "kickoff": "2026-12-27T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "Caesars Superdome, New Orleans, LA",
+   "away": {
+    "abbr": "ARI",
+    "score": 16
+   },
+   "home": {
+    "abbr": "NO",
+    "score": 41
+   }
+  },
+  {
    "id": "401873151",
    "kickoff": "2026-12-27T18:00Z",
    "state": "post",
@@ -135,10 +118,27 @@
    }
   },
   {
+   "id": "401873144",
+   "kickoff": "2026-12-27T18:00Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "Acrisure Stadium, Pittsburgh, PA",
+   "away": {
+    "abbr": "CAR",
+    "score": 16
+   },
+   "home": {
+    "abbr": "PIT",
+    "score": 6
+   }
+  },
+  {
    "id": "401873153",
    "kickoff": "2026-12-27T21:25Z",
-   "state": "pre",
-   "detail": "",
+   "state": "in",
+   "detail": "11:05 - 1st",
    "network": "CBS",
    "watch": [
     {

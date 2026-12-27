@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-27T21:21:08Z",
+ "updated": "2026-12-27T21:31:10Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -286,15 +286,34 @@
        "TGTS": "6"
       }
      }
+    },
+    {
+     "key": "2-16",
+     "label": "Week 16",
+     "team": "SF",
+     "opp": "KC",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "receiving": {
+       "REC": "1",
+       "YDS": "5",
+       "AVG": "5.0",
+       "TD": "0",
+       "LONG": "5",
+       "TGTS": "1"
+      }
+     }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "59",
-     "YDS": "762",
+     "REC": "60",
+     "YDS": "767",
      "TD": "11",
      "LONG": "56",
-     "TGTS": "88"
+     "TGTS": "89"
     },
     "defensive": {
      "TOT": "1",
@@ -311,7 +330,7 @@
      "REC": "0"
     }
    },
-   "gp": 14
+   "gp": 15
   },
   "anthony nelson": {
    "name": "Anthony Nelson",
@@ -6719,8 +6738,8 @@
      "key": "george kittle",
      "name": "George Kittle",
      "team": "SF",
-     "value": "762",
-     "line": "59 REC · 762 YDS · 11 TD"
+     "value": "767",
+     "line": "60 REC · 767 YDS · 11 TD"
     },
     {
      "key": "tj hockenson",
