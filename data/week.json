@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-27T22:51:29Z",
+ "updated": "2026-12-27T23:01:32Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873152",
    "kickoff": "2026-12-27T21:05Z",
    "state": "in",
-   "detail": "10:09 - 3rd",
+   "detail": "7:37 - 3rd",
    "network": "Fox",
    "watch": [
     {
@@ -24,14 +24,14 @@
    },
    "home": {
     "abbr": "LV",
-    "score": 13
+    "score": 16
    }
   },
   {
    "id": "401873153",
    "kickoff": "2026-12-27T21:25Z",
    "state": "in",
-   "detail": "Halftime",
+   "detail": "9:15 - 3rd",
    "network": "CBS",
    "watch": [
     {
@@ -46,7 +46,7 @@
    },
    "home": {
     "abbr": "KC",
-    "score": 6
+    "score": 12
    }
   },
   {
