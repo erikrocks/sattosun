@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-27T18:20:10Z",
+ "updated": "2026-12-27T18:30:14Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -1546,8 +1546,8 @@
      "live": true,
      "cats": {
       "defensive": {
-       "TOT": "1",
-       "SOLO": "0",
+       "TOT": "3",
+       "SOLO": "2",
        "SACKS": "0",
        "TFL": "0",
        "PD": "0",
@@ -1559,8 +1559,8 @@
    ],
    "totals": {
     "defensive": {
-     "TOT": "112",
-     "SOLO": "50",
+     "TOT": "114",
+     "SOLO": "52",
      "SACKS": "1",
      "TFL": "3",
      "PD": "6",
@@ -6748,8 +6748,8 @@
      "key": "dane belton",
      "name": "Dane Belton",
      "team": "NYJ",
-     "value": "112",
-     "line": "112 TOT · 50 SOLO · 3 TFL"
+     "value": "114",
+     "line": "114 TOT · 52 SOLO · 3 TFL"
     },
     {
      "key": "cooper dejean",
