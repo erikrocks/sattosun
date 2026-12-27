@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-27T02:11:12Z",
+ "updated": "2026-12-27T02:21:14Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873147",
    "kickoff": "2026-12-27T01:00Z",
    "state": "in",
-   "detail": "3:20 - 2nd",
+   "detail": "1:43 - 2nd",
    "network": "NFL Net",
    "watch": [
     {
@@ -20,7 +20,7 @@
    "venue": "U.S. Bank Stadium, Minneapolis, MN",
    "away": {
     "abbr": "WAS",
-    "score": 0
+    "score": 3
    },
    "home": {
     "abbr": "MIN",
