@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-27T23:51:58Z",
+ "updated": "2026-12-28T00:02:01Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -6539,12 +6539,32 @@
        "TD": "0"
       }
      }
+    },
+    {
+     "key": "2-16",
+     "label": "Week 16",
+     "team": "SF",
+     "opp": "KC",
+     "at": true,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
     "defensive": {
-     "TOT": "2",
-     "SOLO": "2",
+     "TOT": "3",
+     "SOLO": "3",
      "SACKS": "0",
      "TFL": "0",
      "PD": "0",
@@ -6552,7 +6572,7 @@
      "TD": "0"
     }
    },
-   "gp": 2
+   "gp": 3
   },
   "casey kreiter": {
    "name": "Casey Kreiter",

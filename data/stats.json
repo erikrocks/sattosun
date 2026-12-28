@@ -1,11 +1,11 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-27T23:51:58Z",
+ "updated": "2026-12-28T00:02:01Z",
  "source": "ESPN game summaries",
  "games": {
   "401873152": {
-   "final": false,
+   "final": true,
    "players": {}
   },
   "401873153": {
@@ -22,6 +22,21 @@
        "TD": "0",
        "LONG": "22",
        "TGTS": "4"
+      }
+     }
+    },
+    "connor colby": {
+     "team": "SF",
+     "id": "4431523",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
       }
      }
     },
