@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-28T02:10:15Z",
+ "updated": "2026-12-28T02:20:18Z",
  "source": "ESPN game summaries",
  "games": {
   "401873154": {
@@ -11,6 +11,13 @@
      "team": "DAL",
      "id": "4429676",
      "cats": {
+      "rushing": {
+       "CAR": "4",
+       "YDS": "12",
+       "AVG": "3.0",
+       "TD": "0",
+       "LONG": "5"
+      },
       "defensive": {
        "TOT": "1",
        "SOLO": "1",

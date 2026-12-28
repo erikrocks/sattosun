@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-28T02:10:15Z",
+ "updated": "2026-12-28T02:20:18Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -6151,6 +6151,13 @@
      "result": "",
      "live": true,
      "cats": {
+      "rushing": {
+       "CAR": "4",
+       "YDS": "12",
+       "AVG": "3.0",
+       "TD": "0",
+       "LONG": "5"
+      },
       "defensive": {
        "TOT": "1",
        "SOLO": "1",
@@ -6165,8 +6172,8 @@
    ],
    "totals": {
     "rushing": {
-     "CAR": "40",
-     "YDS": "163",
+     "CAR": "44",
+     "YDS": "175",
      "TD": "0",
      "LONG": "13"
     },
@@ -6855,8 +6862,8 @@
      "key": "tyler goodson",
      "name": "Tyler Goodson",
      "team": "DAL",
-     "value": "163",
-     "line": "40 CAR · 163 YDS · 0 TD"
+     "value": "175",
+     "line": "44 CAR · 175 YDS · 0 TD"
     },
     {
      "key": "sam laporta",
