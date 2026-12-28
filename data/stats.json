@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-28T03:20:31Z",
+ "updated": "2026-12-28T03:30:33Z",
  "source": "ESPN game summaries",
  "games": {
   "401873154": {
@@ -17,6 +17,14 @@
        "AVG": "3.5",
        "TD": "0",
        "LONG": "5"
+      },
+      "receiving": {
+       "REC": "1",
+       "YDS": "5",
+       "AVG": "5.0",
+       "TD": "0",
+       "LONG": "5",
+       "TGTS": "1"
       },
       "defensive": {
        "TOT": "1",
