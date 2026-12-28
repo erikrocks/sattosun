@@ -2,31 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-28T00:02:00Z",
+ "updated": "2026-12-28T00:12:03Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873152",
-   "kickoff": "2026-12-27T21:05Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "Fox",
-   "watch": [],
-   "venue": "Allegiant Stadium, Las Vegas, NV",
-   "away": {
-    "abbr": "TEN",
-    "score": 10
-   },
-   "home": {
-    "abbr": "LV",
-    "score": 16
-   }
-  },
   {
    "id": "401873153",
    "kickoff": "2026-12-27T21:25Z",
    "state": "in",
-   "detail": "3:32 - 4th",
+   "detail": "1:56 - 4th",
    "network": "CBS",
    "watch": [
     {
@@ -144,6 +127,23 @@
    "home": {
     "abbr": "BAL",
     "score": 23
+   }
+  },
+  {
+   "id": "401873152",
+   "kickoff": "2026-12-27T21:05Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "Fox",
+   "watch": [],
+   "venue": "Allegiant Stadium, Las Vegas, NV",
+   "away": {
+    "abbr": "TEN",
+    "score": 10
+   },
+   "home": {
+    "abbr": "LV",
+    "score": 16
    }
   },
   {
