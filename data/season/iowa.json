@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-28T01:20:04Z",
+ "updated": "2026-12-28T01:30:06Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -6141,6 +6141,26 @@
        "TGTS": "1"
       }
      }
+    },
+    {
+     "key": "2-16",
+     "label": "Week 16",
+     "team": "DAL",
+     "opp": "JAX",
+     "at": false,
+     "result": "",
+     "live": true,
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
     }
    ],
    "totals": {
@@ -6162,9 +6182,18 @@
      "YDS": "268",
      "LONG": "45",
      "TD": "0"
+    },
+    "defensive": {
+     "TOT": "1",
+     "SOLO": "1",
+     "SACKS": "0",
+     "TFL": "0",
+     "PD": "0",
+     "QB HTS": "0",
+     "TD": "0"
     }
    },
-   "gp": 6
+   "gp": 7
   },
   "alaric jackson": {
    "name": "Alaric Jackson",
