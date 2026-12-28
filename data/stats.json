@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-28T02:20:18Z",
+ "updated": "2026-12-28T02:30:20Z",
  "source": "ESPN game summaries",
  "games": {
   "401873154": {
@@ -12,9 +12,9 @@
      "id": "4429676",
      "cats": {
       "rushing": {
-       "CAR": "4",
-       "YDS": "12",
-       "AVG": "3.0",
+       "CAR": "6",
+       "YDS": "21",
+       "AVG": "3.5",
        "TD": "0",
        "LONG": "5"
       },
