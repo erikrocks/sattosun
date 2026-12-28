@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-28T04:00:40Z",
+ "updated": "2026-12-28T04:10:42Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873154",
    "kickoff": "2026-12-28T01:20Z",
    "state": "in",
-   "detail": "12:46 - 4th",
+   "detail": "10:14 - 4th",
    "network": "NBC",
    "watch": [
     {
@@ -20,7 +20,7 @@
    "venue": "AT&T Stadium, Arlington, TX",
    "away": {
     "abbr": "JAX",
-    "score": 20
+    "score": 27
    },
    "home": {
     "abbr": "DAL",
