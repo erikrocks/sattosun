@@ -1,58 +1,9 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-28T00:22:05Z",
+ "updated": "2026-12-28T01:00:00Z",
  "source": "ESPN game summaries",
  "games": {
-  "401873153": {
-   "final": true,
-   "players": {
-    "george kittle": {
-     "team": "SF",
-     "id": "3040151",
-     "cats": {
-      "receiving": {
-       "REC": "2",
-       "YDS": "27",
-       "AVG": "13.5",
-       "TD": "0",
-       "LONG": "22",
-       "TGTS": "4"
-      }
-     }
-    },
-    "connor colby": {
-     "team": "SF",
-     "id": "4431523",
-     "cats": {
-      "defensive": {
-       "TOT": "1",
-       "SOLO": "1",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    },
-    "xavier nwankpa": {
-     "team": "KC",
-     "id": "4685491",
-     "cats": {
-      "defensive": {
-       "TOT": "2",
-       "SOLO": "1",
-       "SACKS": "1",
-       "TFL": "1",
-       "PD": "0",
-       "QB HTS": "2",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
   "401873146": {
    "final": true,
    "players": {}
@@ -143,6 +94,55 @@
   "401873152": {
    "final": true,
    "players": {}
+  },
+  "401873153": {
+   "final": true,
+   "players": {
+    "george kittle": {
+     "team": "SF",
+     "id": "3040151",
+     "cats": {
+      "receiving": {
+       "REC": "2",
+       "YDS": "27",
+       "AVG": "13.5",
+       "TD": "0",
+       "LONG": "22",
+       "TGTS": "4"
+      }
+     }
+    },
+    "connor colby": {
+     "team": "SF",
+     "id": "4431523",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    },
+    "xavier nwankpa": {
+     "team": "KC",
+     "id": "4685491",
+     "cats": {
+      "defensive": {
+       "TOT": "2",
+       "SOLO": "1",
+       "SACKS": "1",
+       "TFL": "1",
+       "PD": "0",
+       "QB HTS": "2",
+       "TD": "0"
+      }
+     }
+    }
+   }
   },
   "401873140": {
    "final": true,
