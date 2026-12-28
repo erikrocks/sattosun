@@ -1,44 +1,9 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-28T04:30:46Z",
+ "updated": "2026-12-28T04:40:49Z",
  "source": "ESPN game summaries",
  "games": {
-  "401873154": {
-   "final": false,
-   "players": {
-    "tyler goodson": {
-     "team": "DAL",
-     "id": "4429676",
-     "cats": {
-      "rushing": {
-       "CAR": "7",
-       "YDS": "21",
-       "AVG": "3.0",
-       "TD": "0",
-       "LONG": "5"
-      },
-      "receiving": {
-       "REC": "1",
-       "YDS": "5",
-       "AVG": "5.0",
-       "TD": "0",
-       "LONG": "5",
-       "TGTS": "1"
-      },
-      "defensive": {
-       "TOT": "1",
-       "SOLO": "1",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
   "401873146": {
    "final": true,
    "players": {}
@@ -173,6 +138,41 @@
        "TFL": "1",
        "PD": "0",
        "QB HTS": "2",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873154": {
+   "final": true,
+   "players": {
+    "tyler goodson": {
+     "team": "DAL",
+     "id": "4429676",
+     "cats": {
+      "rushing": {
+       "CAR": "7",
+       "YDS": "21",
+       "AVG": "3.0",
+       "TD": "0",
+       "LONG": "5"
+      },
+      "receiving": {
+       "REC": "1",
+       "YDS": "5",
+       "AVG": "5.0",
+       "TD": "0",
+       "LONG": "5",
+       "TGTS": "1"
+      },
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
        "TD": "0"
       }
      }
