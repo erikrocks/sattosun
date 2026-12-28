@@ -1,184 +1,9 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-28T04:51:02Z",
+ "updated": "2026-12-28T21:29:20Z",
  "source": "ESPN game summaries",
  "games": {
-  "401873146": {
-   "final": true,
-   "players": {}
-  },
-  "401873150": {
-   "final": true,
-   "players": {}
-  },
-  "401873148": {
-   "final": true,
-   "players": {
-    "noah fant": {
-     "team": "NO",
-     "id": "4036131",
-     "cats": {
-      "receiving": {
-       "REC": "1",
-       "YDS": "36",
-       "AVG": "36.0",
-       "TD": "0",
-       "LONG": "36",
-       "TGTS": "1"
-      }
-     }
-    }
-   }
-  },
-  "401873151": {
-   "final": true,
-   "players": {
-    "dane belton": {
-     "team": "NYJ",
-     "id": "4426686",
-     "cats": {
-      "defensive": {
-       "TOT": "6",
-       "SOLO": "4",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
-  "401873144": {
-   "final": true,
-   "players": {
-    "yahya black": {
-     "team": "PIT",
-     "id": "4430947",
-     "cats": {
-      "defensive": {
-       "TOT": "4",
-       "SOLO": "2",
-       "SACKS": "0",
-       "TFL": "1",
-       "PD": "1",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
-  "401873149": {
-   "final": true,
-   "players": {
-    "jay higgins": {
-     "team": "BAL",
-     "id": "4565350",
-     "cats": {
-      "defensive": {
-       "TOT": "1",
-       "SOLO": "0",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
-  "401873152": {
-   "final": true,
-   "players": {}
-  },
-  "401873153": {
-   "final": true,
-   "players": {
-    "george kittle": {
-     "team": "SF",
-     "id": "3040151",
-     "cats": {
-      "receiving": {
-       "REC": "2",
-       "YDS": "27",
-       "AVG": "13.5",
-       "TD": "0",
-       "LONG": "22",
-       "TGTS": "4"
-      }
-     }
-    },
-    "connor colby": {
-     "team": "SF",
-     "id": "4431523",
-     "cats": {
-      "defensive": {
-       "TOT": "1",
-       "SOLO": "1",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    },
-    "xavier nwankpa": {
-     "team": "KC",
-     "id": "4685491",
-     "cats": {
-      "defensive": {
-       "TOT": "2",
-       "SOLO": "1",
-       "SACKS": "1",
-       "TFL": "1",
-       "PD": "0",
-       "QB HTS": "2",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
-  "401873154": {
-   "final": true,
-   "players": {
-    "tyler goodson": {
-     "team": "DAL",
-     "id": "4429676",
-     "cats": {
-      "rushing": {
-       "CAR": "7",
-       "YDS": "21",
-       "AVG": "3.0",
-       "TD": "0",
-       "LONG": "5"
-      },
-      "receiving": {
-       "REC": "1",
-       "YDS": "5",
-       "AVG": "5.0",
-       "TD": "0",
-       "LONG": "5",
-       "TGTS": "1"
-      },
-      "defensive": {
-       "TOT": "1",
-       "SOLO": "1",
-       "SACKS": "0",
-       "TFL": "0",
-       "PD": "0",
-       "QB HTS": "0",
-       "TD": "0"
-      }
-     }
-    }
-   }
-  },
   "401873140": {
    "final": true,
    "players": {
@@ -356,6 +181,181 @@
        "FUM": "1",
        "LOST": "1",
        "REC": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873146": {
+   "final": true,
+   "players": {}
+  },
+  "401873150": {
+   "final": true,
+   "players": {}
+  },
+  "401873148": {
+   "final": true,
+   "players": {
+    "noah fant": {
+     "team": "NO",
+     "id": "4036131",
+     "cats": {
+      "receiving": {
+       "REC": "1",
+       "YDS": "36",
+       "AVG": "36.0",
+       "TD": "0",
+       "LONG": "36",
+       "TGTS": "1"
+      }
+     }
+    }
+   }
+  },
+  "401873151": {
+   "final": true,
+   "players": {
+    "dane belton": {
+     "team": "NYJ",
+     "id": "4426686",
+     "cats": {
+      "defensive": {
+       "TOT": "6",
+       "SOLO": "4",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873144": {
+   "final": true,
+   "players": {
+    "yahya black": {
+     "team": "PIT",
+     "id": "4430947",
+     "cats": {
+      "defensive": {
+       "TOT": "4",
+       "SOLO": "2",
+       "SACKS": "0",
+       "TFL": "1",
+       "PD": "1",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873149": {
+   "final": true,
+   "players": {
+    "jay higgins": {
+     "team": "BAL",
+     "id": "4565350",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "0",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873152": {
+   "final": true,
+   "players": {}
+  },
+  "401873153": {
+   "final": true,
+   "players": {
+    "george kittle": {
+     "team": "SF",
+     "id": "3040151",
+     "cats": {
+      "receiving": {
+       "REC": "2",
+       "YDS": "27",
+       "AVG": "13.5",
+       "TD": "0",
+       "LONG": "22",
+       "TGTS": "4"
+      }
+     }
+    },
+    "connor colby": {
+     "team": "SF",
+     "id": "4431523",
+     "cats": {
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
+      }
+     }
+    },
+    "xavier nwankpa": {
+     "team": "KC",
+     "id": "4685491",
+     "cats": {
+      "defensive": {
+       "TOT": "2",
+       "SOLO": "1",
+       "SACKS": "1",
+       "TFL": "1",
+       "PD": "0",
+       "QB HTS": "2",
+       "TD": "0"
+      }
+     }
+    }
+   }
+  },
+  "401873154": {
+   "final": true,
+   "players": {
+    "tyler goodson": {
+     "team": "DAL",
+     "id": "4429676",
+     "cats": {
+      "rushing": {
+       "CAR": "7",
+       "YDS": "21",
+       "AVG": "3.0",
+       "TD": "0",
+       "LONG": "5"
+      },
+      "receiving": {
+       "REC": "1",
+       "YDS": "5",
+       "AVG": "5.0",
+       "TD": "0",
+       "LONG": "5",
+       "TGTS": "1"
+      },
+      "defensive": {
+       "TOT": "1",
+       "SOLO": "1",
+       "SACKS": "0",
+       "TFL": "0",
+       "PD": "0",
+       "QB HTS": "0",
+       "TD": "0"
       }
      }
     }
