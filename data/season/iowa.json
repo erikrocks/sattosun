@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-28T00:12:03Z",
+ "updated": "2026-12-28T00:22:05Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -293,8 +293,8 @@
      "team": "SF",
      "opp": "KC",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "L 9-20",
+     "live": false,
      "cats": {
       "receiving": {
        "REC": "2",
@@ -5578,8 +5578,8 @@
      "team": "KC",
      "opp": "SF",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "W 20-9",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "2",
@@ -6546,8 +6546,8 @@
      "team": "SF",
      "opp": "KC",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "L 9-20",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "1",
