@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-29T01:55:13Z",
+ "updated": "2026-12-29T02:05:15Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873155",
    "kickoff": "2026-12-29T01:15Z",
    "state": "in",
-   "detail": "14:05 - 2nd",
+   "detail": "11:19 - 2nd",
    "network": "ESPN",
    "watch": [
     {
@@ -28,7 +28,7 @@
    },
    "home": {
     "abbr": "DET",
-    "score": 0
+    "score": 7
    }
   },
   {
