@@ -2,25 +2,16 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-29T04:16:00Z",
+ "updated": "2026-12-29T04:26:02Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873155",
    "kickoff": "2026-12-29T01:15Z",
-   "state": "in",
-   "detail": "0:35 - 4th",
+   "state": "post",
+   "detail": "Final",
    "network": "ESPN",
-   "watch": [
-    {
-     "name": "ESPN",
-     "type": "TV"
-    },
-    {
-     "name": "ABC",
-     "type": "TV"
-    }
-   ],
+   "watch": [],
    "venue": "Ford Field, Detroit, MI",
    "away": {
     "abbr": "NYG",

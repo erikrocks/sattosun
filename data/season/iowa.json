@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-29T04:16:00Z",
+ "updated": "2026-12-29T04:26:03Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -1112,8 +1112,8 @@
      "team": "DET",
      "opp": "NYG",
      "at": false,
-     "result": "",
-     "live": true,
+     "result": "W 17-10",
+     "live": false,
      "cats": {
       "receiving": {
        "REC": "3",

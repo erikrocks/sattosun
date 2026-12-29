@@ -1,11 +1,11 @@
 {
  "season": 2026,
  "week": 16,
- "updated": "2026-12-29T04:16:00Z",
+ "updated": "2026-12-29T04:26:03Z",
  "source": "ESPN game summaries",
  "games": {
   "401873155": {
-   "final": false,
+   "final": true,
    "players": {
     "sam laporta": {
      "team": "DET",
