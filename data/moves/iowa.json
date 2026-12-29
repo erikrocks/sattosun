@@ -1,7 +1,15 @@
 {
  "school": "iowa",
- "updated": "2026-12-27T17:23:05Z",
+ "updated": "2026-12-29T18:49:51Z",
  "moves": [
+  {
+   "date": "2026-12-29",
+   "name": "Sebastian Castro",
+   "team": "PIT",
+   "pos": "DB",
+   "type": "removed",
+   "text": "No longer on the PIT roster"
+  },
   {
    "date": "2026-12-27",
    "name": "Tyler Goodson",

@@ -2,26 +2,9 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-29T04:36:18Z",
+ "updated": "2026-12-29T18:49:48Z",
  "source": "ESPN scoreboard",
  "games": [
-  {
-   "id": "401873155",
-   "kickoff": "2026-12-29T01:15Z",
-   "state": "post",
-   "detail": "Final",
-   "network": "ESPN",
-   "watch": [],
-   "venue": "Ford Field, Detroit, MI",
-   "away": {
-    "abbr": "NYG",
-    "score": 10
-   },
-   "home": {
-    "abbr": "DET",
-    "score": 17
-   }
-  },
   {
    "id": "401873140",
    "kickoff": "2026-12-25T01:15Z",
@@ -275,6 +258,23 @@
    "home": {
     "abbr": "DAL",
     "score": 24
+   }
+  },
+  {
+   "id": "401873155",
+   "kickoff": "2026-12-29T01:15Z",
+   "state": "post",
+   "detail": "Final",
+   "network": "ESPN",
+   "watch": [],
+   "venue": "Ford Field, Detroit, MI",
+   "away": {
+    "abbr": "NYG",
+    "score": 10
+   },
+   "home": {
+    "abbr": "DET",
+    "score": 17
    }
   }
  ],

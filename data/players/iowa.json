@@ -1,6 +1,6 @@
 {
  "school": "iowa",
- "updated": "2026-12-28T21:29:20Z",
+ "updated": "2026-12-29T18:49:51Z",
  "source": "Sleeper API + ESPN rosters",
  "players": [
   {
@@ -598,20 +598,6 @@
    "draftChecked": true,
    "entered": 2024,
    "lastCollege": 2023
-  },
-  {
-   "name": "Sebastian Castro",
-   "team": "PIT",
-   "pos": "DB",
-   "num": 49,
-   "status": "Active",
-   "injury": null,
-   "college": "Iowa",
-   "espn_id": "4426882",
-   "draft": null,
-   "draftChecked": true,
-   "entered": 2025,
-   "lastCollege": 2024
   },
   {
    "name": "Yahya Black",
