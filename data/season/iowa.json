@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-29T03:55:55Z",
+ "updated": "2026-12-29T04:05:58Z",
  "through": "Week 16",
  "players": {
   "george kittle": {
@@ -1116,23 +1116,23 @@
      "live": true,
      "cats": {
       "receiving": {
-       "REC": "2",
-       "YDS": "15",
-       "AVG": "7.5",
+       "REC": "3",
+       "YDS": "25",
+       "AVG": "8.3",
        "TD": "0",
-       "LONG": "8",
-       "TGTS": "3"
+       "LONG": "10",
+       "TGTS": "4"
       }
      }
     }
    ],
    "totals": {
     "receiving": {
-     "REC": "56",
-     "YDS": "600",
+     "REC": "57",
+     "YDS": "610",
      "TD": "4",
      "LONG": "47",
-     "TGTS": "86"
+     "TGTS": "87"
     },
     "rushing": {
      "CAR": "1",
@@ -6855,8 +6855,8 @@
      "key": "sam laporta",
      "name": "Sam LaPorta",
      "team": "DET",
-     "value": "600",
-     "line": "56 REC · 600 YDS · 4 TD"
+     "value": "610",
+     "line": "57 REC · 610 YDS · 4 TD"
     },
     {
      "key": "noah fant",
