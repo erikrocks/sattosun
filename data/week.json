@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-29T02:35:22Z",
+ "updated": "2026-12-29T02:45:38Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873155",
    "kickoff": "2026-12-29T01:15Z",
    "state": "in",
-   "detail": "0:40 - 2nd",
+   "detail": "Halftime",
    "network": "ESPN",
    "watch": [
     {
