@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 16,
  "seasonType": "regular",
- "updated": "2026-12-29T03:35:50Z",
+ "updated": "2026-12-29T03:45:53Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873155",
    "kickoff": "2026-12-29T01:15Z",
    "state": "in",
-   "detail": "15:00 - 4th",
+   "detail": "11:45 - 4th",
    "network": "ESPN",
    "watch": [
     {
@@ -24,7 +24,7 @@
    "venue": "Ford Field, Detroit, MI",
    "away": {
     "abbr": "NYG",
-    "score": 0
+    "score": 7
    },
    "home": {
     "abbr": "DET",
