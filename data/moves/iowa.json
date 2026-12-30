@@ -1,7 +1,15 @@
 {
  "school": "iowa",
- "updated": "2026-12-29T18:49:51Z",
+ "updated": "2026-12-30T18:26:26Z",
  "moves": [
+  {
+   "date": "2026-12-30",
+   "name": "Tyler Linderbaum",
+   "team": "LV",
+   "pos": "OL",
+   "type": "status",
+   "text": "Placed on the reserve list"
+  },
   {
    "date": "2026-12-29",
    "name": "Sebastian Castro",
