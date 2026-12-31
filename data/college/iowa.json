@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2026-12-31T10:15:30Z",
+ "updated": "2026-12-31T18:43:45Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -14054,6 +14054,72 @@
  ],
  "news": [
   {
+   "headline": "After a 33-day layoff, Notre Dame faces streaking Iowa in a Cotton Bowl playoff quarterfinal",
+   "url": "http://www.espn.com/ncf/preview?gameId=401874320",
+   "published": "2026-12-31T17:58:33Z",
+   "source": "ESPN"
+  },
+  {
+   "headline": "Kirk Ferentz, the last man standing",
+   "url": "https://www.espn.com/college-football/story/_/id/50923028/iowa-ferentz-college-football-playoff",
+   "published": "2026-12-31T17:08:34Z",
+   "source": "ESPN"
+  },
+  {
+   "headline": "Photo Gallery: Day One in Dallas for the Iowa vs. Notre Dame College Football Playoff Quarterfinal Game",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQSjRwZ2FqU2I5SVFMVWZ2M19fSV8tM0R4UW9OS0JyQzFpcXhNaHBDUTFYWmFBQnpWdDVMaDlxR2E4dXphdHR0aDJ1NUh1MFRvdEhEbVRWck1hUnI5NXFScEdGRjNpMHppNkNTZWpHVmpiY25td1FjaURxVkNBOW4taEpPblhzXzhvZnlGS3QyVWFnOTZVVTZ2X3hNXzhPMHh2UGxCWXZJWmZsbmt6WUVQLTZ4TnRkdk5lUlJjWmlvRjUwc2dRNVpDbHA5RnhjYjFqLU9LVEhHbzZneVhoSnQweW5kSU56cFl6QzNYSUNMdWluRXBmcVlqM0VJNmM1VUZQalB2ZTA2VVhMdW1OVUp0VEp2VkhIWXNG?oc=5",
+   "published": "2026-12-31T16:46:00Z",
+   "source": "Southeast Iowa Union"
+  },
+  {
+   "headline": "College Football Playoff: Why Iowa Can (and Cannot) Beat Notre Dame in the Cotton Bowl",
+   "url": "https://www.blackheartgoldpants.com/football/74118/college-football-playoff-why-iowa-hawkeyes-football-can-beat-notre-dame-cotton-bowl-prediction",
+   "published": "2026-12-31T16:39:06Z",
+   "source": "Black Heart Gold Pants"
+  },
+  {
+   "headline": "Hot and Cold Takes for Notre Dame VS Iowa",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ3VkS2JEcHpIS2g5UGs2R3FxUm9EeEdWdnRRNksyNTVqYjBUR1BOTklwYlp2NHk3NHpOTXY5bTJ1TjROTkRBaVVSQzZtTW9FOW1oTFhNV1NoU1otR1BySGd3RFYwMkpVOVl1YjY4cV9hSFRjdUpwU2c2NVhyNTRHSlhVSk55SEUzb3lWdlZRYmdiQVFZTU9IU1NwX00xQ3BVaWxrbXROVktSWnhOYVpMbWdzRDF4UGNaajRmMUdTTWhnUm90WTN5TmJFeGtVRHNJaUR4ajFZUFRMTEh2Z0E?oc=5",
+   "published": "2026-12-31T14:49:43Z",
+   "source": "One Foot Down"
+  },
+  {
+   "headline": "3 Bold Predictions for Iowa Football vs. Notre Dame in the CFP",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYUgtV0VQeDhvaGZHaWR4WVpLQS15U1VMU0o3eEtmLXVaMlJxaWZJTVZrV2Ywa3FGa0FReHJTUjlDUi1sOE9KMTdnWjd2bjgtdS02SUdEQWpoQkNCQnVDeTVVaVBHcU0wN2JTWEsyQnlLdmpzajhYSUJEQU0xbHhnQzNmZllLOWxYTTN5WkE0RXV2RV9LNEQyR1R3WDVCdU0?oc=5",
+   "published": "2026-12-31T13:00:04Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "Iowa Football Transfer Portal Target Already Has Strong Hawkeye Ties",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMHNsTWcwMWZGcG80QWZtVWpqeXVsS0c1Q1c5ejd3V1RMbFRrNmk3bDl1eUw1RTU0Um94V0xoMlA5Q1FUR1dFZ0JMR0xkSWdLdS0tR0xSbTZESEhPNkE3QzF0ZThnWVNzeFpxcXQ2eWd1UTM1eVhJSVYyd0VVeWZxQWRWM3l5eHRmeEs5TlB6NXMyRWN0dnZhZ2l5a2g3dWRpOGZFMA?oc=5",
+   "published": "2026-12-31T12:20:02Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "Iowa Football-Notre Dame Prediction: Can The Hawkeyes Continue Their Magical Season?",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXlkNnpVdEhXREdwZmc1SGhMVmdiOW05QkYxNUMwN0xqUlBMdVd2eW9nODR3b1FLRHBpd3NDbHY2eTgwWjVyTDVwU1MzUnpVZjRkNGVBUWhfMGJOdlVySF9lbTVIb1J6d19TdElUYTRrTUpGdk53SDdOZFk1aHdTdW9JS2RsYlg2amtFZ3YtbWVOSWJSdkRDY2FLWWZqTEJlMVFv?oc=5",
+   "published": "2026-12-31T12:00:40Z",
+   "source": "Yahoo Sports"
+  },
+  {
+   "headline": "Iowa Hawkeyes Football: Notre Dame Fighting Irish Game Preview",
+   "url": "https://www.blackheartgoldpants.com/football/74097/iowa-hawkeyes-football-notre-dame-fighting-irish-game-preview",
+   "published": "2026-12-31T12:00:00Z",
+   "source": "Black Heart Gold Pants"
+  },
+  {
+   "headline": "Dual Elite Eights for Hawkeyes top an exciting year",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZVk0R1Bwb09icnlvSHA3X1lpOWg0ZnlEdzNRT19DbWg5OEU1WXFEb1lKWlE5THVIakt3dEpSVjFOZEVtTUlKRkRKX19kbndzTTdSX25fa0Q4cXRzdmkzMlF0VTFIbEkzWDVwcm9xZUlCaTJNV3VNQ3dKWmFBYzlGZEdxVG9DcFhBczYtOFM2MDU3LWxoS3c1TUlLcXBVRTVfY080bGZZbUFDczNGZkdIMGFsbU83Ul9nb3BiOFltMko4cTlfRzB5S1k2anF4bzhoXzRmX1NCbzNfdE9RdTAzZ2NILVE2MnRDNWl0UHZR?oc=5",
+   "published": "2026-12-31T12:00:00Z",
+   "source": "The Gazette"
+  },
+  {
+   "headline": "Where to watch Notre Dame vs. Iowa Friday: Time, TV for Cotton Bowl",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNTklpTk4xVEJCSjFrVjN3eHNoQTB6d1JzWTZIb3dIcUlvLXNTMEo3RmlNUHB0R255ZXZmNTBYOUNKa0lVMFFfckpxcWU5ZDAzRFFBS2JLTFg5cTBpdU5ScjJvbTVwSWhRdFpVNG9vZlNab282MzJESmx1ajBtSmQxV0JYd1hhTlVRUlhpSkRaZ1FxXzdJcUs1LXJ0cGZON3FBSENrcmdvZWItdEctWlFhWllKTGYwS3hveVJobkxYS1BpWU4yalE1SDRnZVB2OHdTZHVzX0MxeXVsOGdDbTlFaDN4LWhfWkRsckp2cW1Ob09LcDBqT1JxSWpDRjA1czVTd0xTWmZPSFA2R3lORGtQWV9FOWx1eERULUc1QldpOE96UQ?oc=5",
+   "published": "2026-12-31T11:06:00Z",
+   "source": "Fighting Irish Wire"
+  },
+  {
    "headline": "Iowa vs. Notre Dame history: Head-to-head games in college football, last meeting, team records and more",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2dXWGQzZWRsVlFuVjFiUGw4YlRpQ0tOX1k5YkR3Tm9jYmFacWhOUmd5dFJ1c292U0d6SUprbUNxTktEY3EzWldMZlFUNndzOGZ2RVhYYlhyVmo2WkVCNXhpZlgxSTY1Zm5GVURJLWpkeUhoSFUtc3VwRmhrR21EUHZxaXlHZkNLV1BPa1FxOC1nc1RzcHdz?oc=5",
    "published": "2026-12-31T08:00:01Z",
@@ -14067,8 +14133,8 @@
   },
   {
    "headline": "Five things to watch in No. 11 Iowa’s Cotton Bowl matchup with No. 3 Notre Dame",
-   "url": "https://dailyiowan.com/2026/12/31/five-things-to-watch-in-no-11-iowas-cotton-bowl-matchup-with-no-3-notre-dame/",
-   "published": "2026-12-31T06:52:27Z",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWFKYWx6SnRLOGVUOUNBREN5RkdLNnFaRUQ5SXdQQk0wZkctYWUtdV9aV1hub1VpSk5fV1h2Z2tXMWJHeUNkdUNPRnRRcndrRjZHdjRlNkp6ZE55TWlfdEdqTnc4OG1iaWJTTk1DNGlGZkxvVTk2X3NpQlRKZ1RwMFlTYW0xcGI0c1VuNVlMRWhDR3hleU1qdTJBc0pjN1ZYNHpHeU1ya09IUnFnbFR3VA?oc=5",
+   "published": "2026-12-31T06:52:56Z",
    "source": "The Daily Iowan"
   },
   {
@@ -14076,6 +14142,12 @@
    "url": "https://dailyiowan.com/2026/12/31/iowa-fan-guide-to-arlington-and-dallas-for-the-cotton-bowl/",
    "published": "2026-12-31T06:47:39Z",
    "source": "The Daily Iowan"
+  },
+  {
+   "headline": "Iowa football arrives for Cotton Bowl, looks ahead to Notre Dame",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTXVfbmhOLXctdE4tNV84d2pQNkJGaU9vYk5YSXZYaE9aa01IOTdBZG5nb1RFX2tMZzZac2VsUi1vY0JvdHhnZVF4UGRhb3VOX2xmVTFNaDNuVk5QOVdLN3RLbXhHdWJ2bUN2cjBXVjYwQ2c1cUtMN2F4bDNzSTBEbU9uckRRTWZGdmVKVzMxR2JFdDhrTjJwWm42SG1CNllSRVZMVlY4eFR5akRMaU41QWtjbWxMd0FJSTl1Tk5iRDd1ZnZqemxWNFFHdnUzbkxpb0ZBQzZZTnNETlJXR3dwMzcwMkNyUXhQODlyclhnMGplMXd3Q1B1b1JQNGZJdw?oc=5",
+   "published": "2026-12-31T06:23:57Z",
+   "source": "The Gazette"
   },
   {
    "headline": "Iowa Hawkeyes arrive in Grapevine ahead of Cotton Bowl matchup against Notre Dame",
@@ -14090,28 +14162,10 @@
    "source": "The Daily Iowan"
   },
   {
-   "headline": "Iowa football star joins Broncos in USA TODAY's NFL mock draft",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV3ktci00UUstNmVUcV9Uek1iMzVEdVg2OFJWMC14YmN0WlcxSkhwcFJESEE4VkVqdGVva1Z3eko5UHh5VlJPQ2ZiMWM0elJTekd5Q0JUVjZSZVdxVzJmcV9SMFk3SWN3ZVc2c3BPTG9WeWNRSUV6SUdldlBabGV2M3RHd1lLYVlBUzlNSzhn?oc=5",
-   "published": "2026-12-31T01:20:00Z",
-   "source": "Yahoo Sports"
-  },
-  {
-   "headline": "How to watch CFP Quarterfinal No. 11 Iowa vs. No. 3 Notre Dame: TV channel and streaming options for January 1",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXJVRE81eHZzS0Q2UzkyZlZnSUhFVWdQVE5BVWNnZmJOVHhrQXVYc3lUdFI4Tjd0c3Y1anREYlRjODVoa2UtX3VmV3hNaC12N19CUzhwcHhLYjd0TUNmM3dLcUF1aU9pc0htR2tCV2FnTEVsZ2NUUUdBQkpGanR6ZU5ZdzFOamhqRXZ5Q3Q3WUl3YldlMzhKZGdXdVV4Zw?oc=5",
-   "published": "2026-12-31T00:41:06Z",
-   "source": "The New York Times"
-  },
-  {
    "headline": "Iowa Hawkeyes prepare to meet Notre Dame in College Football Playoff quarterfinals",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWU5yYnF0ZGVFNTN6WTQwbHRFeDVjVldvT09ncWlVZW94NFdzYVFNRW9QeVpqa2FPTDliQURNQVBkSVp5STRoX2p3MGd2a0I4UzM4MjRUQWlvOS1tOEJsSVNOalBxbU5YbTBRVnUzZS1sc3FzU3pWb3ktQ3NMQmVDVUt3YzBjZEx4QXIwTFNfd05YT2g0b18zS0dCT1A5Y0hDd2NISHpzWlFuZmZRQUxOQUxYR3pZMHRVQmx4ZFdsV2hpcVU5TjU4MF9xQmZIRnhZbkxxdGpjQmNucjNlY1lMbTh4RXlCT2lVbWNkbmVmRzZFR1VKc2xWZlYxV0RmeXc?oc=5",
    "published": "2026-12-31T00:32:45Z",
    "source": "WQAD"
-  },
-  {
-   "headline": "College Football Playoff: What Notre Dame needs to avoid to beat Iowa",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV0FEcFREdzdVbE1MXzdyVUppVGNWVVMtMUNCS2F1aGxzbVdxNmI2Q0xVd3J3LV9OZVVXMWdoX0VpTGl2dEEzT05JYnhhWkwwdnVNM2dndUFBTlNYRENtWExDYjFHaWM1Ym9oZ3VMU2hOYXhJdVpFN2pOeWlMdk1sRnM1R05XcDgzcklqbVREdDdCOHVzdGxTMlhvLWZtSmZsUFQw?oc=5",
-   "published": "2026-12-31T00:21:00Z",
-   "source": "Yahoo Sports"
   },
   {
    "headline": "On this Iowa off day, Hawkeyes arrive for CFP quarterfinal at Cotton Bowl against Notre Dame",
@@ -14120,22 +14174,16 @@
    "source": "Bozeman Daily Chronicle"
   },
   {
+   "headline": "LeVar Woods, Pat Fitzgerald put on their dad hats to support Hawkeyes in College Football Playoff run",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOcjJ1NkdWcjJ3RnprMDRzeEhQOUhkNHZTVEpVQzQ0NkpXcmJXUHpHd1FzQmp0bkZSUFY4SzFLanhGME9fajNmTzlEZF9RMUpoWUwzcE5odUtOd1BEbWo2NFhrMWlhZkZMcHRwUUpENUx6RlFlOThWN2czWlhCdTBrLUpVWlhTZVRTLXRURzRKaGY3MllRT0pSQ0N3XzhaaGdQVWRyUHRLM19sOXl2ZndYXzJzR3FrdVcySmQxNEFJbE5lZGVFX2hBbV81SUNFTFg5LXUxWnRsVWtHOU1BTWJRZzFXYkpPcWdmdjI2c09QWnJiOXMwUnpxVmxxMG5sNTlMTmlCYW5rNnlKdDd5cV9JTlp3VHFxOVdWRGRZRUFkcw?oc=5",
+   "published": "2026-12-31T00:05:00Z",
+   "source": "The Gazette"
+  },
+  {
    "headline": "PHOTO GALLERY: Iowa Football arrives in Dallas",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcDkxY2hXWXJ0US1wYnhCM0E3bTZrcWw1bDlCQ2xNeE5YdzdlMUo5MDJzNlMtMWNtWXlJeGJTY1BzQVR0VXRxTy1SY0FJZ3daUUFoZnhpRkRUcGRYVk9OejR4U3NHRkJnYkR1ZUhKeUxFeF9TYjc0bDZUa2Z4ajBWQ2lqS0tkWWgtODlBUDRRSnpfRURlelE?oc=5",
    "published": "2026-12-31T00:01:39Z",
    "source": "On3"
-  },
-  {
-   "headline": "College Football Playoff: Notre Dame to meet Iowa at Cotton Bowl Friday",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYXozS2xGc0J4cm9SaW5iUm9VN2ZmcDRKT3g0RUpmdXZEbzgxUkphb0dtVmlZZndma1A1S2lVVzdZM2EwR0lDWGhpeFhUR2dDcFB2MG1pYWhId3dQZEpUWTR0SXRRdlRPWEhsYlh6S2pPQ19FQjNrQTZjQ1otS3JRNmUyN05PSnR0dmxZOG5PUkljWXFqcnBzS2hMZGdobmIzeFllY2NCcktEY0s5WlROVEpZNE9GNU9iRkdQazdlTUhUejNWdnlhejhyX3Zva3FEVDc5eTRFSjZHRURvQkE?oc=5",
-   "published": "2026-12-30T23:37:10Z",
-   "source": "WSBT"
-  },
-  {
-   "headline": "Iowa HC Kirk Ferentz Compares Notre Dame to 5-10 NFL Team With Worst Defense in the League",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbllOQkV4M2FFcGlucENJRzZhYUxFTUdKUTloRlhkcVdMUExHeGdyT3g4SVJJOGhLUnU4cEpwZUtFOEp1b1Frb2QzSFVKM21LM0tWcmhrX3R2VUZhdGVPaF9mRGJocW8yZ2s5SHZ0d0U2NzNfMlR6VXp5c3pvWVpaNW9UQ0UwcEV3aGxUbGtSQUpQazRtdDhqMVNTRQ?oc=5",
-   "published": "2026-12-30T23:13:32Z",
-   "source": "Yahoo Sports"
   },
   {
    "headline": "Iowa Football: How the Hawkeyes defense, toughness and stubborn style cause havoc for opponents",
@@ -14144,58 +14192,10 @@
    "source": "Black Heart Gold Pants"
   },
   {
-   "headline": "Why No. 11 Iowa football isn’t afraid of the underdog mentality",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOci1oMkRxRWtMMHk2Y3hBLWwyOVZXVkhGT2FjREhIWGI4RkJwektmcTQwVUxFUHdyQTdJN2ZsOUlQTTZOR2VNQ05wbVJsOGxXdXktOFBKOFhqTzdlLWVPZkR4ZGJSV1FwbmpDd3p1TTA5TzI2c0ZsYkUyUWJkWTQzMjdWVjZ5ZGpxZURGZ011MW9jSjlRb05kaDJXZFluX1Z3OE1VejNjaUpXcW9rTU5pMzR6TVhMcEZsbDNUQVNTNndKRG96dUlHcTNfZm5sQ0tRc1lRU3U3TDVQNGdJM1FpN3hseDl0ZVktVzlOVUdCZjlySHFSU3dDVk1TSTM?oc=5",
-   "published": "2026-12-30T18:28:04Z",
-   "source": "The Gazette"
-  },
-  {
    "headline": "Hawkeye Football: Who Has Notre Dame Actually Beaten?",
    "url": "https://www.blackheartgoldpants.com/football/74119/notre-dame-football-schedule-ranked-teams-iowa-hawkeyes-cotton-bowl-college-football-playoff-byu-miami",
    "published": "2026-12-30T18:01:06Z",
    "source": "Black Heart Gold Pants"
-  },
-  {
-   "headline": "Here Come the Irish: Notre Dame's Top Players Iowa Football Must Slow Down",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbkJDNHhEUXVVNVJoU2pGY0NiOTRmUjlwVm5wWXJ0MURUZkxxQU92dGw3WnlRRVVRUFV4a04xVTRrOWNCQVRrM2Q0bE9fcnk5N0ViWDM4UXpRY1ZIRWp2Z3dSV1FuMVlydnViNV9nOHZnOTREZDNHTWQtLUpYVFkwR2hua08yaVZqVXJHaHk3MEVpU0F6dm1uc0I0MlRyM0VVVWMyYg?oc=5",
-   "published": "2026-12-30T16:00:01Z",
-   "source": "Sports Illustrated"
-  },
-  {
-   "headline": "Notre Dame vs. Iowa CFP Predictions Roundup: Can the Irish Avoid a Hawkeye Upset?",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZFg2QXVldGhfMm1nbXd5N0ZLT1p6d2dwYnN4S3RkVE9IdWhKVjk4dHVpd1B6MFlPM2lidldlWWIxbDFabmFjUWdrVFlwT1YzMUJOaTRXRU5LU3pWZUJZRWYyWDZzU0tyVlY2WGhZcWpsTDYzRXNPY2xkT1BMSHNEejlZWk1IcUUtc3VocnlyQUQwSXdWdEdEOEpub0MzWjNZ?oc=5",
-   "published": "2026-12-30T14:45:00Z",
-   "source": "Sports Illustrated"
-  },
-  {
-   "headline": "3 Iowa Hawkeyes Built to Test Notre Dame in the College Football Playoff",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNW1tRnI4Q25scFYxZ2U4U0hSMmVRSlJyZXpGZUM0OTVfWWlPWjlJUkc5QU9FNHNVWU5uQm9FUFFSd1pSWGRENXZZRy05UFB6N0plU0JtNnpJOU1DUl93eXF6TzMxZTFTYUxoVjJudzZiYVYxLWFXN0VKVTZRUG9BUUlneHF5bzVITnZMbGl1YWRGME11RFJJbWNZY3Jodw?oc=5",
-   "published": "2026-12-30T14:30:00Z",
-   "source": "Sports Illustrated"
-  },
-  {
-   "headline": "Final Iowa Football vs. Notre Dame CFP Predictions Roundup: Are Experts Still Doubting the Hawkeyes?",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1dGTjVYakF0TU85Y0o4emtaVVFST3NrR3BOb0ljZGdqUDA0Y01CR0tNVDJPYmljUG5uMTJkR2xCeFpKNF9uLVpESzAxaTRQRmo1LUF0ZVo3aE9PaG5mN0JuZWFFLUN1WkhjY24zYVpwbW5WOGxmREMxVHRYQVhadEJJQzlXWTFNcW9CNFdMMzZobGtqZzFmaXdmR29hNUhqUExGUUxXN1E?oc=5",
-   "published": "2026-12-30T13:00:03Z",
-   "source": "Sports Illustrated"
-  },
-  {
-   "headline": "Notre Dame Football: Iowa Hawkeyes Q&A with Black Heart Gold Pants",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVpjMHQ4OTBrTDZFdDBOX2tDVEJfbER2YWNCaHc5c2ZEak5ldVp2OWp5VTFjY0dXZUhwNGk3aEhEbHB1bDNKMXdIem04ZUM2YzNiSFNkRnh6Q1RCZEpvZmhCT3BMekRhSW50aVJlUElYNHpKUE4tOG00OWpQNmQ3SEQtM2s3VWhFX3hFX1FPajN2aDNhOEh0cDVBU3QzeEhpNE1hZWpnYWoweGVkZWgzeDVCby1IckJXNTI1YXJBbVRKZHNrN3JnX083Nk9vUQ?oc=5",
-   "published": "2026-12-30T11:57:42Z",
-   "source": "One Foot Down"
-  },
-  {
-   "headline": "Notre Dame vs Iowa Cotton Bowl Prediction: College Football Playoff",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQUJWazFsdTFkcmg0MkZqaW5GRHFndUdma0RGaWhrRGNfR3dHTlN5UGE1TUtmS1BnSlVwVlhkR2dRSHRXNzUwNjkxcEFnMnhJdjJ5TkJMRWJESkNyWEtVRlFwTXBZN3BxbGJIN2dQZVlJb3BLajVqbHJXY0RTR21tNUp4czBuVW9yLXRGXzdhb2p6SDNJRmQxMks5SzVvTTVpcWZNY3pGQUp5VjNfc0x0c3FFMXIzVHFFRlREbQ?oc=5",
-   "published": "2026-12-29T23:39:51Z",
-   "source": "College Football News"
-  },
-  {
-   "headline": "Five players to watch for in No. 11 Iowa football’s CFP Quarterfinal matchup against No. 3 Notre Dame",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQX1pTaUszRFpCXzA0NExXQjh5cF82QnZQWDhCRHFrNWZCMnNvamhFQy01cTlHTGN6aFprekd0WHdORk5vNzNFZ19HcUxRYkpwNkFKRDJiQVhQRzcyVEY0eWNqTExfZ2ZlODVqaDJfR2N2aXNxazF3ZV9sMFF3VzlRMXVOTDFjTkhmY1VuR2EzbGNOeVRtcjB0WHlYT2twdlpBNWZxYnlXZ0VUSTNQYVAzUWZxc1JxZ2hDaEFFTWxHMmh1azM4SUJ0TVUwUHJEYUxSMFkycGF6emlfRnVCRDdIOXN0Z2pNNldWanFEanc1TUhJdUdZeVFqSml2Z21WV0h5YTVIR3pwclNxVnF0WnhIQVVKWlVaby1l?oc=5",
-   "published": "2026-12-29T22:55:08Z",
-   "source": "The Gazette"
   }
  ],
  "rooting": null,

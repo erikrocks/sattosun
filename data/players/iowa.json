@@ -1,6 +1,6 @@
 {
  "school": "iowa",
- "updated": "2026-12-30T18:26:26Z",
+ "updated": "2026-12-31T18:43:40Z",
  "source": "Sleeper API + ESPN rosters",
  "players": [
   {
@@ -165,7 +165,7 @@
    "pos": "RB",
    "num": 32,
    "status": "Active",
-   "injury": null,
+   "injury": "Questionable",
    "college": "Iowa",
    "espn_id": "4429676",
    "draft": null,
@@ -179,7 +179,7 @@
    "pos": "DB",
    "num": 21,
    "status": "Active",
-   "injury": "Questionable",
+   "injury": null,
    "college": "Iowa",
    "espn_id": "4382401",
    "draft": {
@@ -598,6 +598,20 @@
    "draftChecked": true,
    "entered": 2024,
    "lastCollege": 2023
+  },
+  {
+   "name": "Sebastian Castro",
+   "team": "PIT",
+   "pos": "DB",
+   "num": 49,
+   "status": "Practice Squad",
+   "injury": null,
+   "college": "Iowa",
+   "espn_id": "4426882",
+   "draft": null,
+   "draftChecked": true,
+   "entered": 2025,
+   "lastCollege": 2024
   },
   {
    "name": "Yahya Black",

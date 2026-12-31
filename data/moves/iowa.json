@@ -1,7 +1,15 @@
 {
  "school": "iowa",
- "updated": "2026-12-30T18:26:26Z",
+ "updated": "2026-12-31T18:43:40Z",
  "moves": [
+  {
+   "date": "2026-12-31",
+   "name": "Sebastian Castro",
+   "team": "PIT",
+   "pos": "DB",
+   "type": "added",
+   "text": "Joined PIT (practice squad)"
+  },
   {
    "date": "2026-12-30",
    "name": "Tyler Linderbaum",
