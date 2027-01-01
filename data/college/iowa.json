@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2027-01-01T19:41:00Z",
+ "updated": "2027-01-01T19:51:03Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -386,7 +386,7 @@
    "kickoff": "2027-01-01T17:00Z",
    "state": "in",
    "title": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
-   "detail": "3:17 - 3rd",
+   "detail": "15:00 - 4th",
    "network": "TNT",
    "watch": [
     {
@@ -13943,9 +13943,9 @@
      "rows": [
       [
        "Hank Brown",
-       "9/14",
-       "83",
-       "5.9",
+       "10/16",
+       "88",
+       "5.5",
        "0",
        "0"
       ],
@@ -13970,19 +13970,27 @@
      "rows": [
       [
        "L.J. Phillips Jr.",
-       "13",
-       "53",
-       "4.1",
+       "14",
+       "67",
+       "4.8",
        "1",
        "14"
       ],
       [
        "Hank Brown",
-       "4",
-       "23",
-       "5.8",
+       "5",
+       "33",
+       "6.6",
        "0",
        "18"
+      ],
+      [
+       "Xavier Williams",
+       "4",
+       "7",
+       "1.8",
+       "0",
+       "3"
       ],
       [
        "Braeden Jackson",
@@ -13991,14 +13999,6 @@
        "1.5",
        "0",
        "3"
-      ],
-      [
-       "Xavier Williams",
-       "2",
-       "2",
-       "1.0",
-       "0",
-       "2"
       ],
       [
        "Cam Buffington",
@@ -14010,9 +14010,9 @@
       ],
       [
        " Team",
-       "1",
+       "2",
        "-1",
-       "-1.0",
+       "-0.5",
        "0",
        "0"
       ]
@@ -14066,6 +14066,14 @@
        "9.0",
        "0",
        "9"
+      ],
+      [
+       "Addison Ostrenga",
+       "1",
+       "5",
+       "5.0",
+       "0",
+       "5"
       ]
      ]
     },
@@ -14535,6 +14543,36 @@
      ],
      "rows": [
       [
+       "Boubacar Traore",
+       "5",
+       "2",
+       "1",
+       "1",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "Kyngstonn Viliamu-Asa",
+       "5",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Leonard Moore",
+       "4",
+       "3",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
        "Jayden Sanders",
        "4",
        "3",
@@ -14545,29 +14583,9 @@
        "0"
       ],
       [
-       "Boubacar Traore",
-       "4",
-       "2",
-       "1",
-       "1",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Kyngstonn Viliamu-Asa",
+       "Armel Mukam",
        "4",
        "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Leonard Moore",
-       "3",
-       "3",
        "0",
        "0",
        "0",
@@ -14585,12 +14603,12 @@
        "0"
       ],
       [
-       "Armel Mukam",
+       "Adon Shuler",
        "3",
+       "2",
+       "0",
+       "0",
        "1",
-       "0",
-       "0",
-       "0",
        "0",
        "0"
       ],
@@ -14625,12 +14643,22 @@
        "0"
       ],
       [
-       "Adon Shuler",
+       "Jason Onye",
        "2",
        "2",
        "0",
        "0",
-       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Brauntae Johnson",
+       "2",
+       "2",
+       "0",
+       "0",
+       "0",
        "0",
        "0"
       ],
@@ -14655,19 +14683,9 @@
        "0"
       ],
       [
-       "Jason Onye",
-       "1",
-       "1",
+       "Jaylen Sneed",
+       "2",
        "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Brauntae Johnson",
-       "1",
-       "1",
        "0",
        "0",
        "0",
@@ -14678,16 +14696,6 @@
        "Matt Jeffery",
        "1",
        "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Jaylen Sneed",
-       "1",
-       "0",
        "0",
        "0",
        "0",
@@ -14788,12 +14796,14 @@
     "opp": [
      "14",
      "7",
-     "7"
+     "7",
+     "0"
     ],
     "us": [
      "0",
      "14",
-     "7"
+     "7",
+     "0"
     ]
    },
    "scoring": [
@@ -14894,8 +14904,8 @@
    "players": [
     {
      "name": "Hank Brown",
-     "value": "2075",
-     "line": "2075 YDS · 12 TD · 5 INT"
+     "value": "2080",
+     "line": "2080 YDS · 12 TD · 5 INT"
     },
     {
      "name": "Jeremy Hecklinski",
@@ -14914,8 +14924,8 @@
    "players": [
     {
      "name": "L.J. Phillips Jr.",
-     "value": "758",
-     "line": "153 CAR · 758 YDS · 3 TD"
+     "value": "772",
+     "line": "154 CAR · 772 YDS · 3 TD"
     },
     {
      "name": "Kamari Moulton",
@@ -14924,8 +14934,8 @@
     },
     {
      "name": "Xavier Williams",
-     "value": "412",
-     "line": "79 CAR · 412 YDS · 5 TD"
+     "value": "417",
+     "line": "81 CAR · 417 YDS · 5 TD"
     }
    ]
   },
@@ -15414,7 +15424,7 @@
        "id": "401874320",
        "kickoff": "2027-01-01T17:00Z",
        "state": "in",
-       "detail": "3:17 - 3rd",
+       "detail": "15:00 - 4th",
        "bowl": "Cotton Bowl",
        "site": "AT&T Stadium, Arlington, TX",
        "teams": [
