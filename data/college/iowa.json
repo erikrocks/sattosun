@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2027-01-01T18:20:33Z",
+ "updated": "2027-01-01T18:30:36Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -386,7 +386,7 @@
    "kickoff": "2027-01-01T17:00Z",
    "state": "in",
    "title": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
-   "detail": "5:38 - 2nd",
+   "detail": "2:00 - 2nd",
    "network": "TNT",
    "watch": [
     {
@@ -13942,18 +13942,18 @@
      ],
      "rows": [
       [
-       "Boston Everitt",
-       "1/1",
-       "32",
-       "32.0",
+       "Hank Brown",
+       "6/10",
+       "60",
+       "6.0",
        "0",
        "0"
       ],
       [
-       "Hank Brown",
-       "2/5",
-       "8",
-       "1.6",
+       "Boston Everitt",
+       "1/1",
+       "32",
+       "32.0",
        "0",
        "0"
       ]
@@ -13969,20 +13969,20 @@
      ],
      "rows": [
       [
+       "L.J. Phillips Jr.",
+       "11",
+       "46",
+       "4.2",
+       "1",
+       "14"
+      ],
+      [
        "Hank Brown",
        "4",
        "23",
        "5.8",
        "0",
        "18"
-      ],
-      [
-       "L.J. Phillips Jr.",
-       "9",
-       "23",
-       "2.6",
-       "0",
-       "4"
       ],
       [
        "Braeden Jackson",
@@ -14020,20 +14020,36 @@
        "32"
       ],
       [
-       "Tony Diaz",
+       "Reece Vander Zee",
        "1",
-       "8",
-       "8.0",
+       "29",
+       "29.0",
+       "0",
+       "29"
+      ],
+      [
+       "Tony Diaz",
+       "2",
+       "14",
+       "7.0",
        "0",
        "8"
       ],
       [
-       "DJ Vonnahme",
+       "Braeden Jackson",
        "1",
+       "9",
+       "9.0",
        "0",
-       "0.0",
+       "9"
+      ],
+      [
+       "DJ Vonnahme",
+       "2",
+       "8",
+       "4.0",
        "0",
-       "0"
+       "8"
       ]
      ]
     },
@@ -14079,6 +14095,16 @@
        "0"
       ],
       [
+       "Jayden Montgomery",
+       "2",
+       "2",
+       "0",
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
        "Kahmari Brown",
        "2",
        "2",
@@ -14109,7 +14135,7 @@
        "0"
       ],
       [
-       "Jayden Montgomery",
+       "Cam Buffington",
        "1",
        "1",
        "0",
@@ -14119,7 +14145,7 @@
        "0"
       ],
       [
-       "Cam Buffington",
+       "Preston Ries",
        "1",
        "1",
        "0",
@@ -14262,9 +14288,9 @@
      "rows": [
       [
        "CJ Carr",
-       "9/9",
-       "145",
-       "16.1",
+       "10/10",
+       "144",
+       "14.4",
        "1",
        "0"
       ]
@@ -14361,6 +14387,14 @@
        "3.0",
        "0",
        "3"
+      ],
+      [
+       "Aneyas Williams",
+       "1",
+       "-1",
+       "-1.0",
+       "0",
+       "0"
       ]
      ]
     },
@@ -14376,21 +14410,41 @@
      ],
      "rows": [
       [
-       "Boubacar Traore",
-       "3",
+       "Kyngstonn Viliamu-Asa",
+       "4",
        "1",
-       "1",
-       "1",
+       "0",
+       "0",
        "0",
        "0",
        "0"
       ],
       [
-       "Kyngstonn Viliamu-Asa",
+       "Drayk Bowen",
        "3",
+       "2",
        "0",
        "0",
        "0",
+       "0",
+       "0"
+      ],
+      [
+       "Jayden Sanders",
+       "3",
+       "2",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Boubacar Traore",
+       "3",
+       "1",
+       "1",
+       "1",
        "0",
        "0",
        "0"
@@ -14406,9 +14460,9 @@
        "0"
       ],
       [
-       "Jaiden Ausberry",
+       "Leonard Moore",
        "2",
-       "1",
+       "2",
        "0",
        "0",
        "0",
@@ -14416,7 +14470,7 @@
        "0"
       ],
       [
-       "Drayk Bowen",
+       "Jaiden Ausberry",
        "2",
        "1",
        "0",
@@ -14486,16 +14540,6 @@
        "0"
       ],
       [
-       "Leonard Moore",
-       "1",
-       "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
        "Matt Jeffery",
        "1",
        "1",
@@ -14524,16 +14568,6 @@
        "0",
        "0",
        "0"
-      ],
-      [
-       "Jayden Sanders",
-       "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
       ]
      ]
     },
@@ -14548,10 +14582,10 @@
      "rows": [
       [
        "Jonaz Walton",
-       "1",
-       "16",
-       "16.0",
-       "16",
+       "2",
+       "42",
+       "21.0",
+       "26",
        "0"
       ]
      ]
@@ -14604,7 +14638,7 @@
     ],
     "us": [
      "0",
-     "6"
+     "14"
     ]
    },
    "scoring": [
@@ -14662,6 +14696,17 @@
       6,
       21
      ]
+    },
+    {
+     "q": 2,
+     "clock": "2:19",
+     "us": true,
+     "type": "TD",
+     "text": "L.J. Phillips Jr. run for 9 yds, for a TD (H. Brown Run For Two-point Conversion)",
+     "score": [
+      14,
+      21
+     ]
     }
    ]
   }
@@ -14672,8 +14717,8 @@
    "players": [
     {
      "name": "Hank Brown",
-     "value": "2000",
-     "line": "2000 YDS · 12 TD · 5 INT"
+     "value": "2052",
+     "line": "2052 YDS · 12 TD · 5 INT"
     },
     {
      "name": "Jeremy Hecklinski",
@@ -14692,8 +14737,8 @@
    "players": [
     {
      "name": "L.J. Phillips Jr.",
-     "value": "728",
-     "line": "149 CAR · 728 YDS · 2 TD"
+     "value": "751",
+     "line": "151 CAR · 751 YDS · 3 TD"
     },
     {
      "name": "Kamari Moulton",
@@ -14712,18 +14757,18 @@
    "players": [
     {
      "name": "Tony Diaz",
-     "value": "704",
-     "line": "51 REC · 704 YDS · 4 TD"
+     "value": "710",
+     "line": "52 REC · 710 YDS · 4 TD"
     },
     {
      "name": "Reece Vander Zee",
-     "value": "527",
-     "line": "38 REC · 527 YDS · 4 TD"
+     "value": "556",
+     "line": "39 REC · 556 YDS · 4 TD"
     },
     {
      "name": "DJ Vonnahme",
-     "value": "461",
-     "line": "45 REC · 461 YDS · 4 TD"
+     "value": "469",
+     "line": "46 REC · 469 YDS · 4 TD"
     }
    ]
   },
@@ -14742,8 +14787,8 @@
     },
     {
      "name": "Jayden Montgomery",
-     "value": "89",
-     "line": "89 TOT · 12.5 TFL · 3.5 SACKS"
+     "value": "90",
+     "line": "90 TOT · 13.5 TFL · 3.5 SACKS"
     }
    ]
   },
@@ -15192,7 +15237,7 @@
        "id": "401874320",
        "kickoff": "2027-01-01T17:00Z",
        "state": "in",
-       "detail": "5:38 - 2nd",
+       "detail": "2:00 - 2nd",
        "bowl": "Cotton Bowl",
        "site": "AT&T Stadium, Arlington, TX",
        "teams": [
@@ -15207,7 +15252,7 @@
          "id": "2294",
          "name": "Iowa",
          "seed": 11,
-         "score": "6",
+         "score": "14",
          "winner": false
         }
        ]
