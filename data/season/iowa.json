@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2027-01-01T04:35:52Z",
+ "updated": "2027-01-01T04:46:24Z",
  "through": "Week 17",
  "players": {
   "george kittle": {
@@ -2163,8 +2163,8 @@
      "team": "BAL",
      "opp": "CIN",
      "at": true,
-     "result": "",
-     "live": true,
+     "result": "L 30-37",
+     "live": false,
      "cats": {
       "defensive": {
        "TOT": "1",
