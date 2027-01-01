@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2027-01-01T18:00:26Z",
+ "updated": "2027-01-01T18:10:30Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -386,7 +386,7 @@
    "kickoff": "2027-01-01T17:00Z",
    "state": "in",
    "title": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
-   "detail": "13:17 - 2nd",
+   "detail": "9:43 - 2nd",
    "network": "TNT",
    "watch": [
     {
@@ -13942,10 +13942,18 @@
      ],
      "rows": [
       [
-       "Hank Brown",
-       "2/4",
+       "Boston Everitt",
+       "1/1",
+       "32",
+       "32.0",
        "0",
-       "0.0",
+       "0"
+      ],
+      [
+       "Hank Brown",
+       "2/5",
+       "8",
+       "1.6",
        "0",
        "0"
       ]
@@ -13961,28 +13969,36 @@
      ],
      "rows": [
       [
-       "L.J. Phillips Jr.",
-       "8",
-       "22",
-       "2.8",
-       "0",
-       "4"
-      ],
-      [
        "Hank Brown",
-       "3",
-       "21",
-       "7.0",
+       "4",
+       "23",
+       "5.8",
        "0",
        "18"
       ],
       [
+       "L.J. Phillips Jr.",
+       "9",
+       "23",
+       "2.6",
+       "0",
+       "4"
+      ],
+      [
        "Braeden Jackson",
-       "1",
+       "2",
        "3",
-       "3.0",
+       "1.5",
        "0",
        "3"
+      ],
+      [
+       "Xavier Williams",
+       "1",
+       "0",
+       "0.0",
+       "0",
+       "0"
       ]
      ]
     },
@@ -13996,20 +14012,20 @@
      ],
      "rows": [
       [
+       "Cam Buffington",
+       "1",
+       "32",
+       "32.0",
+       "0",
+       "32"
+      ],
+      [
        "Tony Diaz",
        "1",
        "8",
        "8.0",
        "0",
        "8"
-      ],
-      [
-       " Team",
-       "1",
-       "0",
-       "0.0",
-       "0",
-       "0"
       ],
       [
        "DJ Vonnahme",
@@ -14324,6 +14340,16 @@
      ],
      "rows": [
       [
+       "Boubacar Traore",
+       "3",
+       "1",
+       "1",
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
        "Kyngstonn Viliamu-Asa",
        "3",
        "0",
@@ -14344,17 +14370,37 @@
        "0"
       ],
       [
-       "Boubacar Traore",
+       "Jaiden Ausberry",
        "2",
        "1",
-       "1",
-       "1",
+       "0",
+       "0",
        "0",
        "0",
        "0"
       ],
       [
-       "Jaiden Ausberry",
+       "Drayk Bowen",
+       "2",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Bryce Young",
+       "2",
+       "1",
+       "0",
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "Joey O'Brien",
        "2",
        "1",
        "0",
@@ -14404,13 +14450,13 @@
        "0"
       ],
       [
-       "Bryce Young",
+       "Leonard Moore",
        "1",
        "1",
        "0",
        "0",
        "0",
-       "1",
+       "0",
        "0"
       ],
       [
@@ -14434,7 +14480,7 @@
        "0"
       ],
       [
-       "Drayk Bowen",
+       "Sean Sevillano Jr.",
        "1",
        "0",
        "0",
@@ -14549,8 +14595,8 @@
    "players": [
     {
      "name": "Hank Brown",
-     "value": "1992",
-     "line": "1992 YDS · 12 TD · 5 INT"
+     "value": "2000",
+     "line": "2000 YDS · 12 TD · 5 INT"
     },
     {
      "name": "Jeremy Hecklinski",
@@ -14558,9 +14604,9 @@
      "line": "472 YDS · 4 TD · 2 INT"
     },
     {
-     "name": "Jimmy Sullivan",
-     "value": "13",
-     "line": "13 YDS · 0 TD · 0 INT"
+     "name": "Boston Everitt",
+     "value": "32",
+     "line": "32 YDS · 0 TD · 0 INT"
     }
    ]
   },
@@ -14569,8 +14615,8 @@
    "players": [
     {
      "name": "L.J. Phillips Jr.",
-     "value": "727",
-     "line": "148 CAR · 727 YDS · 2 TD"
+     "value": "728",
+     "line": "149 CAR · 728 YDS · 2 TD"
     },
     {
      "name": "Kamari Moulton",
@@ -14580,7 +14626,7 @@
     {
      "name": "Xavier Williams",
      "value": "410",
-     "line": "77 CAR · 410 YDS · 5 TD"
+     "line": "78 CAR · 410 YDS · 5 TD"
     }
    ]
   },
@@ -15069,7 +15115,7 @@
        "id": "401874320",
        "kickoff": "2027-01-01T17:00Z",
        "state": "in",
-       "detail": "13:17 - 2nd",
+       "detail": "9:43 - 2nd",
        "bowl": "Cotton Bowl",
        "site": "AT&T Stadium, Arlington, TX",
        "teams": [
