@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 17,
  "seasonType": "regular",
- "updated": "2027-01-01T03:25:29Z",
+ "updated": "2027-01-01T03:35:31Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873156",
    "kickoff": "2027-01-01T01:15Z",
    "state": "in",
-   "detail": "2:16 - 3rd",
+   "detail": "15:00 - 4th",
    "network": "Prime Video",
    "watch": [
     {
@@ -24,7 +24,7 @@
    },
    "home": {
     "abbr": "CIN",
-    "score": 20
+    "score": 23
    }
   },
   {
