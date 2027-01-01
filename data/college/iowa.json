@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2027-01-01T18:51:33Z",
+ "updated": "2027-01-01T19:00:46Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -14309,7 +14309,7 @@
        "19/21",
        "202",
        "9.6",
-       "1",
+       "2",
        "0"
       ]
      ]
@@ -14427,7 +14427,7 @@
        "1",
        "3",
        "3.0",
-       "0",
+       "1",
        "3"
       ]
      ]
@@ -14678,13 +14678,13 @@
    "scoring": [
     {
      "q": 1,
-     "clock": "7:21",
+     "clock": "7:24",
      "us": false,
      "type": "TD",
      "text": "CJ Carr pass to C. Flanagan for 3 yds, for a TD (S. Porath KICK)",
      "score": [
       0,
-      7
+      1
      ]
     },
     {
@@ -14695,7 +14695,7 @@
      "text": "J. Walton run for 5 yds, for a TD (S. Porath KICK)",
      "score": [
       0,
-      14
+      8
      ]
     },
     {
@@ -15139,9 +15139,9 @@
      {
       "game": {
        "id": "401874321",
-       "kickoff": "2027-01-02T01:00Z",
+       "kickoff": "2027-01-02T21:00Z",
        "state": "pre",
-       "detail": "1/1 - 8:00 PM EST",
+       "detail": "1/2 - 4:00 PM EST",
        "bowl": "Rose Bowl",
        "site": "Rose Bowl, Pasadena, CA",
        "teams": [
