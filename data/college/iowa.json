@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2027-01-01T19:20:54Z",
+ "updated": "2027-01-01T19:30:57Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -386,7 +386,7 @@
    "kickoff": "2027-01-01T17:00Z",
    "state": "in",
    "title": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
-   "detail": "11:20 - 3rd",
+   "detail": "9:13 - 3rd",
    "network": "TNT",
    "watch": [
     {
@@ -13943,9 +13943,9 @@
      "rows": [
       [
        "Hank Brown",
-       "7/11",
-       "62",
-       "5.6",
+       "9/14",
+       "83",
+       "5.9",
        "0",
        "0"
       ],
@@ -13994,6 +13994,14 @@
       ],
       [
        "Xavier Williams",
+       "2",
+       "2",
+       "1.0",
+       "0",
+       "2"
+      ],
+      [
+       "Cam Buffington",
        "1",
        "0",
        "0.0",
@@ -14020,20 +14028,20 @@
      ],
      "rows": [
       [
+       "Reece Vander Zee",
+       "3",
+       "50",
+       "16.7",
+       "0",
+       "29"
+      ],
+      [
        "Cam Buffington",
        "1",
        "32",
        "32.0",
        "0",
        "32"
-      ],
-      [
-       "Reece Vander Zee",
-       "1",
-       "29",
-       "29.0",
-       "0",
-       "29"
       ],
       [
        "Tony Diaz",
@@ -14058,6 +14066,21 @@
        "9.0",
        "0",
        "9"
+      ]
+     ]
+    },
+    "fumbles": {
+     "labels": [
+      "FUM",
+      "LOST",
+      "REC"
+     ],
+     "rows": [
+      [
+       "Cam Buffington",
+       "0",
+       "0",
+       "1"
       ]
      ]
     },
@@ -14115,7 +14138,7 @@
       [
        "Cam Buffington",
        "4",
-       "2",
+       "3",
        "0",
        "0",
        "0",
@@ -14153,7 +14176,7 @@
        "0"
       ],
       [
-       "Rashad Godfrey Jr.",
+       "Jacob Wallace",
        "2",
        "1",
        "0",
@@ -14163,9 +14186,9 @@
        "0"
       ],
       [
-       "Jacob Wallace",
+       "Will Hubert",
        "2",
-       "1",
+       "0",
        "0",
        "0",
        "0",
@@ -14183,9 +14206,9 @@
        "0"
       ],
       [
-       "Landyn Van Kekerix",
+       "Rashad Godfrey Jr.",
        "1",
-       "0",
+       "1",
        "0",
        "0",
        "0",
@@ -14193,7 +14216,7 @@
        "0"
       ],
       [
-       "Will Hubert",
+       "Landyn Van Kekerix",
        "1",
        "0",
        "0",
@@ -14360,9 +14383,9 @@
      "rows": [
       [
        "Nolan James Jr.",
-       "9",
+       "10",
        "52",
-       "5.8",
+       "5.2",
        "0",
        "14"
       ],
@@ -14467,6 +14490,21 @@
       ]
      ]
     },
+    "fumbles": {
+     "labels": [
+      "FUM",
+      "LOST",
+      "REC"
+     ],
+     "rows": [
+      [
+       "Jonaz Walton",
+       "1",
+       "1",
+       "0"
+      ]
+     ]
+    },
     "defensive": {
      "labels": [
       "TOT",
@@ -14478,6 +14516,16 @@
       "TD"
      ],
      "rows": [
+      [
+       "Jayden Sanders",
+       "4",
+       "3",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
       [
        "Boubacar Traore",
        "4",
@@ -14519,9 +14567,9 @@
        "0"
       ],
       [
-       "Jayden Sanders",
+       "Armel Mukam",
        "3",
-       "2",
+       "1",
        "0",
        "0",
        "0",
@@ -14529,9 +14577,29 @@
        "0"
       ],
       [
-       "Armel Mukam",
+       "Joey O'Brien",
        "3",
        "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Tionne Gray",
+       "3",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Francis Brewu",
+       "3",
+       "0",
        "0",
        "0",
        "0",
@@ -14569,8 +14637,8 @@
        "0"
       ],
       [
-       "Joey O'Brien",
-       "2",
+       "Jason Onye",
+       "1",
        "1",
        "0",
        "0",
@@ -14579,27 +14647,7 @@
        "0"
       ],
       [
-       "Tionne Gray",
-       "2",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Francis Brewu",
-       "2",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Jason Onye",
+       "Brauntae Johnson",
        "1",
        "1",
        "0",
@@ -14630,6 +14678,16 @@
       ],
       [
        "Sean Sevillano Jr.",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Ja'Kobe Clapper",
        "1",
        "0",
        "0",
@@ -14807,8 +14865,8 @@
    "players": [
     {
      "name": "Hank Brown",
-     "value": "2054",
-     "line": "2054 YDS · 12 TD · 5 INT"
+     "value": "2075",
+     "line": "2075 YDS · 12 TD · 5 INT"
     },
     {
      "name": "Jeremy Hecklinski",
@@ -14837,8 +14895,8 @@
     },
     {
      "name": "Xavier Williams",
-     "value": "410",
-     "line": "78 CAR · 410 YDS · 5 TD"
+     "value": "412",
+     "line": "79 CAR · 412 YDS · 5 TD"
     }
    ]
   },
@@ -14852,8 +14910,8 @@
     },
     {
      "name": "Reece Vander Zee",
-     "value": "556",
-     "line": "39 REC · 556 YDS · 4 TD"
+     "value": "577",
+     "line": "41 REC · 577 YDS · 4 TD"
     },
     {
      "name": "DJ Vonnahme",
@@ -15327,7 +15385,7 @@
        "id": "401874320",
        "kickoff": "2027-01-01T17:00Z",
        "state": "in",
-       "detail": "11:20 - 3rd",
+       "detail": "9:13 - 3rd",
        "bowl": "Cotton Bowl",
        "site": "AT&T Stadium, Arlington, TX",
        "teams": [
