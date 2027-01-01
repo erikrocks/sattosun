@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2027-01-01T17:10:10Z",
+ "updated": "2027-01-01T17:20:13Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -384,9 +384,9 @@
   {
    "id": "401874320",
    "kickoff": "2027-01-01T17:00Z",
-   "state": "pre",
+   "state": "in",
    "title": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
-   "detail": "",
+   "detail": "7:52 - 1st",
    "network": "TNT",
    "watch": [
     {
@@ -13928,6 +13928,319 @@
      ]
     }
    ]
+  },
+  "401874320": {
+   "final": false,
+   "cats": {
+    "passing": {
+     "labels": [
+      "C/ATT",
+      "YDS",
+      "AVG",
+      "TD",
+      "INT"
+     ],
+     "rows": [
+      [
+       "Hank Brown",
+       "1/1",
+       "0",
+       "0.0",
+       "0",
+       "0"
+      ]
+     ]
+    },
+    "rushing": {
+     "labels": [
+      "CAR",
+      "YDS",
+      "AVG",
+      "TD",
+      "LONG"
+     ],
+     "rows": [
+      [
+       "L.J. Phillips Jr.",
+       "2",
+       "7",
+       "3.5",
+       "0",
+       "4"
+      ]
+     ]
+    },
+    "receiving": {
+     "labels": [
+      "REC",
+      "YDS",
+      "AVG",
+      "TD",
+      "LONG"
+     ],
+     "rows": [
+      [
+       "DJ Vonnahme",
+       "1",
+       "0",
+       "0.0",
+       "0",
+       "0"
+      ]
+     ]
+    },
+    "defensive": {
+     "labels": [
+      "TOT",
+      "SOLO",
+      "SACKS",
+      "TFL",
+      "PD",
+      "QB HUR",
+      "TD"
+     ],
+     "rows": [
+      [
+       "Jaylen Watson",
+       "2",
+       "2",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Bryce Hawthorne",
+       "2",
+       "2",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Anthony Hawkins",
+       "2",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Jayden Montgomery",
+       "1",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Zach Lutmer",
+       "1",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Cam Buffington",
+       "1",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Landyn Van Kekerix",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Will Hubert",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Iose Epenesa",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ]
+     ]
+    },
+    "punting": {
+     "labels": [
+      "NO",
+      "YDS",
+      "AVG",
+      "TB",
+      "In 20",
+      "LONG"
+     ],
+     "rows": [
+      [
+       "Boston Everitt",
+       "1",
+       "43",
+       "43.0",
+       "0",
+       "0",
+       "43"
+      ]
+     ]
+    }
+   },
+   "opp": {
+    "passing": {
+     "labels": [
+      "C/ATT",
+      "YDS",
+      "AVG",
+      "TD",
+      "INT"
+     ],
+     "rows": [
+      [
+       "CJ Carr",
+       "3/3",
+       "27",
+       "9.0",
+       "0",
+       "0"
+      ]
+     ]
+    },
+    "rushing": {
+     "labels": [
+      "CAR",
+      "YDS",
+      "AVG",
+      "TD",
+      "LONG"
+     ],
+     "rows": [
+      [
+       "Nolan James Jr.",
+       "6",
+       "42",
+       "7.0",
+       "0",
+       "14"
+      ],
+      [
+       "CJ Carr",
+       "1",
+       "3",
+       "3.0",
+       "0",
+       "3"
+      ]
+     ]
+    },
+    "receiving": {
+     "labels": [
+      "REC",
+      "YDS",
+      "AVG",
+      "TD",
+      "LONG"
+     ],
+     "rows": [
+      [
+       "Jaden Greathouse",
+       "2",
+       "22",
+       "11.0",
+       "0",
+       "13"
+      ],
+      [
+       "Nolan James Jr.",
+       "1",
+       "5",
+       "5.0",
+       "0",
+       "5"
+      ]
+     ]
+    },
+    "defensive": {
+     "labels": [
+      "TOT",
+      "SOLO",
+      "SACKS",
+      "TFL",
+      "PD",
+      "QB HUR",
+      "TD"
+     ],
+     "rows": [
+      [
+       "Tionne Gray",
+       "2",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Adon Shuler",
+       "1",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Drayk Bowen",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ]
+     ]
+    }
+   },
+   "lines": {
+    "opp": [
+     "0"
+    ],
+    "us": [
+     "0"
+    ]
+   },
+   "scoring": []
   }
  },
  "leaders": [
@@ -13956,8 +14269,8 @@
    "players": [
     {
      "name": "L.J. Phillips Jr.",
-     "value": "705",
-     "line": "140 CAR · 705 YDS · 2 TD"
+     "value": "712",
+     "line": "142 CAR · 712 YDS · 2 TD"
     },
     {
      "name": "Kamari Moulton",
@@ -13987,7 +14300,7 @@
     {
      "name": "DJ Vonnahme",
      "value": "461",
-     "line": "44 REC · 461 YDS · 4 TD"
+     "line": "45 REC · 461 YDS · 4 TD"
     }
    ]
   },
@@ -13996,18 +14309,18 @@
    "players": [
     {
      "name": "Cam Buffington",
-     "value": "127",
-     "line": "127 TOT · 10.5 TFL · 3 SACKS"
+     "value": "128",
+     "line": "128 TOT · 10.5 TFL · 3 SACKS"
     },
     {
      "name": "Jayden Montgomery",
-     "value": "88",
-     "line": "88 TOT · 12.5 TFL · 3.5 SACKS"
+     "value": "89",
+     "line": "89 TOT · 12.5 TFL · 3.5 SACKS"
     },
     {
      "name": "Zach Lutmer",
-     "value": "86",
-     "line": "86 TOT · 1.5 TFL · 0 SACKS"
+     "value": "87",
+     "line": "87 TOT · 1.5 TFL · 0 SACKS"
     }
    ]
   },
@@ -14455,8 +14768,8 @@
       "game": {
        "id": "401874320",
        "kickoff": "2027-01-01T17:00Z",
-       "state": "pre",
-       "detail": "1/1 - 12:00 PM EST",
+       "state": "in",
+       "detail": "7:52 - 1st",
        "bowl": "Cotton Bowl",
        "site": "AT&T Stadium, Arlington, TX",
        "teams": [
@@ -14464,14 +14777,14 @@
          "id": "87",
          "name": "Notre Dame",
          "seed": 3,
-         "score": null,
+         "score": "0",
          "winner": false
         },
         {
          "id": "2294",
          "name": "Iowa",
          "seed": 11,
-         "score": null,
+         "score": "0",
          "winner": false
         }
        ]
