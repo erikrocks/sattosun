@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2027-01-01T18:10:30Z",
+ "updated": "2027-01-01T18:20:33Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -386,7 +386,7 @@
    "kickoff": "2027-01-01T17:00Z",
    "state": "in",
    "title": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
-   "detail": "9:43 - 2nd",
+   "detail": "5:38 - 2nd",
    "network": "TNT",
    "watch": [
     {
@@ -14049,6 +14049,26 @@
      ],
      "rows": [
       [
+       "Zach Lutmer",
+       "5",
+       "4",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Bryce Hawthorne",
+       "4",
+       "3",
+       "0.5",
+       "0.5",
+       "0",
+       "0",
+       "0"
+      ],
+      [
        "Jaylen Watson",
        "3",
        "3",
@@ -14059,17 +14079,17 @@
        "0"
       ],
       [
-       "Bryce Hawthorne",
-       "3",
+       "Kahmari Brown",
        "2",
-       "0.5",
-       "0.5",
+       "2",
+       "0",
+       "0",
        "0",
        "0",
        "0"
       ],
       [
-       "Zach Lutmer",
+       "Deshaun Lee",
        "2",
        "1",
        "0",
@@ -14102,26 +14122,6 @@
        "Cam Buffington",
        "1",
        "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Kahmari Brown",
-       "1",
-       "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Deshaun Lee",
-       "1",
-       "0",
        "0",
        "0",
        "0",
@@ -14167,6 +14167,26 @@
        "0",
        "0",
        "0"
+      ],
+      [
+       "Burke Gautcher",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Braeden Jackson",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
       ]
      ]
     },
@@ -14200,11 +14220,11 @@
      "rows": [
       [
        "Caden Buhr",
-       "1/1",
+       "2/2",
        "100.0",
        "53",
        "0/0",
-       "3"
+       "6"
       ]
      ]
     },
@@ -14242,10 +14262,10 @@
      "rows": [
       [
        "CJ Carr",
-       "5/5",
-       "80",
-       "16.0",
-       "0",
+       "9/9",
+       "145",
+       "16.1",
+       "1",
        "0"
       ]
      ]
@@ -14269,11 +14289,11 @@
       ],
       [
        "Jonaz Walton",
+       "4",
+       "24",
+       "6.0",
        "1",
-       "5",
-       "5.0",
-       "1",
-       "5"
+       "12"
       ],
       [
        "CJ Carr",
@@ -14295,6 +14315,14 @@
      ],
      "rows": [
       [
+       "Jordan Faison",
+       "2",
+       "52",
+       "26.0",
+       "0",
+       "42"
+      ],
+      [
        "Micah Gilbert",
        "1",
        "50",
@@ -14304,11 +14332,19 @@
       ],
       [
        "Jaden Greathouse",
-       "2",
-       "22",
-       "11.0",
-       "0",
+       "3",
+       "29",
+       "9.7",
+       "1",
        "13"
+      ],
+      [
+       "Jonaz Walton",
+       "1",
+       "6",
+       "6.0",
+       "0",
+       "6"
       ],
       [
        "Nolan James Jr.",
@@ -14501,6 +14537,25 @@
       ]
      ]
     },
+    "kickReturns": {
+     "labels": [
+      "NO",
+      "YDS",
+      "AVG",
+      "LONG",
+      "TD"
+     ],
+     "rows": [
+      [
+       "Jonaz Walton",
+       "1",
+       "16",
+       "16.0",
+       "16",
+       "0"
+      ]
+     ]
+    },
     "kicking": {
      "labels": [
       "FG",
@@ -14515,8 +14570,8 @@
        "0/0",
        "0.0",
        "0",
-       "2/2",
-       "2"
+       "3/3",
+       "3"
       ]
      ]
     },
@@ -14545,11 +14600,11 @@
    "lines": {
     "opp": [
      "14",
-     "0"
+     "7"
     ],
     "us": [
      "0",
-     "3"
+     "6"
     ]
    },
    "scoring": [
@@ -14584,6 +14639,28 @@
      "score": [
       3,
       14
+     ]
+    },
+    {
+     "q": 2,
+     "clock": "9:40",
+     "us": true,
+     "type": "FG",
+     "text": "C. Buhr 31 yd FG GOOD",
+     "score": [
+      6,
+      14
+     ]
+    },
+    {
+     "q": 2,
+     "clock": "5:38",
+     "us": false,
+     "type": "TD",
+     "text": "CJ Carr pass to J. Greathouse for 7 yds, for a TD (S. Porath KICK)",
+     "score": [
+      6,
+      21
      ]
     }
    ]
@@ -14659,14 +14736,14 @@
      "line": "128 TOT · 10.5 TFL · 3 SACKS"
     },
     {
+     "name": "Zach Lutmer",
+     "value": "91",
+     "line": "91 TOT · 1.5 TFL · 0 SACKS"
+    },
+    {
      "name": "Jayden Montgomery",
      "value": "89",
      "line": "89 TOT · 12.5 TFL · 3.5 SACKS"
-    },
-    {
-     "name": "Zach Lutmer",
-     "value": "88",
-     "line": "88 TOT · 1.5 TFL · 0 SACKS"
     }
    ]
   },
@@ -15115,7 +15192,7 @@
        "id": "401874320",
        "kickoff": "2027-01-01T17:00Z",
        "state": "in",
-       "detail": "9:43 - 2nd",
+       "detail": "5:38 - 2nd",
        "bowl": "Cotton Bowl",
        "site": "AT&T Stadium, Arlington, TX",
        "teams": [
@@ -15123,14 +15200,14 @@
          "id": "87",
          "name": "Notre Dame",
          "seed": 3,
-         "score": "14",
+         "score": "21",
          "winner": false
         },
         {
          "id": "2294",
          "name": "Iowa",
          "seed": 11,
-         "score": "3",
+         "score": "6",
          "winner": false
         }
        ]
