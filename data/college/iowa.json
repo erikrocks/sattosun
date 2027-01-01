@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2027-01-01T19:10:50Z",
+ "updated": "2027-01-01T19:20:54Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -386,7 +386,7 @@
    "kickoff": "2027-01-01T17:00Z",
    "state": "in",
    "title": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
-   "detail": "Halftime",
+   "detail": "11:20 - 3rd",
    "network": "TNT",
    "watch": [
     {
@@ -406,14 +406,14 @@
     "abbr": "IOWA",
     "name": "Iowa",
     "rank": 11,
-    "score": 14
+    "score": null
    },
    "opp": {
     "id": "87",
     "abbr": "ND",
     "name": "Notre Dame",
     "rank": 3,
-    "score": 21
+    "score": null
    },
    "win": null,
    "post": true
@@ -14074,8 +14074,8 @@
      "rows": [
       [
        "Zach Lutmer",
+       "6",
        "5",
-       "4",
        "0",
        "0",
        "0",
@@ -14089,18 +14089,38 @@
        "0.5",
        "0.5",
        "0",
-       "0",
+       "1",
        "0"
       ],
       [
        "Jayden Montgomery",
-       "3",
+       "5",
        "3",
        "0",
        "1",
        "0",
        "0",
        "0"
+      ],
+      [
+       "Deshaun Lee",
+       "4",
+       "3",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Cam Buffington",
+       "4",
+       "2",
+       "0",
+       "0",
+       "0",
+       "0",
+       "1"
       ],
       [
        "Jaylen Watson",
@@ -14113,47 +14133,37 @@
        "0"
       ],
       [
-       "Deshaun Lee",
-       "3",
-       "2",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Cam Buffington",
-       "3",
-       "2",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
        "Kahmari Brown",
-       "2",
-       "2",
+       "3",
+       "3",
        "0",
        "0",
        "0",
        "1",
-       "0"
-      ],
-      [
-       "Jacob Wallace",
-       "2",
-       "1",
-       "0",
-       "0",
-       "0",
-       "0",
        "0"
       ],
       [
        "Anthony Hawkins",
+       "3",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Rashad Godfrey Jr.",
+       "2",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Jacob Wallace",
        "2",
        "1",
        "0",
@@ -14213,6 +14223,16 @@
        "0"
       ],
       [
+       "Brice Stevenson",
+       "1",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
        "Burke Gautcher",
        "1",
        "0",
@@ -14231,6 +14251,21 @@
        "0",
        "0",
        "0"
+      ]
+     ]
+    },
+    "interceptions": {
+     "labels": [
+      "INT",
+      "YDS",
+      "TD"
+     ],
+     "rows": [
+      [
+       "Cam Buffington",
+       "1",
+       "27",
+       "1"
       ]
      ]
     },
@@ -14267,8 +14302,8 @@
        "2/2",
        "100.0",
        "53",
-       "0/0",
-       "6"
+       "1/1",
+       "7"
       ]
      ]
     },
@@ -14306,11 +14341,11 @@
      "rows": [
       [
        "CJ Carr",
-       "19/21",
-       "202",
-       "9.6",
+       "21/25",
+       "223",
+       "8.9",
        "2",
-       "0"
+       "1"
       ]
      ]
     },
@@ -14325,19 +14360,19 @@
      "rows": [
       [
        "Nolan James Jr.",
-       "8",
-       "46",
+       "9",
+       "52",
        "5.8",
        "0",
        "14"
       ],
       [
        "Jonaz Walton",
-       "4",
-       "24",
-       "6.0",
+       "7",
+       "48",
+       "6.9",
        "1",
-       "12"
+       "15"
       ],
       [
        "CJ Carr",
@@ -14368,17 +14403,17 @@
       ],
       [
        "Jordan Faison",
-       "2",
-       "52",
-       "26.0",
+       "3",
+       "65",
+       "21.7",
        "0",
        "42"
       ],
       [
        "Jaden Greathouse",
-       "5",
-       "44",
-       "8.8",
+       "6",
+       "52",
+       "8.7",
        "1",
        "13"
       ],
@@ -14621,6 +14656,14 @@
        "21.0",
        "26",
        "0"
+      ],
+      [
+       "Aneyas Williams",
+       "1",
+       "7",
+       "7.0",
+       "6",
+       "0"
       ]
      ]
     },
@@ -14668,11 +14711,13 @@
    "lines": {
     "opp": [
      "14",
-     "7"
+     "7",
+     "0"
     ],
     "us": [
      "0",
-     "14"
+     "14",
+     "7"
     ]
    },
    "scoring": [
@@ -14739,6 +14784,17 @@
      "text": "L.J. Phillips Jr. run for 9 yds, for a TD (H. Brown Run For Two-point Conversion)",
      "score": [
       14,
+      21
+     ]
+    },
+    {
+     "q": 3,
+     "clock": "13:33",
+     "us": true,
+     "type": "INTR",
+     "text": "CJ Carr pass intercepted, C. Buffington return  for 27 yds, for a TD (C. Buhr KICK)",
+     "score": [
+      21,
       21
      ]
     }
@@ -14811,18 +14867,18 @@
    "players": [
     {
      "name": "Cam Buffington",
-     "value": "130",
-     "line": "130 TOT · 10.5 TFL · 3 SACKS"
-    },
-    {
-     "name": "Zach Lutmer",
-     "value": "91",
-     "line": "91 TOT · 1.5 TFL · 0 SACKS"
+     "value": "131",
+     "line": "131 TOT · 10.5 TFL · 3 SACKS"
     },
     {
      "name": "Jayden Montgomery",
-     "value": "91",
-     "line": "91 TOT · 13.5 TFL · 3.5 SACKS"
+     "value": "93",
+     "line": "93 TOT · 13.5 TFL · 3.5 SACKS"
+    },
+    {
+     "name": "Zach Lutmer",
+     "value": "92",
+     "line": "92 TOT · 1.5 TFL · 0 SACKS"
     }
    ]
   },
@@ -15271,7 +15327,7 @@
        "id": "401874320",
        "kickoff": "2027-01-01T17:00Z",
        "state": "in",
-       "detail": "Halftime",
+       "detail": "11:20 - 3rd",
        "bowl": "Cotton Bowl",
        "site": "AT&T Stadium, Arlington, TX",
        "teams": [
@@ -15286,7 +15342,7 @@
          "id": "2294",
          "name": "Iowa",
          "seed": 11,
-         "score": "14",
+         "score": "21",
          "winner": false
         }
        ]
