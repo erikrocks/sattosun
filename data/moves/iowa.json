@@ -1,7 +1,15 @@
 {
  "school": "iowa",
- "updated": "2026-12-31T18:43:40Z",
+ "updated": "2027-01-01T18:51:29Z",
  "moves": [
+  {
+   "date": "2027-01-01",
+   "name": "Kaevon Merriweather",
+   "team": "JAX",
+   "pos": "DB",
+   "type": "removed",
+   "text": "No longer on the JAX roster"
+  },
   {
    "date": "2026-12-31",
    "name": "Sebastian Castro",

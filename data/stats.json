@@ -1,11 +1,11 @@
 {
  "season": 2026,
  "week": 17,
- "updated": "2027-01-01T04:46:24Z",
+ "updated": "2027-01-01T18:51:29Z",
  "source": "ESPN game summaries",
  "games": {
   "401873156": {
-   "final": false,
+   "final": true,
    "players": {
     "jay higgins": {
      "team": "BAL",
