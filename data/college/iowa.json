@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2027-01-01T20:21:13Z",
+ "updated": "2027-01-01T20:31:24Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -386,7 +386,7 @@
    "kickoff": "2027-01-01T17:00Z",
    "state": "in",
    "title": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
-   "detail": "4:21 - 4th",
+   "detail": "1:54 - 4th",
    "network": "TNT",
    "watch": [
     {
@@ -13943,9 +13943,9 @@
      "rows": [
       [
        "Hank Brown",
-       "13/22",
+       "13/23",
        "138",
-       "6.3",
+       "6.0",
        "0",
        "1"
       ],
@@ -14119,12 +14119,22 @@
      "rows": [
       [
        "Jayden Montgomery",
-       "10",
+       "11",
        "6",
        "0",
        "2",
-       "1",
+       "2",
        "0",
+       "0"
+      ],
+      [
+       "Bryce Hawthorne",
+       "10",
+       "5",
+       "0.5",
+       "0.5",
+       "0",
+       "1",
        "0"
       ],
       [
@@ -14138,18 +14148,8 @@
        "0"
       ],
       [
-       "Bryce Hawthorne",
-       "8",
-       "5",
-       "0.5",
-       "0.5",
-       "0",
-       "1",
-       "0"
-      ],
-      [
        "Deshaun Lee",
-       "7",
+       "8",
        "4",
        "0",
        "0",
@@ -14159,8 +14159,8 @@
       ],
       [
        "Anthony Hawkins",
-       "7",
-       "3",
+       "8",
+       "4",
        "0",
        "0",
        "0",
@@ -14169,8 +14169,8 @@
       ],
       [
        "Cam Buffington",
-       "6",
-       "4",
+       "7",
+       "5",
        "0",
        "0",
        "0",
@@ -14228,9 +14228,9 @@
        "0"
       ],
       [
-       "Landyn Van Kekerix",
-       "2",
-       "1",
+       "Luke Gaffney",
+       "3",
+       "0",
        "0",
        "0",
        "0",
@@ -14238,9 +14238,9 @@
        "0"
       ],
       [
-       "Luke Gaffney",
+       "Landyn Van Kekerix",
        "2",
-       "0",
+       "1",
        "0",
        "0",
        "0",
@@ -14396,9 +14396,9 @@
      "rows": [
       [
        "CJ Carr",
-       "28/35",
-       "304",
-       "8.7",
+       "29/37",
+       "311",
+       "8.4",
        "3",
        "1"
       ]
@@ -14415,9 +14415,9 @@
      "rows": [
       [
        "Nolan James Jr.",
-       "20",
-       "111",
-       "5.6",
+       "23",
+       "115",
+       "5.0",
        "0",
        "14"
       ],
@@ -14428,6 +14428,14 @@
        "5.5",
        "1",
        "15"
+      ],
+      [
+       "Ian Premer",
+       "1",
+       "9",
+       "9.0",
+       "0",
+       "9"
       ],
       [
        "Jordan Faison",
@@ -14497,6 +14505,14 @@
        "5"
       ],
       [
+       "Nolan James Jr.",
+       "2",
+       "12",
+       "6.0",
+       "0",
+       "7"
+      ],
+      [
        "Jonaz Walton",
        "1",
        "6",
@@ -14511,14 +14527,6 @@
        "3.0",
        "0",
        "7"
-      ],
-      [
-       "Nolan James Jr.",
-       "1",
-       "5",
-       "5.0",
-       "0",
-       "5"
       ],
       [
        "Ian Premer",
@@ -14626,7 +14634,7 @@
        "3",
        "0",
        "0",
-       "1",
+       "2",
        "0",
        "0"
       ],
@@ -14805,11 +14813,11 @@
      "rows": [
       [
        "Spencer Porath",
-       "1/2",
-       "50.0",
+       "2/3",
+       "66.7",
        "52",
        "4/4",
-       "7"
+       "10"
       ]
      ]
     },
@@ -14840,7 +14848,7 @@
      "14",
      "7",
      "7",
-     "3"
+     "6"
     ],
     "us": [
      "0",
@@ -14948,6 +14956,17 @@
       21,
       31
      ]
+    },
+    {
+     "q": 4,
+     "clock": "2:01",
+     "us": false,
+     "type": "FG",
+     "text": "S. Porath 35 yd FG GOOD",
+     "score": [
+      21,
+      34
+     ]
     }
    ]
   }
@@ -15018,13 +15037,13 @@
    "players": [
     {
      "name": "Cam Buffington",
-     "value": "133",
-     "line": "133 TOT · 10.5 TFL · 3 SACKS"
+     "value": "134",
+     "line": "134 TOT · 10.5 TFL · 3 SACKS"
     },
     {
      "name": "Jayden Montgomery",
-     "value": "98",
-     "line": "98 TOT · 14.5 TFL · 3.5 SACKS"
+     "value": "99",
+     "line": "99 TOT · 14.5 TFL · 3.5 SACKS"
     },
     {
      "name": "Zach Lutmer",
@@ -15478,7 +15497,7 @@
        "id": "401874320",
        "kickoff": "2027-01-01T17:00Z",
        "state": "in",
-       "detail": "4:21 - 4th",
+       "detail": "1:54 - 4th",
        "bowl": "Cotton Bowl",
        "site": "AT&T Stadium, Arlington, TX",
        "teams": [
@@ -15486,7 +15505,7 @@
          "id": "87",
          "name": "Notre Dame",
          "seed": 3,
-         "score": "31",
+         "score": "34",
          "winner": false
         },
         {
