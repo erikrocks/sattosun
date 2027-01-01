@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2027-01-01T19:30:57Z",
+ "updated": "2027-01-01T19:41:00Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -386,7 +386,7 @@
    "kickoff": "2027-01-01T17:00Z",
    "state": "in",
    "title": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
-   "detail": "9:13 - 3rd",
+   "detail": "3:17 - 3rd",
    "network": "TNT",
    "watch": [
     {
@@ -14096,6 +14096,16 @@
      ],
      "rows": [
       [
+       "Jayden Montgomery",
+       "8",
+       "5",
+       "0",
+       "2",
+       "1",
+       "0",
+       "0"
+      ],
+      [
        "Zach Lutmer",
        "6",
        "5",
@@ -14107,28 +14117,28 @@
       ],
       [
        "Bryce Hawthorne",
+       "6",
        "5",
-       "4",
        "0.5",
        "0.5",
        "0",
        "1",
-       "0"
-      ],
-      [
-       "Jayden Montgomery",
-       "5",
-       "3",
-       "0",
-       "1",
-       "0",
-       "0",
        "0"
       ],
       [
        "Deshaun Lee",
-       "4",
+       "6",
        "3",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Anthony Hawkins",
+       "5",
+       "2",
        "0",
        "0",
        "0",
@@ -14166,11 +14176,21 @@
        "0"
       ],
       [
-       "Anthony Hawkins",
-       "3",
+       "Rashad Godfrey Jr.",
+       "2",
+       "2",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Drew Campbell",
+       "2",
        "1",
-       "0",
-       "0",
+       "0.5",
+       "0.5",
        "0",
        "0",
        "0"
@@ -14186,7 +14206,27 @@
        "0"
       ],
       [
+       "Luke Gaffney",
+       "2",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
        "Will Hubert",
+       "2",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Iose Epenesa",
        "2",
        "0",
        "0",
@@ -14206,37 +14246,7 @@
        "0"
       ],
       [
-       "Rashad Godfrey Jr.",
-       "1",
-       "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
        "Landyn Van Kekerix",
-       "1",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Drew Campbell",
-       "1",
-       "0",
-       "0.5",
-       "0.5",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Iose Epenesa",
        "1",
        "0",
        "0",
@@ -14364,10 +14374,10 @@
      "rows": [
       [
        "CJ Carr",
-       "21/25",
-       "223",
-       "8.9",
-       "2",
+       "24/30",
+       "244",
+       "8.1",
+       "3",
        "1"
       ]
      ]
@@ -14383,9 +14393,9 @@
      "rows": [
       [
        "Nolan James Jr.",
-       "10",
-       "52",
-       "5.2",
+       "15",
+       "83",
+       "5.5",
        "0",
        "14"
       ],
@@ -14399,11 +14409,11 @@
       ],
       [
        "CJ Carr",
-       "3",
-       "-15",
-       "-5.0",
+       "5",
+       "-11",
+       "-2.2",
        "0",
-       "3"
+       "5"
       ]
      ]
     },
@@ -14417,6 +14427,14 @@
      ],
      "rows": [
       [
+       "Jordan Faison",
+       "4",
+       "73",
+       "18.3",
+       "0",
+       "42"
+      ],
+      [
        "Micah Gilbert",
        "3",
        "69",
@@ -14425,20 +14443,20 @@
        "50"
       ],
       [
-       "Jordan Faison",
-       "3",
-       "65",
-       "21.7",
-       "0",
-       "42"
-      ],
-      [
        "Jaden Greathouse",
        "6",
        "52",
        "8.7",
        "1",
        "13"
+      ],
+      [
+       "Elijah Burress",
+       "2",
+       "13",
+       "6.5",
+       "1",
+       "9"
       ],
       [
        "Jack Larsen",
@@ -14739,8 +14757,8 @@
        "0/1",
        "0.0",
        "0",
-       "3/3",
-       "3"
+       "4/4",
+       "4"
       ]
      ]
     },
@@ -14770,7 +14788,7 @@
     "opp": [
      "14",
      "7",
-     "0"
+     "7"
     ],
     "us": [
      "0",
@@ -14787,7 +14805,7 @@
      "text": "CJ Carr pass to C. Flanagan for 3 yds, for a TD (S. Porath KICK)",
      "score": [
       0,
-      1
+      7
      ]
     },
     {
@@ -14798,7 +14816,7 @@
      "text": "J. Walton run for 5 yds, for a TD (S. Porath KICK)",
      "score": [
       0,
-      8
+      14
      ]
     },
     {
@@ -14849,11 +14867,22 @@
      "q": 3,
      "clock": "13:33",
      "us": true,
-     "type": "INTR",
+     "type": "TD",
      "text": "CJ Carr pass intercepted, C. Buffington return  for 27 yds, for a TD (C. Buhr KICK)",
      "score": [
       21,
       21
+     ]
+    },
+    {
+     "q": 3,
+     "clock": "3:17",
+     "us": false,
+     "type": "TD",
+     "text": "CJ Carr pass to E. Burress for 4 yds, for a TD (S. Porath KICK)",
+     "score": [
+      21,
+      28
      ]
     }
    ]
@@ -14930,8 +14959,8 @@
     },
     {
      "name": "Jayden Montgomery",
-     "value": "93",
-     "line": "93 TOT · 13.5 TFL · 3.5 SACKS"
+     "value": "96",
+     "line": "96 TOT · 14.5 TFL · 3.5 SACKS"
     },
     {
      "name": "Zach Lutmer",
@@ -15385,7 +15414,7 @@
        "id": "401874320",
        "kickoff": "2027-01-01T17:00Z",
        "state": "in",
-       "detail": "9:13 - 3rd",
+       "detail": "3:17 - 3rd",
        "bowl": "Cotton Bowl",
        "site": "AT&T Stadium, Arlington, TX",
        "teams": [
@@ -15393,7 +15422,7 @@
          "id": "87",
          "name": "Notre Dame",
          "seed": 3,
-         "score": "21",
+         "score": "28",
          "winner": false
         },
         {
