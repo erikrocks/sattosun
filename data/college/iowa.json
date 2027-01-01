@@ -1,7 +1,7 @@
 {
  "school": "iowa",
  "season": 2026,
- "updated": "2027-01-01T18:40:39Z",
+ "updated": "2027-01-01T18:50:42Z",
  "source": "ESPN college football",
  "team": {
   "id": "2294",
@@ -386,7 +386,7 @@
    "kickoff": "2027-01-01T17:00Z",
    "state": "in",
    "title": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
-   "detail": "1:16 - 2nd",
+   "detail": "Halftime",
    "network": "TNT",
    "watch": [
     {
@@ -406,14 +406,14 @@
     "abbr": "IOWA",
     "name": "Iowa",
     "rank": 11,
-    "score": null
+    "score": 14
    },
    "opp": {
     "id": "87",
     "abbr": "ND",
     "name": "Notre Dame",
     "rank": 3,
-    "score": null
+    "score": 21
    },
    "win": null,
    "post": true
@@ -13999,6 +13999,14 @@
        "0.0",
        "0",
        "0"
+      ],
+      [
+       " Team",
+       "1",
+       "-1",
+       "-1.0",
+       "0",
+       "0"
       ]
      ]
     },
@@ -14076,10 +14084,20 @@
       ],
       [
        "Bryce Hawthorne",
+       "5",
        "4",
+       "0.5",
+       "0.5",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Jayden Montgomery",
        "3",
-       "0.5",
-       "0.5",
+       "3",
+       "0",
+       "1",
        "0",
        "0",
        "0"
@@ -14095,18 +14113,18 @@
        "0"
       ],
       [
-       "Jayden Montgomery",
-       "2",
+       "Deshaun Lee",
+       "3",
        "2",
        "0",
-       "1",
+       "0",
        "0",
        "0",
        "0"
       ],
       [
        "Cam Buffington",
-       "2",
+       "3",
        "2",
        "0",
        "0",
@@ -14125,7 +14143,7 @@
        "0"
       ],
       [
-       "Deshaun Lee",
+       "Jacob Wallace",
        "2",
        "1",
        "0",
@@ -14288,9 +14306,9 @@
      "rows": [
       [
        "CJ Carr",
-       "11/12",
-       "149",
-       "12.4",
+       "19/21",
+       "202",
+       "9.6",
        "1",
        "0"
       ]
@@ -14323,9 +14341,9 @@
       ],
       [
        "CJ Carr",
-       "2",
+       "3",
        "-15",
-       "-7.5",
+       "-5.0",
        "0",
        "3"
       ]
@@ -14341,6 +14359,14 @@
      ],
      "rows": [
       [
+       "Micah Gilbert",
+       "3",
+       "69",
+       "23.0",
+       "0",
+       "50"
+      ],
+      [
        "Jordan Faison",
        "2",
        "52",
@@ -14349,20 +14375,20 @@
        "42"
       ],
       [
-       "Micah Gilbert",
-       "1",
-       "50",
-       "50.0",
-       "0",
-       "50"
-      ],
-      [
        "Jaden Greathouse",
-       "3",
-       "29",
-       "9.7",
+       "5",
+       "44",
+       "8.8",
        "1",
        "13"
+      ],
+      [
+       "Jack Larsen",
+       "3",
+       "13",
+       "4.3",
+       "0",
+       "5"
       ],
       [
        "Jonaz Walton",
@@ -14373,6 +14399,14 @@
        "6"
       ],
       [
+       "Aneyas Williams",
+       "2",
+       "6",
+       "3.0",
+       "0",
+       "7"
+      ],
+      [
        "Nolan James Jr.",
        "1",
        "5",
@@ -14381,12 +14415,12 @@
        "5"
       ],
       [
-       "Jack Larsen",
+       "Ian Premer",
        "1",
-       "5",
-       "5.0",
+       "4",
+       "4.0",
        "0",
-       "5"
+       "4"
       ],
       [
        "Cooper Flanagan",
@@ -14395,14 +14429,6 @@
        "3.0",
        "0",
        "3"
-      ],
-      [
-       "Aneyas Williams",
-       "1",
-       "-1",
-       "-1.0",
-       "0",
-       "0"
       ]
      ]
     },
@@ -14609,7 +14635,7 @@
      "rows": [
       [
        "Spencer Porath",
-       "0/0",
+       "0/1",
        "0.0",
        "0",
        "3/3",
@@ -14785,8 +14811,8 @@
    "players": [
     {
      "name": "Cam Buffington",
-     "value": "129",
-     "line": "129 TOT · 10.5 TFL · 3 SACKS"
+     "value": "130",
+     "line": "130 TOT · 10.5 TFL · 3 SACKS"
     },
     {
      "name": "Zach Lutmer",
@@ -14795,8 +14821,8 @@
     },
     {
      "name": "Jayden Montgomery",
-     "value": "90",
-     "line": "90 TOT · 13.5 TFL · 3.5 SACKS"
+     "value": "91",
+     "line": "91 TOT · 13.5 TFL · 3.5 SACKS"
     }
    ]
   },
@@ -15245,7 +15271,7 @@
        "id": "401874320",
        "kickoff": "2027-01-01T17:00Z",
        "state": "in",
-       "detail": "1:16 - 2nd",
+       "detail": "Halftime",
        "bowl": "Cotton Bowl",
        "site": "AT&T Stadium, Arlington, TX",
        "teams": [
