@@ -2,14 +2,14 @@
  "season": 2026,
  "week": 17,
  "seasonType": "regular",
- "updated": "2027-01-01T03:35:31Z",
+ "updated": "2027-01-01T03:45:33Z",
  "source": "ESPN scoreboard",
  "games": [
   {
    "id": "401873156",
    "kickoff": "2027-01-01T01:15Z",
    "state": "in",
-   "detail": "15:00 - 4th",
+   "detail": "10:56 - 4th",
    "network": "Prime Video",
    "watch": [
     {
@@ -20,7 +20,7 @@
    "venue": "Paycor Stadium, Cincinnati, OH",
    "away": {
     "abbr": "BAL",
-    "score": 24
+    "score": 27
    },
    "home": {
     "abbr": "CIN",
